@@ -1,5 +1,5 @@
 # Link
-**The endpoint documentation for the Qilin.Cloud API can be found here: [documentation.api.qilin.cloud](https://documentation.api.qilin.cloud)**
+**The endpoint documentation for the Qilin.Cloud API can be found here: 🔗 [documentation.api.qilin.cloud](https://documentation.api.qilin.cloud)**
 
 
 # Updates
