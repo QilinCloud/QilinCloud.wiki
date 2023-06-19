@@ -1,1 +1,1 @@
-Welcome to the QilinCloud wiki!
+Please use side navigation.
