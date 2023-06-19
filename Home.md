@@ -1,3 +1,9 @@
+***
+
+* [Get started :rocket:](https://github.com/QilinCloud/QilinCloud/wiki/Get-started)
+
+***
+
 * [Architecture](https://github.com/QilinCloud/QilinCloud/wiki/Architecture)
 * [Custom Header](https://github.com/QilinCloud/QilinCloud/wiki/Custom-Header)
 * [Defnitions & Terminology](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology)
