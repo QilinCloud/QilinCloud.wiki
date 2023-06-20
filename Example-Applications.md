@@ -10,5 +10,6 @@ Examples:
 - A connector to an ERP system
 - A connector to an shop system
 - A connector to a marketplace
-- A Processor for automatic text translation
-- A Middleware between 1 ERP and multiple marketplaces
+- A processor for automatic text translation
+- A processfor for currency conversion
+- A middleware between 1 ERP and multiple marketplaces
