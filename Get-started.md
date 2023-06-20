@@ -14,4 +14,4 @@ We want to help you as much as possible, so we've put together some useful infor
 
 ## [Postman collection](https://github.com/QilinCloud/QilinCloud/wiki/Postman-collection)
 
-## [SDKs](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
+## [SDKs](https://github.com/QilinCloud/QilinCloud/wiki/SDKs)
