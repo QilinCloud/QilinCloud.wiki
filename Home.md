@@ -1,6 +1,7 @@
 ***
+📌 You are new and not familiar with Qilin.Cloud?
 
-* [Get started :rocket:](https://github.com/QilinCloud/QilinCloud/wiki/Get-started)
+Take a look here about [getting started :rocket:](https://github.com/QilinCloud/QilinCloud/wiki/Get-started)
 
 ***
 
