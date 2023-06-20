@@ -12,6 +12,6 @@ We want to help you as much as possible, so we've put together some useful infor
 
 ## [openAPI Specifications](https://github.com/QilinCloud/QilinCloud/wiki/openAPI-Specifications)
 
-## [Postman collection](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
+## [Postman collection](https://github.com/QilinCloud/QilinCloud/wiki/Postman-collection)
 
 ## [SDKs](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
