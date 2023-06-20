@@ -10,7 +10,7 @@ We want to help you as much as possible, so we've put together some useful infor
 
 ## [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-authentication)
 
-## [openAPI Specifications](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
+## [openAPI Specifications](https://github.com/QilinCloud/QilinCloud/wiki/openAPI-Specifications)
 
 ## [Postman collection](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
 
