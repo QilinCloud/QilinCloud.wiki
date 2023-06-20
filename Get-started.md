@@ -23,4 +23,4 @@ We want to help you as much as possible, so we've put together some useful infor
 Please check also out the rest of our [wiki](https://github.com/QilinCloud/QilinCloud/wiki)
 and for sure the discussions are within each repository.
 
-If you have further questions, we invite you to join our open Slack Tech Talk channel: [#external-devs](https://join.slack.com/share/todo)
+If you have further questions, we invite you to join our open Slack Tech Talk channel: [#external-devs](http://uni2.it/joinslack)
