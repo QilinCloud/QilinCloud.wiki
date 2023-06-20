@@ -12,5 +12,5 @@ You will find some special topic right here in this wiki, normaly to help you ge
 After that, we invite you to:
 
 - Use the discussions area on each repository
-- Join our community on Slack Tech Talk channel: [#external-devs](https://join.slack.com/share/todo)
+- Join our community on Slack Tech Talk channel: [#external-devs](http://uni2.it/joinslack)
 
