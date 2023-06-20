@@ -1,0 +1,24 @@
+# Authentication types
+There are 2 ways for authentication among the Qilin.Cloud API:
+
+## bearer
+An open protocol to allow secure authorization in a simple and standard method from web, mobile and desktop applications.
+
+Security Scheme Type: HTTP
+HTTP Authorization Scheme: bearer
+Bearer format: JWT
+
+## API key
+
+Security Scheme Type: API Key
+Header parameter name: x-api-key
+
+
+# User management
+Each account will get 1 initial SA API key after registration.
+With this sub accounts must be created by using the [Platform API](https://github.com/QilinCloud/API-Platform).
+
+We recommend to not use the initial SA API key under any circumstances in productive environments.
+There you should generate fine granulated sub accounts at least for:
+- each member in you team working with Qilin
+- each external application or service working with Qilin
