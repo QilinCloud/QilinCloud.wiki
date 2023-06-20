@@ -4,13 +4,12 @@
 
 ***
 
-* [Architecture](https://github.com/QilinCloud/QilinCloud/wiki/Architecture)
-* [Custom Header](https://github.com/QilinCloud/QilinCloud/wiki/Custom-Header)
-* [Defnitions & Terminology](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology)
-* [Endpoint documentation](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
-* [Endpoint subscriptions](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-subscriptions)
-* [Filtering](https://github.com/QilinCloud/QilinCloud/wiki/Filtering)
-* [HTTP Version](https://github.com/QilinCloud/QilinCloud/wiki/HTTP-version)
-* [Limits](https://github.com/QilinCloud/QilinCloud/wiki/Limits)
-* [Processing Speed](https://github.com/QilinCloud/QilinCloud/wiki/Processing-Speed)
-* [Sandbox Environment](https://github.com/QilinCloud/QilinCloud/wiki/Sandbox-Environment)
+Welcome to the developer wiki of Qilin.Cloud API.
+We appreciate your decision, to learn about it and be a member of an awesome community!
+
+You will find some special topic right here in this wiki, normaly to help you getting the first steps into it.
+After that, we invite you to:
+
+- Use the discussions area on each repository
+- Join our community on Slack Tech Talk channel: [#external-devs](https://join.slack.com/share/todo)
+
