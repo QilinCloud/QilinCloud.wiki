@@ -8,7 +8,7 @@ We want to help you as much as possible, so we've put together some useful infor
 
 ## [Endpoint documentation](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
 
-## [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
+## [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-authentication)
 
 ## [openAPI Specifications](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-documentation)
 
