@@ -15,3 +15,12 @@ We want to help you as much as possible, so we've put together some useful infor
 ## [Postman collection](https://github.com/QilinCloud/QilinCloud/wiki/Postman-collection)
 
 ## [SDKs](https://github.com/QilinCloud/QilinCloud/wiki/SDKs)
+
+
+***
+
+
+Please check also out the rest of our [wiki](https://github.com/QilinCloud/QilinCloud/wiki)
+and for sure the discussions are within each repository.
+
+If you have further questions, we invite you to join our open Slack Tech Talk channel: [#external-devs](https://join.slack.com/share/todo)
