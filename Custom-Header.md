@@ -18,3 +18,6 @@ _(customer = the customer that uses your connector)_
 - username within customer company who has updated the connector
 - version of application (database, storage, ...) that your connector connects to
 - ...
+
+# Restrictions
+⚠️ Please make sure, that you do not overwrite already predefined header keys like "x-request-id", "x-api-key", "bearer", ....
