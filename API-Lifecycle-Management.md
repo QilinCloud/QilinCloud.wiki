@@ -9,7 +9,7 @@ An important aspect of [Developer Experience (DX)](https://microsoft.github.io/c
 
 You can look at this as the equivalent of the expiration dates you find on food products in supermarkets. Because of these dates (and other useful labels such as nutrition and allergen information), it’s safer and more convenient to use food than without that information being available.
 
-# API Lifecycle Management: Deprecation and Sunsetting
+# Deprecation and Sunsetting
 
 Looking at Qilin.Cloud APIs there are two useful pieces of information that can are exposed in our APIs:
 
