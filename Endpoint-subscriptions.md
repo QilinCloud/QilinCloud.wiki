@@ -56,7 +56,7 @@ The notification request will contain a JSON object in the body, with the follow
 | Key | Description|
 | --- | --- |
 | eventName | The name of the event. This is the same event_name you specified, when you subscribed to the event. |
-| messageId | A unique ID for the event occurrence. If the request is a retry because of a problem with the callback server, this ID will be the same as one in a previous request, otherwise it will be globally unique. See the Callback URL Unreachable section for more information about notification retries. |
+| messageId | A unique ID for the event occurrence. If the request is a retry because of a problem with the callback server, this ID will be the same as one in a previous request, otherwise it will be globally unique. See the [Callback URL unreachable](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-subscriptions#callback-url-unreachable) section for more information about notification retries. |
 | resource | The URL of the resource that changed. |
 
 Here is an example notification request:
@@ -72,7 +72,7 @@ Request body:
 }
 ```
 
-💡 Your callback server must return a 200 HTTP status code within 15 seconds. The body of the response can be empty and no response headers are required. If the notification request times out, or the response’s status code is anything other than 200, the system will assume that the notification was not processed, and will queue it to be retried later. See the Callback URL Unreachable section for details about notification retries.
+💡 Your callback server must return a 200 HTTP status code within 15 seconds. The body of the response can be empty and no response headers are required. If the notification request times out, or the response’s status code is anything other than 200, the system will assume that the notification was not processed, and will queue it to be retried later. See the [Callback URL unreachable](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-subscriptions#callback-url-unreachable) section for details about notification retries.
 
 In order to stay under the timeout limit, we recommend using a message broker or job queue like [RabbitMQ](http://www.rabbitmq.com/), [NSQ](http://nsq.io/), [Gearman](http://gearman.org/), [IronMQ](http://www.iron.io/mq) or many others. This allows you to queue the event and respond to the notification request immediately. Then, a background worker can do the API request to get the current resource data and do whatever actions are needed to handle the event in your system.
 
