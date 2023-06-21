@@ -4,14 +4,14 @@ There are 2 ways for authentication among the Qilin.Cloud API:
 ## bearer
 An open protocol to allow secure authorization in a simple and standard method from web, mobile and desktop applications.
 
-Security Scheme Type: HTTP
-HTTP Authorization Scheme: bearer
-Bearer format: JWT
+- Security Scheme Type: HTTP
+- HTTP Authorization Scheme: bearer
+- Bearer format: JWT
 
 ## API key
 
-Security Scheme Type: API Key
-Header parameter name: x-api-key
+- Security Scheme Type: API Key
+- Header parameter name: x-api-key
 
 
 # User management
