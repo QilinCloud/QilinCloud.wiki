@@ -12,7 +12,8 @@ Here are some examples of what we have learned, that helped a lot:
 _(customer = the customer that uses your connector)_
 
 - customer identifier 
-- version of your connector
+- version of your connector (maybe with buildnumber)
+- productionmode (dev, stage1, stage2, qc, alpha, beta, productive, deprecated, obsolete, ...)
 - date and time when your customer has updatet the connector (especially when the connector does not run on your infrastructure)
 - username within customer company who has updated the connector
 - version of application (database, storage, ...) that your connector connects to
