@@ -23,6 +23,6 @@ On top of this, it places a new connection-oriented transport protocol called QU
 
 - _Slow handshake_. Because of the separation of protocols in pre-HTTP/3 protocols, initiating a connection and getting the first response takes several round trips. For APIs that are used in applications that directly affect User Experience (UX), this delay can mean that an application’s reaction can be perceived as slow. HTTP/3 adds Zero-Round-Trip-Time (0-RTT) which allows an API to send a response as part of initially establishing the connection. This means that responses can be sent quicker and therefore an application’s reaction to a user request can be quicker than with previous versions of HTTP.
 
-If you’re interested in more details and explanations, check out this video in which Robin Marx explains the issues, how they affect HTTP API, and how HTTP/3 addresses those issues.
+If you’re interested in more details and explanations, check out this video in which Robin Marx explains the issues, how they affect HTTP API, and how HTTP/3 addresses those issues:
 
 [![What is HTTP/3 and how does it make HTTP faster?](https://img.youtube.com/vi/FlnXJQ_TgXE/maxresdefault.jpg)](https://www.youtube.com/watch?v=FlnXJQ_TgXE)
