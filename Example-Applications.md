@@ -7,9 +7,9 @@ Feel free to have a look at them and learn from it.
 
 Examples:
 
-- A connector to an ERP system
-- A connector to an shop system
-- A connector to a marketplace
-- A processor for automatic text translation
-- A processfor for currency conversion
-- A middleware between 1 ERP and multiple marketplaces
+- A [connector to an ERP system](https://github.com/QilinCloud/Connector-JTL)
+- A [connector to a shop system](https://github.com/QilinCloud/Connector-Shopware6)
+- A [connector to a marketplace](https://github.com/QilinCloud/Connector-OTTO)
+- A [processor for automatic text translation](https://github.com/QilinCloud/Processor-DeepL)
+- A [processor for currency conversion](https://github.com/QilinCloud/Processor-CurrencyConversion)
+- A [middleware between one ERP and multiple marketplaces](https://github.com/QilinCloud/Product-Unicorn3)
