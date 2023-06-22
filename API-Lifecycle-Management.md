@@ -1,4 +1,4 @@
-# Table of contents
+# Table of Contents
 
 - [General](#general)
 - [Important aspect](#important-aspect)
