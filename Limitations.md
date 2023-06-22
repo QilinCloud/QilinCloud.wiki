@@ -50,4 +50,25 @@ Quotas and rate limits are two tools that enable Qilin.Cloud to better manage an
 
 # Qilin.Cloud API limitations
 
+## Rate limits
+
+API requests are limited to **20 requests per second** for each subscription.
+
+Exceeding the rate limit results in a `429 Too Many Requests` response status code.
+
+For some endpoints the rate limit is lower to ensure the best quality for all API users. Please see below:
+
+| Endpoint | HTTP method | max request per time unit |
+| --- | --- | --- |
+| / | / | / |
+
+_(Right now all endpoints have the same rate limit, but Qilin.Cloud may change this in the future. Please have a look on this wiki page every now and then.)_
+
+## Quota management
+
+API calls are have a quota of **5000 requests per day** for each subscription.
+
+Exceeding the quota limit results in a `403 Forbidden` response status code and the response includes a `Retry-After` header whose value is the recommended retry interval in seconds.
+
+If you are experiencing repeated difficulties with the quota limit, please [contact us](mailto:development@marcossoftware.com) for an individual discussion and optional adjustment of this subscriptions quota limit.
 
