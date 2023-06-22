@@ -11,11 +11,11 @@ Right now Qilin.Cloud API is supporting:
 ***
 
 # HTTP/3
-We are constantly monitoring the development of the [HTTP/3](https://en.wikipedia.org/wiki/HTTP/3) protocol and plan to integrate it into Qilin.Cloud API as soon as possible. As a protocol, its already finished, but as a standard, it is in its last stages of the publication process.
+We are constantly monitoring the development of the [HTTP/3](https://en.wikipedia.org/wiki/HTTP/3) protocol and plan to integrate it into Qilin.Cloud API as soon as possible. As a protocol, its already finished, but as a [standard (RFC 9114)](https://www.rfc-editor.org/rfc/rfc9114.html), it is in its last stages of the publication process (state: `proposed standard` on Thursday 22nd of June 2023). Some browsers and servers are already supporting HTTP/3, Qilin.Cloud is currently awaiting Microsoft Azure API Management to also officially support HTTP/3.
 
 HTTP/3 is an even more radical re-thinking of HTTP than HTTP/2 was. It replaces the TCP protocol (which is the transport protocol underlying most Internet protocols) and uses the User Datagram Protocol (UDP) as a foundation instead.
 
-On top of this, it places a new connection-oriented transport protocol called QUIC. With this approach, shortcomings of HTTP/2 could be addressed, and as a result, HTTP/3 provides substantial improvements over HTTP/2 and of course HTTP/1.1.
+On top of this, it places a new connection-oriented transport protocol called [QUIC](https://en.wikipedia.org/wiki/QUIC). With this approach, shortcomings of HTTP/2 could be addressed, and as a result, HTTP/3 provides substantial improvements over HTTP/2 and of course HTTP/1.1.
 
 [Robin Marx of KU Leuven](https://www.linkedin.com/in/rmarx/) ([@programmingart on Twitter](https://twitter.com/programmingart)) explains how HTTP/3 changes things from the perspective of API designers and consumers. There are two main areas where HTTP/3 changes the way how HTTP APIs are behaving:
 
