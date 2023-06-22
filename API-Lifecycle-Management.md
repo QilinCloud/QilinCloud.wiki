@@ -1,3 +1,13 @@
+# Table of contents
+
+- [General](#general)
+- [Important aspect](#important-aspect)
+- [Deprecation and Sunsetting](#deprecation-and-sunsetting)
+- [Implementation](#implementation)
+- [Best practice](#best-practice)
+
+***
+
 # General
 Qilin.Cloud APIs go through lifecycle like all products. They get created, see some usage, get improved over time based on you feedback and product management and sometimes -eventually- they will be discontinued. This may either be the case because an improved (but different) API is available, or it simply may not make sense anymore to distribute the API.
 
