@@ -29,9 +29,25 @@ Short term rate limits look at the number of requests per second and are used to
 
 Due to their time sensitivity, short term rate limits need a mechanism to identify different consumers without relying heavily on external context. Due to the nature, that Qilin.Cloud consumer may call the APIs from many different servers, we've choosen to use the subscription as a robust way to identify different consumers.
 
-
 ## Quota management
+
+Unlike short term rate limits, long term quotas measure consumers utilization of Qilin.Cloud API over longer durations such as per day. Quotas are not designed to prevent a spike from overwhelming the API services. Rather, quotas regulate Qilin.Cloud APIs resources by ensuring each consumer stays within their agreed contract terms. Besides quota obligations, historical trends in consumers behaviors can be used for spam detection and automatically blocking users who may be violating Qilin.Cloud APIs terms of services (TOS).
+
+### Use cases for Qilin.Cloud API quota limits:
+
+- Block intentional abuse such as sending spam or scraping
+- Reduce unintentional abuse while allowing a consumers usage to burst if needed
+- Ensuring a customer infrastructure bill does not rake up by consuming too many resources
+- Enforce contract terms of service
+
+### Identifier
+
+Due to the nature, that Qilin.Cloud consumer may call the APIs from many different servers, we've choosen to use the subscription as a robust way to identify different consumers.
 
 ## Conclusion
 
+Quotas and rate limits are two tools that enable Qilin.Cloud to better manage and protect the API resources. Yet, rate limits are different from quotas in terms of business use case. It's critical to understand the differences and limitations of each. 
+
 # Qilin.Cloud API limitations
+
+
