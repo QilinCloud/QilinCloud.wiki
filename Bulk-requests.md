@@ -39,7 +39,7 @@ An example entity would be:
    "message": "is running boy",
    "progress": "35",
    "total": "100",
-   "pingAfter": "2019-05-01T13:25:12+0200",
+   "checkAgainAfter": "2019-05-01T13:25:12+0200",
    "links": [
       {
          "rel": "self",
