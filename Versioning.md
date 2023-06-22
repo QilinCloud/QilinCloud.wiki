@@ -5,7 +5,7 @@
 - [URL](#url)
 - [Backwards compatibility](#backwards-compatibility)
 - [Forwards compatibility](#forwards-compatibility)
-  * [Postel's Law](#postel-s-law)
+  * [Postel's Law](#postels-law)
 - [Supporting old versions](#supporting-old-versions)
 - [Deprecation and Sunsetting](#deprecation-and-sunsetting)
 
