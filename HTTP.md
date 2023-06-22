@@ -1,4 +1,6 @@
-# Currently
+# Version
+
+## Currently
 Right now Qilin.Cloud API is supporting:
 
 - HTTP/2
@@ -10,7 +12,7 @@ Right now Qilin.Cloud API is supporting:
 
 ***
 
-# HTTP/3
+## HTTP/3
 We are constantly monitoring the development of the [HTTP/3](https://en.wikipedia.org/wiki/HTTP/3) protocol and plan to integrate it into Qilin.Cloud API as soon as possible. As a protocol, its already finished, but as a [standard (RFC 9114)](https://www.rfc-editor.org/rfc/rfc9114.html), it is in its last stages of the publication process (state: `proposed standard` on Thursday 22nd of June 2023). Some browsers and servers are already supporting HTTP/3, Qilin.Cloud is currently awaiting Microsoft Azure API Management to also officially support HTTP/3.
 
 HTTP/3 is an even more radical re-thinking of HTTP than HTTP/2 was. It replaces the TCP protocol (which is the transport protocol underlying most Internet protocols) and uses the User Datagram Protocol (UDP) as a foundation instead.
@@ -27,11 +29,11 @@ If you’re interested in more details and explanations, check out this video in
 
 [![What is HTTP/3 and how does it make HTTP faster?](https://img.youtube.com/vi/FlnXJQ_TgXE/maxresdefault.jpg)](https://www.youtube.com/watch?v=FlnXJQ_TgXE)
 
-# gRPC
+## gRPC
 
 As Qilin.Cloud uses [gRPC](https://grpc.io/) for some internal microservices, we are currently thinking of also releasing this in parallel for some of Qilin.Cloud public APIs. A lot of common languages are already supporting gRPC, so we are planning to wait first of HTTP/3 support, than gRPC on HTTP/3 and after that starting to implement gRPC for some of Qilin.Cloud public APIs.
 
-## Official supported languages
+### Official supported languages
 
 | Language | OS | Compilers / SDK |
 | --- | --- | --- |
@@ -51,3 +53,17 @@ As Qilin.Cloud uses [gRPC](https://grpc.io/) for some internal microservices, we
 
 _Source: https://grpc.io/docs/#official-support_
 _(on Thursday 22nd of June 2023)_
+
+# Status codes
+
+Qilin.Cloud API is using [standardized HTTP status codes](https://www.restapitutorial.com/httpstatuscodes.html) with a body only if needet (it also can be empty). 
+
+There may be custom HTTP status codes like 230-299, 310-399, 460-490, 520-590. Details about that you can find at the concrete interface implementation and [endpoint documentation](https://documentation.api.qilin.cloud/).
+
+# Methods
+
+Each endpoint implements different HTTP methods. The information aboout which are allowed and how to use them can be found in the [endpoint documentation](https://documentation.api.qilin.cloud/).
+
+Our basic concern is that basically all HTTP Methods are allowed in the [standardized way](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
+
+💡 _Note that these methods should behave as specified by their [standardized meaning (idempotency)](http://restcookbook.com/HTTP%20Methods/idempotency/)._
