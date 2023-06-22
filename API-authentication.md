@@ -1,3 +1,11 @@
+# Table of Contents
+- [Authentication types](#authentication-types)
+  * [bearer](#bearer)
+  * [API key](#api-key)
+- [User management](#user-management)
+
+***
+
 # Authentication types
 There are 2 ways for authentication among the Qilin.Cloud API:
 
