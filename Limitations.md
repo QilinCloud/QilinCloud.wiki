@@ -14,6 +14,20 @@ Short term rate limits are focused on protecting Qilin.Cloud infrastructure from
 
 ## Rate limits
 
+Short term rate limits look at the number of requests per second and are used to protect against short and intense volume bursts.
+
+⚠️ _Due to the distributed nature of our throttling architecture, rate limiting is never completely accurate. The difference between the configured and the actual number of allowed requests varies based on request volume and rate, backend latency, and other factors._
+
+### Use cases for Qilin.Cloud API rate limits:
+
+- Protect downstream services from being overloaded by traffic spikes
+- Increase availability and prevent certain against DDoS attacks from bringing down Qilin.Cloud API
+- Provide a time buffer to handle capacity scaling operations
+- Ensure consistent performance for consumers and even out load on databases and other dependent services
+
+### Identifier
+
+Due to their time sensitivity, short term rate limits need a mechanism to identify different consumers without relying heavily on external context. Due to the nature, that Qilin.Cloud consumer may call the APIs from many different servers, we've choosen to use the subscription as a robust way to identify different consumers.
 
 
 ## Quota management
