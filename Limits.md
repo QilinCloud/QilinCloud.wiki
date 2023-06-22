@@ -3,7 +3,7 @@ A high volume of calls on any API service at any given time would increase serve
 
 Qilin.Cloud ensures this by relying on 2 processes:
 
-- Rate limits
+- [Rate limits](https://github.com/QilinCloud/QilinCloud/wiki/Limits#rate-limits)
 - Quota management
 
 # Explanation and differences
