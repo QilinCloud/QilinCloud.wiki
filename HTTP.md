@@ -1,7 +1,7 @@
 # Table of Contents
 - [Version](#version)
   * [Currently](#currently)
-  * [HTTP/3](#http-3)
+  * [HTTP/3](#http3)
   * [gRPC](#grpc)
     + [Official supported languages](#official-supported-languages)
 - [Status codes](#status-codes)
