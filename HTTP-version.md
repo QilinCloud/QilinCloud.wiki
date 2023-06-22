@@ -26,3 +26,28 @@ On top of this, it places a new connection-oriented transport protocol called [Q
 If you’re interested in more details and explanations, check out this video in which Robin Marx explains the issues, how they affect HTTP API, and how HTTP/3 addresses those issues:
 
 [![What is HTTP/3 and how does it make HTTP faster?](https://img.youtube.com/vi/FlnXJQ_TgXE/maxresdefault.jpg)](https://www.youtube.com/watch?v=FlnXJQ_TgXE)
+
+# gRPC
+
+As Qilin.Cloud uses [gRPC](https://grpc.io/) for some internal microservices, we are currently thinking of also releasing this in parallel for some of Qilin.Cloud public APIs. A lot of common languages are already supporting gRPC, so we are planning to wait first of HTTP/3 support, than gRPC on HTTP/3 and after that starting to implement gRPC for some of Qilin.Cloud public APIs.
+
+## Official supported languages
+
+| Language | OS | Compilers / SDK |
+| --- | --- | --- |
+| C/C++ | Linux, Mac | GCC 7.3.1+, Clang 6+ |
+| C/C++ | Windows 10+ | Visual Studio 2019+ |
+| C# | Linux, Mac | .Net Core, Mono 4+ |
+| C# | Windows 10+ | .Net Core, NET 4.5+ |
+| Dart | Windows, Linux, Mac | Dart 2.12+ |
+| Go | Windows, Linux, Mac | Go 1.13+ |
+| Java | Windows, Linux, Mac | Java 8+ (KitKat+ for Android)|
+| Kotlin.js | Windows, Linux, Mac | Kotlin 1.3+ |
+| Node.js | Windows, Linux, Mac | Node v8+ |
+| Objective-C |macOS 10.10+, iOS 9.0+ | Xcode 12+ |
+| PHP | Linux, Mac | PHP 7.0+ |
+| Python | Windows, Linux, Mac | Python 3.7+ |
+| Ruby | Windows, Linux, Mac | Ruby 2.3+ |
+
+_Source: https://grpc.io/docs/#official-support_
+_(on Thursday 22nd of June 2023)_
