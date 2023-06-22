@@ -72,3 +72,7 @@ Exceeding the quota limit results in a `403 Forbidden` response status code and 
 
 If you are experiencing repeated difficulties with the quota limit, please [contact us](mailto:development@marcossoftware.com) for an individual discussion and optional adjustment of this subscriptions quota limit.
 
+## Best practice
+
+We strongly recommend to split your requests over the day and avoid sending all of them at once.
+Make use of the batching functionality of the most endpoints and collect individual requests for some minutes before sending them to the API as a big batch (if possible within the business limitations of the process).
