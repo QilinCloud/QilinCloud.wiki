@@ -1,3 +1,22 @@
+# Table of Contents
+
+- [General](#general)
+- [Explanation and differences](#explanation-and-differences)
+  * [Rate limit vs quota management](#rate-limit-vs-quota-management)
+  * [Rate limits](#rate-limits)
+    + [Use cases for Qilin.Cloud API rate limits:](#use-cases-for-qilincloud-api-rate-limits-)
+    + [Identifier](#identifier)
+  * [Quota management](#quota-management)
+    + [Use cases for Qilin.Cloud API quota limits:](#use-cases-for-qilincloud-api-quota-limits-)
+    + [Identifier](#identifier-1)
+  * [Conclusion](#conclusion)
+- [Qilin.Cloud API limitations](#qilincloud-api-limitations)
+  * [Rate limits](#rate-limits-1)
+  * [Quota management](#quota-management-1)
+  * [Best practice](#best-practice)
+
+***
+
 # General
 A high volume of calls on any API service at any given time would increase server resource consumption and can lead into processing for whole community. If the load is due to an unauthorized intrusion it would be a chaos. Thus, limiting becomes extremely important for any API service to stay healthy.
 
