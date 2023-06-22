@@ -18,3 +18,6 @@ Short term rate limits are focused on protecting Qilin.Cloud infrastructure from
 
 ## Quota management
 
+## Conclusion
+
+# Qilin.Cloud API limitations
