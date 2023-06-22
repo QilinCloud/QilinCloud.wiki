@@ -1,3 +1,13 @@
+# Table of Contents
+
+- [General](#general)
+- [Maximum amount](#maximum-amount)
+- [Responses](#responses)
+  * [Check the result state](#check-the-result-state)
+  * [Best-practice](#best-practice)
+
+***
+
 # General 
 We recommend to bulk requests, so your application do not struggle with rate limits or quota limits.
 For buld requests, you collect requests to the same endpoint for a given amount in time (for example for 1 minute or even up to 1 hour) and then send it as a bulk request to Qilin.Cloud API endpoint.
