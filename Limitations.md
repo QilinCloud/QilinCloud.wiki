@@ -75,4 +75,4 @@ If you are experiencing repeated difficulties with the quota limit, please [cont
 ## Best practice
 
 We strongly recommend to split your requests over the day and avoid sending all of them at once.
-Make use of the batching functionality of the most endpoints and collect individual requests for some minutes before sending them to the API as a big batch (if possible within the business limitations of the process).
+Make use of the [bulk functionality](https://github.com/QilinCloud/QilinCloud/wiki/Bulk-requests) of the most endpoints and collect individual requests for some minutes before sending them to the API as a big batch (if possible within the business limitations of the process).
