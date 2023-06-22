@@ -22,9 +22,9 @@ Example:
 
 where:
 
-**major** is used for a breaking change,
-**minor** is used for some addet functionality - non breaking,
-**patch** is used for some bugfixing - non breaking.
+- **major** is used for a breaking change,
+- **minor** is used for some addet functionality - non breaking,
+- **patch** is used for some bugfixing - non breaking.
 
 # URL
 
