@@ -1,3 +1,11 @@
+# Table of Contents
+
+- [Description](#description)
+- [Examples](#examples)
+- [Restrictions](#restrictions)
+
+***
+
 # Description
 When you create a connector, you can submit you own, custom headers in each request to Qilin.Cloud API.
 Typically, these will help you and us, if problems occur to quickly find the right spot and the right solution.
