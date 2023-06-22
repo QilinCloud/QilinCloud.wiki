@@ -20,6 +20,12 @@ Example:
 
 `v1.0.1`
 
+where:
+
+**major** is used for a breaking change,
+**minor** is used for some addet functionality - non breaking,
+**patch** is used for some bugfixing - non breaking.
+
 # URL
 
 This is the scheme for all Qilin.Cloud API endpoints:
