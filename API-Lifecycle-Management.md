@@ -32,4 +32,6 @@ The mechanisms presented here are easy to use. Qilin.Cloud APIs will integrate 2
 | deprecation | 2023-06-21T13:45:09.5983972Z |
 | sunset | 2023-12-31T23:59:59.9999999Z|
 
+# Best practice
+
 We suggest to use this information in you application and inform the user about deprecation and sunset date in the UI of your application and also send yourself a warning, that there is a newer API version which needs to be implementend till sunset-header-value.
