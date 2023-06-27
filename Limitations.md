@@ -79,7 +79,7 @@ For some endpoints the rate limit is lower to ensure the best quality for all AP
 
 | Endpoint | HTTP method | max request per time unit |
 | --- | --- | --- |
-| / | / | / |
+| all | all | 20/s |
 
 _(Right now all endpoints have the same rate limit, but Qilin.Cloud may change this in the future. Please have a look on this wiki page every now and then.)_
 
