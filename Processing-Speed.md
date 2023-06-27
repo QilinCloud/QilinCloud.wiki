@@ -16,9 +16,9 @@ While most reconciliation scenarios are often fast enough at normal speed, diffe
 
 ## Examples
 
-Creating new products: normal processing speed
-Updating inventory close to zero: increased processing speed
-Updating critical legal information: very high processing speed
+- Creating new products: normal processing speed
+- Updating inventory close to zero: increased processing speed
+- Updating critical legal information: very high processing speed
 
 # Different processing speeds
 
@@ -36,6 +36,10 @@ There is a separate endpoint within the [Platform-API](https://github.com/QilinC
 💡  _As the increased speeds are achieved through parallelisation on the MessageQueue, these can **only work for [bulk requests](https://github.com/QilinCloud/QilinCloud/wiki/Bulk-requests)**. Terefore you should never run a single request (a request with only one object) at an increased processing speed._
 _The increased processing speed would be billed without generating any advantage for you._
 _Only use the fast or hyper speed if you send sufficiently large bulk requests to the Qilin.Cloud APIs._
+
+## Example
+
+If a collection of 1000 bulk requests where each containing 500 objects is sent to Qilin.Cloud and its triggering updates on 30 destination channels (= 15,000,000 destination updates) and would have 30 days processing time under _normal_ speed, the same task is processed in < 8h when choosing _hyper_ speed.
 
 # Choose processing speed
 
