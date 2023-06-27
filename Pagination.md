@@ -29,9 +29,9 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
    "prev": "&pageSize=10&pageIndex=6",
    "next": "&pageSize=10&pageIndex=8",
    "last": "&pageSize=10&pageIndex=22"
-    }
+}
 ```
 
 # Defaults
 
-You will find our default pageSize in this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
+You will find our default `pageSize` in this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
