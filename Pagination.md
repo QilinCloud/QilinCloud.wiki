@@ -5,6 +5,8 @@
 - [Example](#example)
 - [Default & Maximum](#default--maximum)
 
+***
+
 # General
 
 In some cases, requests results in a very large amount of returned resources (e.g. orders, products, ...). To ensure quick result times and small network load, interfaces may return a list with resources and a way to navigate these lists.
