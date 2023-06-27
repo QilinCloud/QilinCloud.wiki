@@ -3,6 +3,7 @@
 - [General](#general)
   * [Examples](#examples)
 - [Different processing speeds](#different-processing-speeds)
+- [Enable processing speed](#enable-processing-speed)
 - [Choose processing speed](#choose-processing-speed)
 - [Error handling](#error-handling)
 
@@ -40,6 +41,15 @@ _Only use the fast or hyper speed if you send sufficiently large bulk requests t
 ## Example
 
 If a collection of 1000 bulk requests where each containing 500 objects is sent to Qilin.Cloud and its triggering updates on 30 destination channels (= 15,000,000 destination updates) and would have 30 days processing time under _normal_ speed, the same task is processed in < 8h when choosing _hyper_ speed.
+
+# Enable processing speed
+
+Before you can work with different processing speeds, you have to enable the speed-level.
+This must be done by the Qilin-Cloud [Platform-API](https://github.com/QilinCloud/API-Platform) at the [processing speed](https://documentation.api.qilin.cloud/openapi/platform/tag/Processing-Speed/) endpoint.
+
+You also have to choose a budget for each speed-level, which is on a monthly base.
+We recommend to choose a small budget for the first tests and after you have successfully tested each of your business scenarios, we recommend that you update the budget to a value that is sufficiently high but does not represent an unnecessarily high cost risk.
+
 
 # Choose processing speed
 
