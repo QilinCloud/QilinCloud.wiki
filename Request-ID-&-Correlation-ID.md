@@ -1,3 +1,12 @@
+# Table of Contents
+
+- [General](#general)
+- [X-Request-ID](#x-request-id)
+- [X-Correlation-ID](#x-correlation-id)
+- [Differences](#differences)
+
+***
+
 # General
 
 When it comes to unexpected behaviour, it's a powerfull way to explore what happened if you have as much information as detailed as possible.
