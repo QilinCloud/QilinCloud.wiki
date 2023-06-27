@@ -3,6 +3,7 @@
 - [General](#general)
   * [Examples](#examples)
 - [Different processing speeds](#different-processing-speeds)
+  * [Example](#example)
 - [Enable processing speed](#enable-processing-speed)
 - [Choose processing speed](#choose-processing-speed)
 - [Error handling](#error-handling)
