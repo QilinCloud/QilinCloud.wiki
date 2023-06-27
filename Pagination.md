@@ -3,7 +3,7 @@
 - [General](#general)
 - [Pagination](#pagination)
 - [Example](#example)
-- [Defaults](#defaults)
+- [Default & Maximum](#default--maximum)
 
 # General
 
