@@ -34,4 +34,4 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
 
 # Defaults
 
-You will find our default `pageSize` in this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
+You will find our default `pageSize` on this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
