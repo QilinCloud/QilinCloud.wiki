@@ -3,6 +3,7 @@
 - [General](#general)
 - [Pagination](#pagination)
 - [Example](#example)
+- [Defaults](#defaults)
 
 # General
 
@@ -30,3 +31,7 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
    "last": "&pageSize=10&pageIndex=22"
     }
 ```
+
+# Defaults
+
+You will find our default pageSize in this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
