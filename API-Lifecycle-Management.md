@@ -44,4 +44,4 @@ The mechanisms presented here are easy to use. Qilin.Cloud APIs will integrate 2
 
 # Best practice
 
-We suggest to use this information in you application and inform the user about deprecation and sunset date in the UI of your application and also send yourself a warning, that there is a newer API version which needs to be implementend till sunset-header-value.
+We suggest to use this information in you application and inform the user about deprecation and sunset date in the UI of your application and also send yourself a warning, that there is a newer [API version](https://github.com/QilinCloud/QilinCloud/wiki/API-Versioning) which needs to be implementend till sunset-header-value.
