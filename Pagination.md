@@ -36,6 +36,6 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
 
 # Default & Maximum
 
-You will find Qilin.Cloud default `pageSize` on this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-and-Defaults)
+You will find Qilin.Cloud default `pageSize` on this wiki page: [Timeouts & Defaults](https://github.com/QilinCloud/QilinCloud/wiki/Timeouts-&-Defaults)
 
 The maximum allowed value for `pageSize` is 500.
