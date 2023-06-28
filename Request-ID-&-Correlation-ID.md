@@ -10,11 +10,11 @@
 # General
 
 When it comes to unexpected behaviour, it's a powerfull way to explore what happened if you have as much information as detailed as possible.
-Especially when a requests is going its path through a variety of processes and procedures, it is helpfull to find every every modification on the data among this path.
+Especially when a requests is going its path through a variety of processes and procedures, it is helpfull to find every modification on the data among this path.
 
-Therefore, Qilin.Cloud, has implemented two request identifiers.
+Therefore, Qilin.Cloud, has implemented two identifiers for this.
 
-When a customer submits a bug report or requests assistance (under specific routes), they only need to provide the request ID. With this information, all details such as exact route information, ingress payload, egress payload, intermediate steps, modifiers, identifiers, status codes and so on can be obtained from the Qilin.Cloud logs.
+When a customer submits a bug report or requests support, they only need to provide the request ID. With this information, all details such as exact route information, ingress payload, egress payload, intermediate steps, modifiers, identifiers, status codes and so on can be obtained from the Qilin.Cloud logs.
 
 # X-Request-ID
 
