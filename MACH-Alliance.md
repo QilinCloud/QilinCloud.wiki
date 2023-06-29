@@ -1,3 +1,17 @@
+# Table of Contents
+
+- [MACH architecture](#mach-architecture)
+- [The MACH Alliance](#the-mach-alliance)
+  * [Manifesto](#manifesto)
+- [MACH Global Research 2023](#mach-global-research-2023)
+  * [Inability to Innovate is Stifling Competitiveness in a Time of Economic Volatility](#inability-to-innovate-is-stifling-competitiveness-in-a-time-of-economic-volatility)
+  * [MACH-advanced companies move faster](#mach-advanced-companies-move-faster)
+  * [US is catching up with Europe](#us-is-catching-up-with-europe)
+  * [Time and money spent on upgrades is an expensive ongoing problem](#time-and-money-spent-on-upgrades-is-an-expensive-ongoing-problem)
+  * [Investment is increasingly moving from front- to back-end](#investment-is-increasingly-moving-from-front-to-back-end)
+
+***
+
 ![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/b78515c4-1334-48fe-acb6-efe6f2d5cbaf)
 
 # MACH architecture
