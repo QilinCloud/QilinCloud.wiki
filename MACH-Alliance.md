@@ -8,7 +8,7 @@
   * [MACH-advanced companies move faster](#mach-advanced-companies-move-faster)
   * [US is catching up with Europe](#us-is-catching-up-with-europe)
   * [Time and money spent on upgrades is an expensive ongoing problem](#time-and-money-spent-on-upgrades-is-an-expensive-ongoing-problem)
-  * [Investment is increasingly moving from front- to back-end](#investment-is-increasingly-moving-from-front-to-back-end)
+  * [Investment is increasingly moving from front- to back-end](#investment-is-increasingly-moving-from-front--to-back-end)
 
 ***
 
