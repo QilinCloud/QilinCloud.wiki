@@ -12,3 +12,5 @@ topics:
 - connectors
 - processors
 - process chains/trees
+- endpoint subscriptions
+- backchannel
