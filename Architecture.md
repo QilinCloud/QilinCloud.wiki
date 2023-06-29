@@ -1,11 +1,14 @@
 to be done.
 
-topics
+topics:
 
-api
-n:n
-celonis
-nifi
-ingress & egress
-messagebroker
-log
+- api
+- n:n
+- celonis
+- nifi
+- ingress & egress
+- messagebroker
+- log
+- connectors
+- processors
+- process chains/trees
