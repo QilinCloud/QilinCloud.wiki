@@ -2,13 +2,13 @@
 
 - [Change is a constant](#change-is-a-constant)
 - [The monolith](#the-monolith)
-- [First of all, the head needs some "Composable Thinking"](#first-of-all--the-head-needs-some--composable-thinking)
-  * [Status Quo: Brick by Brick building further Monoliths?](#status-quo--brick-by-brick-building-further-monoliths)
+- [First of all, the head needs some "Composable Thinking"](#first-of-all-the-head-needs-some-composable-thinking)
+  * [Status Quo: Brick by Brick building further Monoliths?](#status-quo-brick-by-brick-building-further-monoliths)
   * [Monolith against Business](#monolith-against-business)
   * [Monolith against Customer](#monolith-against-customer)
 - [Advantages of Composable Thinking](#advantages-of-composable-thinking)
-- [„Composable Technology“ and „Composable Architecture“](#-composable-technology--and--composable-architecture)
-- [Wind of Change: The Composable Enterprise Model](#wind-of-change--the-composable-enterprise-model)
+- [„Composable Technology“ and „Composable Architecture“](#composable-technology-and-composable-architecture)
+- [Wind of Change: The Composable Enterprise Model](#wind-of-change-the-composable-enterprise-model)
 - [Conclusion](#conclusion)
 
 ***
