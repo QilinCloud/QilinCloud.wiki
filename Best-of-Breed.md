@@ -1,3 +1,21 @@
+# Table of Contents
+
+- [Terminology](#terminology)
+- [General](#general)
+- [Cherry picking](#cherry-picking)
+- [Advantages of Best of Breed](#advantages-of-best-of-breed)
+  * [The best-of-breed approach offers numerous decisive advantages for companies](#the-best-of-breed-approach-offers-numerous-decisive-advantages-for-companies)
+    + [Personalisation](#personalisation)
+    + [Risk minimisation](#risk-minimisation)
+    + [Lower costs](#lower-costs)
+    + [Independence](#independence)
+    + [Specialisation](#specialisation)
+    + [Employee satisfaction](#employee-satisfaction)
+    + [Integration](#integration)
+- [Conclusion](#conclusion)
+
+***
+
 # Terminology
 
 The term "_best of breed_" refers to business software and stands for the philosophy of picking the best solution from each application area and integrating it into one's own IT infrastructure instead of relying on one manufacturer.
