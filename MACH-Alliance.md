@@ -47,3 +47,28 @@ Customer expectations are disrupting every market, and traditional enterprise te
 
 [>> Read the full manifesto](https://machalliance.org/manifesto)
 
+# MACH Global Research 2023
+
+## Inability to Innovate is Stifling Competitiveness in a Time of Economic Volatility
+
+Key Finding From MACH Alliance Annual Survey of Global IT Decision Makers
+
+- Legacy is still holding companies back, with one in five companies spending over half their IT budget on upgrades
+- 87% of those who have increased MACH are more responsive and ahead of the competition
+- US leadership lacks understanding of MACH benefits despite the biggest legacy debt
+
+**MARCH 22, 2023** - SAN FRANCISCO and NEW YORK and LONDON and AMSTERDAM and BERLIN - MACH Alliance, the group of independent tech companies dedicated to advocating for open, best-of-breed technology ecosystems, today released the results of its third-annual Enterprise MACHified research, conducted by independent research firm [MEL Research](https://melresearch.co.uk/) in December and January.
+
+The study surveyed 500 tech leaders from Australia, France, Germany, UK and the US to understand how MACH investment has accelerated over the past 12 months and what impact that is having on organizations’ ability to thrive in a difficult economy. The output shows the urgency to innovate in order to stay ahead in a rapidly changing business environment, with MACH (Microservices, API-first, Cloud-native SaaS, Headless) as a means to respond to economic volatility.
+
+## MACH-advanced companies move faster
+
+Four in five decision makers state that volatility in the economy has impacted their organizations’ attitude toward MACH. This has been one of the key drivers behind 85 percent of organizations increasing the percentage of their MACH infrastructure in the past 12 months. Those companies cite increased ability to respond to changes in the market faster, to build and implement new functionality quicker and reduced costs. They’re also more likely to say their infrastructure is keeping up with customer demands and that they’re ahead of the competition than those with lower MACH adoption rates.
+
+## US is catching up with Europe
+
+A lack of board/leadership support is more likely to be a barrier to MACH adoption in the US than the overall sample (32% versus 27%). This could signal that MACH is facing a perception challenge in the US among non-IT professionals, indicating the need for education and awareness to highlight the value and benefits it can provide. At the same time, US organizations which believe they are significantly ahead of their competition are more likely to have significantly increased the proportion of their infrastructure which is MACH (47 percent), than those who haven’t (26 percent).
+
+While the survey shows a decline in the proportion of budgets that are being spent on technology upgrades since 2022 in the UK and Germany (from 39 percent to 32 percent in the UK, and from 36 percent to 31 percent in Germany), this has increased in the US (from 37 percent to 41 percent). Companies in the US also report the largest proportion of legacy tech. With 41 percent of organizations’ IT ecosystems still being legacy on average, there is a clear need for tools which can enable them to improve the ability to upgrade infrastructures at speed.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/4d789c40-7d49-4364-bcbd-07478cf2781f)
