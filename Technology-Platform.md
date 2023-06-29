@@ -3,7 +3,7 @@
 - [What is a technology platform](#what-is-a-technology-platform)
 - [Technology platform definition](#technology-platform-definition)
 - [Benefits of a modern platform](#benefits-of-a-modern-platform)
-- [When do you need a cloud technology platform?](#when-do-you-need-a-cloud-technology-platform-)
+- [When do you need a cloud technology platform?](#when-do-you-need-a-cloud-technology-platform)
 - [Technology platform components](#technology-platform-components)
   * [Developer interface](#developer-interface)
   * [Data insights](#data-insights)
