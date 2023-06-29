@@ -58,3 +58,7 @@ There are many reasons why developers and its company will decide that they need
 4. **They want to take advantage of cloud capabilities.** As a result of new and expanding capabilities, there is now significant momentum behind cloud computing deployment. One of the big attractions is a modern cloud technology platform with elasticity, high performance, security, and privacy.
 
 5. **They want to ensure a secure, compliant cloud solution.** Security concerns rank top in many surveys involving cloud adoption and ensuring data, integration, and all access points are secure is key to strengthening against hackers – also to maintaining compliance with local laws and enabling sophisticated access security for employees, customers, and partners.
+
+# Technology platform components
+
+The modern technology platform has many different possible components. These components can be anything from products designed for specific functionality to individual platforms that can stand alone or be part of an integrated package. These components or layers are vital for a modern, cloud-based technology platform.
