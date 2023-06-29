@@ -25,6 +25,7 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
 "pagination": {
    "pageSize": 10,
    "pageIndex": 7,
+   "totalPages": 22,
    "totalItem": 212,
    "self": "&pageSize=10&pageIndex=7",
    "first": "&pageSize=10&pageIndex=1",
