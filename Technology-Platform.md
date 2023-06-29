@@ -1,3 +1,20 @@
+# Table of Contents
+
+- [What is a technology platform](#what-is-a-technology-platform)
+- [Technology platform definition](#technology-platform-definition)
+- [Benefits of a modern platform](#benefits-of-a-modern-platform)
+- [When do you need a cloud technology platform?](#when-do-you-need-a-cloud-technology-platform-)
+- [Technology platform components](#technology-platform-components)
+  * [Developer interface](#developer-interface)
+  * [Data insights](#data-insights)
+  * [Products](#products)
+  * [Integration](#integration)
+  * [Database](#database)
+  * [Deployment](#deployment)
+- [Technology stack: Bringing it all together](#technology-stack--bringing-it-all-together)
+
+***
+
 # What is a technology platform
 
 _Since the advent of computer technology, business applications have provided organizations with the tools to overcome common business challenges. Over decades, applications have radically changed, while the following has remained consistent: business apps are more often purchased based on functionality rather than the underlying technology. But what’s become clear is that legacy applications that lack the support of a robust technology platform often create unanticipated problems. When it comes to your business-critical applications, the underlying technology platform is now more critical than ever._
