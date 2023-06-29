@@ -122,6 +122,6 @@ With a Composable Commerce architecture, companies are well prepared for future 
 This is accompanied by extensive change management and initially increased costs in the transformation phase. This is part of the risk, which is further minimised with trusted system integrators for consulting, analysis and design of architectures as well as the right approach.
 
 Because companies rarely start from a greenfield site, a step-by-step transition through hybrid system worlds lends itself to the transition.
-Many manufacturers are already adapting their software to make it cloudnative. Microservices, API-first, Composable and Headless ([MACH](https://github.com/QilinCloud/QilinCloud/wiki/MACH-Alliance)) are the most important keywords for the new software evaluations. Experienced service providers and software integrators provide valuable guidance on how to get started with Composable Business.
+Many manufacturers are already adapting their software to make it cloudnative. Microservices, API-first, Cloudnative and Headless ([MACH](https://github.com/QilinCloud/QilinCloud/wiki/MACH-Alliance)) are the most important keywords for the new software evaluations. Experienced service providers and software integrators provide valuable guidance on how to get started with Composable Business.
 
 Companies will be rewarded with a flexible, individual and easily customisable ecosystem for their unique business, which meets modern trading requirements.
