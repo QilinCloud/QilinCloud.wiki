@@ -28,5 +28,5 @@ Having this, sub accounts must be created by using the [Platform API](https://gi
 
 We recommend to not use the initial SA API key under any circumstances in productive environments.
 There you should generate fine granulated sub accounts at least for:
-- each member in you team working with Qilin
-- each external application or service working with Qilin
+- each member in you team working with Qilin.Cloud
+- each external application or service working with Qilin.Cloud
