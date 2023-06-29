@@ -19,7 +19,7 @@ to be done.
 
 # Connector
 
-(the green region in the picture)
+_(the green region in the picture)_
 
 - A connector is channel-specific.
 - A connector is never hosted in Qilin.Cloud (that means a connector must be hosted for example on premise of the connector user, on infrastructure from the developer of the connector, on professional hosting infrastructure of a third party hoster, and so on ...)
