@@ -24,7 +24,7 @@ An open protocol to allow secure authorization in a simple and standard method f
 
 # User management
 Each account will get 1 initial SA API key after registration.
-With this sub accounts must be created by using the [Platform API](https://github.com/QilinCloud/API-Platform).
+Having this, sub accounts must be created by using the [Platform API](https://github.com/QilinCloud/API-Platform).
 
 We recommend to not use the initial SA API key under any circumstances in productive environments.
 There you should generate fine granulated sub accounts at least for:
