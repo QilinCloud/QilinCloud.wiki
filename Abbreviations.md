@@ -16,6 +16,9 @@
 * DX
 * UI
 * UX
+* ETL
+* DOE
+* EMS
 * RFC
 * QUIC
 * gRPC
