@@ -1,1 +1,25 @@
-to be done
+* ERP
+* CRM
+* API
+* PIM
+* OMS
+* QMS
+* WMS
+* AI
+* ML
+* MACH
+* SDK
+* SOLID
+* QC
+* QA
+* DI
+* DX
+* UI
+* UX
+* RFC
+* QUIC
+* gRPC
+* TOS
+* KPI
+* HR
+* DB
