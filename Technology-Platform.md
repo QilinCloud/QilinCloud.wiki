@@ -11,7 +11,7 @@
   * [Integration](#integration)
   * [Database](#database)
   * [Deployment](#deployment)
-- [Technology stack: Bringing it all together](#technology-stack--bringing-it-all-together)
+- [Technology stack: Bringing it all together](#technology-stack-bringing-it-all-together)
 
 ***
 
