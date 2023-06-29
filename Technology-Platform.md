@@ -62,3 +62,45 @@ There are many reasons why developers and its company will decide that they need
 # Technology platform components
 
 The modern technology platform has many different possible components. These components can be anything from products designed for specific functionality to individual platforms that can stand alone or be part of an integrated package. These components or layers are vital for a modern, cloud-based technology platform.
+
+## Developer interface
+
+The top level of the platform defines the way developers work with the system inside and outside Qilin.Cloud. Developer interaction is an important level because it is the starting point of interaction and determines how productive a developer will be in completing tasks. It also affects how they feel about the system and the work.
+
+The developer interaction consists of two parts: the developer interface (DI) and the developer experience (DX). The DI is how the developer interacts with the system. For Qilin.Cloud, this is the visual interface provided to control process chains and processors, as well as the various APIs. 
+
+On the other hand, the DX is the personal experience of a developer when using the system. The degree of intuitiveness and usability of the design has a significant impact on the productivity of the developer. With increasingly user-friendly applications and familiarity with social media, today's developers demand simplified and highly personalised experiences that meet their individual needs. Direct communication between external developers of products based on the Qilin.Cloud technology platform, as well as Qilin.Cloud's internal developers, is key to high DX. This Github platform therefore serves the collaboration between internal and external developers like you - so Qilin.Cloud can respond precisely to your needs and wishes.
+
+## Data insights
+
+Data insights have become a driving reason to move to modern tech platform. Businesses today need to have accurate, real-time information at decision-makers’ fingertips. Unfortunately, companies found that the information they were getting from their legacy systems was out-of-date and incorrect. Today, more than ever, companies require self-service reporting and analytics that make it easy for individuals to query the system for specific, up-to-the-minute data across multiple databases and rapidly turn data into insights to help make better decisions. Technology platforms provide this vital layer of information. In addition, technology platforms can serve as a gateway for all data through their central role in the system and thus enable predictive analytics.
+
+**Qilin.Cloud goes even further:**
+
+We believe that [process mining](https://github.com/QilinCloud/QilinCloud/wiki/Process-Mining) is the key for the successfully businesses of the future. When current data and logs of process chains are analysed automatically, not only can bottlenecks be detected as quickly as possible, but also the ability to have these processes easily modulated automatically followed by automatic A/B tests to evaluate the success of the modulation, resulting in a self-healing system that minimises unnecessary costs.
+
+## Products
+
+The products layer provides functionality for performing business tasks. Products can span the enterprise – for example through ERP or CRM – or address a narrower scope, such as departmental accounts payable. At a glance, software providers behind the products may look similar, but the technology platform can be radically different underneath. It is this difference that significantly impacts how the system performs and is updated. Modern technology platforms efficiently respond to cross-enterprise business process changes and allow users to modify functionality using [low-code](https://en.wikipedia.org/wiki/Low-code_development_platform) or [no-code](https://en.wikipedia.org/wiki/No-code_development_platform) development methods. 
+
+Today, products are increasingly being transformed by artificial intelligence and machine learning. These technologies help automate and enhance routine tasks, so staff members are free to focus on more challenging work. In addition to productivity improvements, organizations benefit from better insights and predictive analysis.
+
+## Integration
+
+No matter how well a business’s ERP system or applications are developed, they need the capability to integrate with other systems, especially from other vendors’ CRM, HR, PIM, OMS, WMS, QMS, shop, marketplace, socialmedia, logistics, payment and procurement systems. The integration may be simple, such as an extension of the core functionality with third-party features and functions or industry-specific add-ons designed to work seamlessly with the primary system. In other cases, the work could be more complicated, involving integration with another ERP or CRM application or a customer’s proprietary systems. The ease of the initial integration and maintenance depends on the application programming interfaces (APIs). API platforms in modern technology stacks provide the framework for simple, scalable, and secure access to other cloud or on-premise systems.
+
+## Database 
+
+Data storage and management have always been critical components of a technology platform. Legacy ERP systems worked well in the past but cannot keep up with the current explosion of Big Data. The hybrids model of in-memory databases and on-disk databases that Qilin.Cloud uses provides the speed that is required at the lowest possible cost for the business. 
+
+The need for better security is another crucial consideration for modern [data management](https://en.wikipedia.org/wiki/Data_management), as the technology platform controls valuable data assets, user access, [governance](https://en.wikipedia.org/wiki/Governance), metadata management and more.
+
+## Deployment
+
+This final layer must support all deployment options – including cloud and on-premise computing. Cloud platforms are now the most popular choice for new software application functionality. Not only do they require minimal hardware management by the customer, much of the deployment of applications is run in secure, virtual instances for the customer, including data backup and additional resources when required. The beauty of modern cloud managed services is the cloud vendor provides the management and deployment of the hardware and software resources to provide their customers with common services for programs and databases.
+
+# Technology stack: Bringing it all together
+
+In the old [best-of-breed](https://github.com/QilinCloud/QilinCloud/wiki/Best-of-Breed) generation, the enterprise would select each component (or platform) based on its features and functions. They would then design and build integrations between the [components](https://github.com/QilinCloud/QilinCloud/wiki/Composable-Commerce) to maintain each of those interfaces whenever a change was made. 
+
+However, today’s enterprise can utilize a modern technology stack with world-class [components](https://github.com/QilinCloud/QilinCloud/wiki/Composable-Commerce) that work together on one integrated platform. This leaves the responsibility of designing, developing, and maintaining the integration up to the technology platform provider.
