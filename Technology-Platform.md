@@ -52,6 +52,9 @@ There are many reasons why developers and its company will decide that they need
 
 2. **They are expecting enterprise volume and/or Big Data growth.** A fast-growing company expects a significant increase in transaction volume and the growth of [Big Data](https://en.wikipedia.org/wiki/Big_data), making moving to a scalable cloud platform a wise overall business decision.
 
-3. **They want to lower the total cost of ownership.** Old technology, both hardware and software, requires a great deal of maintenance and very skilled technical people that may or may not be available or cost-effective. With a cloud platform, the vendor often takes care of the maintenance for you, freeing up cost and your staff to work on the growth of your business. 
-They want to take advantage of cloud capabilities. As a result of new and expanding capabilities, there is now significant momentum behind cloud computing deployment. One of the big attractions is a modern cloud technology platform with elasticity, high performance, security, and privacy.
-They want to ensure a secure, compliant cloud solution. Security concerns rank top in many surveys involving cloud adoption and ensuring data, integration, and all access points are secure is key to strengthening against hackers – also to maintaining compliance with local laws and enabling sophisticated access security for employees, customers, and partners.
+3. **They want to lower the total cost of ownership.** Old technology, both hardware and software, requires a great deal of maintenance and very skilled technical people that may or may not be available or cost-effective. With a cloud platform, the vendor often takes care of the maintenance for you, freeing up cost and your staff to work on the growth of your business.
+
+ 
+4. **They want to take advantage of cloud capabilities.** As a result of new and expanding capabilities, there is now significant momentum behind cloud computing deployment. One of the big attractions is a modern cloud technology platform with elasticity, high performance, security, and privacy.
+
+5. **They want to ensure a secure, compliant cloud solution.** Security concerns rank top in many surveys involving cloud adoption and ensuring data, integration, and all access points are secure is key to strengthening against hackers – also to maintaining compliance with local laws and enabling sophisticated access security for employees, customers, and partners.
