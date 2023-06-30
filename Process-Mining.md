@@ -96,3 +96,24 @@ The era of ‘growth at all cost’ is over. Today, every single department in e
 So every department in those businesses has to optimize for efficiency. But while most departments intuitively know that their process isn’t quite working, they often don’t know how to find the value opportunities that really move the needle. 
 
 Because their tools weren’t designed for it.
+
+# What process mining does better
+
+Process mining helps you capture hidden value opportunities across your core business processes. 
+
+It’s like an X-ray of your business, providing companies with the insights they need to not only visualize how their processes actually run, but understand where opportunities lie, which could have the biggest impact, and how to take action on them and measure the results.
+
+There are several benefits to process mining. The technology enables you to:
+
+- **_Get complete visibility over your processes_**: Get a 100% objective, real-time view of your processes based on the data in your IT systems, to find, frame, and capture value opportunities - without argument.
+
+- **_Quantify the impact of process improvement_**: So you can demonstrate value before and after implementing a fix.
+
+- **_Get stakeholder alignment_**: Make data-driven suggestions complete with expected ROI — driving stakeholder buy-in and alignment.
+
+- **_Prioritize initiatives effectively_**: Prioritize and direct energy and resources as needed by quantifying the value that stands to be gained.
+
+# Object-Centric Process Mining (OCPM)
+
+*The next big thing in process mining*
+
