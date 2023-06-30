@@ -135,6 +135,28 @@ As individual business objects, or cases, within a process move through our tech
 
 The Process mining technology picks up these breadcrumbs by ingesting Qilin.Cloud logs of these events and visually reconstructing what’s happening in the process.
 
+### 2. Process discovery
+
+Now that we’ve gathered all of our data, the magic of process mining can start to happen.
+
+Process mining uses those event logs to produce an end-to-end visualization of the process that superimposes every step that every case took as it moved through the cycle into one visualization. This is sometimes called a **digital twin** of the organization.
+
+It’s a chronological sequence of events that shows all of the different paths that cases took to get from the beginning of the process to the end. Each unique path is called a **variant**, with variants that don’t follow a standard or accepted path being called **deviations**.
+
+**Process discovery** allows you to explore this interactive process map and see all of the different variants.
+
+You can zoom out and see all of the different variants, which often number in the hundreds or thousands — we affectionately refer to this as the “spaghetti” diagram.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/cf152a74-6e93-4e91-90d0-8f9fc49d7396)
+
+Or, you can zoom in on the **happy path**, which is the way we would expect the process to look and, hopefully, the most common variant.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/1e7f433e-4c01-4c10-a95e-6eac1a5c0ac1)
+
+You can slice and dice the process anyway you’d like to see how it’s really running.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/07456ec3-313d-4beb-b772-a711ad6f7e3c)
+
 
 
 # Object-Centric Process Mining (OCPM)
