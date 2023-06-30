@@ -38,6 +38,8 @@ A process is **a series of actions or steps repeated in a progression from a def
 
 **Every business process step leaves a digital footprint** in Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform). It is using this data that our process mining software works **to create a living picture of what your actual processes really look like** — which does not always match the definition you might have worked out in process mapping workshops.
 
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/ede7b673-139a-4052-9c24-ca2e2d0ae459)
+
 # What are common business processes?
 
 Common business processes include Purchase-to-Pay (P2P), Order-to-Cash (O2C) or Customer Service processes, for instance. And while nearly every company has some version of these processes as the backbone of their business, there are many others that support a company’s daily operations, including:
