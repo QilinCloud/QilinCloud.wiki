@@ -186,6 +186,28 @@ Or you can explore the process as-is and allow Qilin.Cloud to automatically surf
 
 ### 4. Process benchmarking
 
+**Process benchmarking** allows you to compare process performance across two different dimensions.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/bb497e54-29a4-43c7-b07a-adb87a92731a)
+
+You might want to look at the time it takes to process an invoice in two different countries, or the throughput time of a purchase order from one supplier versus another.
+
+With process benchmarking, you can start to identify best practices and share them across geographies, business units, and teams.
+
+### 5. Conformance checking
+
+Conformance checking gives you the ability to define your preferred path, and see where processes are deviating from it.
+
+This is where the distance between the process “as defined” and “as is” becomes clear. You can understand the percentage of cases that conform to your desired process, and the percentage that don’t. You can know intervene when steps are being skipped, executed in the wrong order, or taking longer than expected at a certain stage of the process.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/23c75b37-cd48-40f8-821e-732174868e5e)
+
+As you make improvements, conformance checking helps you measure how many more cases are running through the process in the optimal way.
+
+## The next step: how to move from process mining to action
+
+
+
 # Object-Centric Process Mining (OCPM)
 
 *The next big thing in process mining*
