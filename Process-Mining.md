@@ -210,6 +210,26 @@ Now that you know how process mining works, it’s time to move from simply unde
 
 Once you’ve used process mining to gain visibility into a process, you can start to ask questions like:
 
+- Where do we need to change activities or steps?
+- Which activities could potentially be automated?
+- How do we need to redesign the process?
+- Which actions will drive better outcomes?
+
+You’ll get the most value out of process mining by using it as part of a larger set of tools and initiatives for improving overall business execution.
+
+## Measures of process efficiency
+
+- **_Reduce time_**
+- **_Cut costs_**: Lower the amount of investment required to operate the process
+- **_ Minimize waste_**: Reduce the amount of resources consumed by the process
+- **_Improve quality_**: Increase the total value delivered by a process
+
+## Ways to change processes
+
+- **_Standardization_**: Reduce variations to ensure that processes are being executed in the same way across the organization
+- **_Streamlining_**: Reduce the number and complexity of the steps in a process
+- **_ Optimization_**: Adjust the process to optimize it for a certain KPI
+- **_Automation_**: Reduce the amount of human effort by automating steps and actions within a process workflow
 
 # Object-Centric Process Mining (OCPM)
 
