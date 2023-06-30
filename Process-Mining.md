@@ -97,6 +97,8 @@ So every department in those businesses has to optimize for efficiency. But whil
 
 Because their tools weren’t designed for it.
 
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/cdeda6f0-229c-4910-ad83-0cebfe598f9b)
+
 # What process mining does better
 
 Process mining helps you capture hidden value opportunities across your core business processes. 
