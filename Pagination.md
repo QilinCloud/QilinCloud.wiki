@@ -30,10 +30,17 @@ For pagination, the basic query parameter `pageSize`(e.g. `?pageSize=10`) can be
    "self": "&pageSize=10&pageIndex=7",
    "first": "&pageSize=10&pageIndex=1",
    "prev": "&pageSize=10&pageIndex=6",
-   "next": "&pageSize=10&pageIndex=8",
+   "next": "&pageSize=10&pageIndex=8"
    "last": "&pageSize=10&pageIndex=22"
 }
 ```
+
+# Estimated result count
+
+⚠️ `totalItems`, `totalPages` and `last` are estimations and may be sometimes not 100% acurate. Qilin.Cloud is using this technique, to generate very fast pagination results (and therefore faster results at all when calling the APIs) by estimating the total count of results from the databases metadata, instead of actual count it. Especially when it comes to results with millions of objects (or tables that got trillions of rows), the estimation is magnitues faster.
+
+For creating your exit condition when iterating through the results of an API, you should use `totalItems`, `totalPages` and `last` only as a guide (and maybe use it for some rough progressbar in your UI). It is advisable to set the exit condition so that the iteration only ends when no more data are returned from the next page.
+
 
 # Default & Maximum
 
