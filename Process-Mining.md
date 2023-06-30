@@ -235,3 +235,14 @@ You’ll get the most value out of process mining by using it as part of a large
 
 *The next big thing in process mining*
 
+To understand how processes are interconnected — and how to improve them holistically — early adopters have started to embrace Object-Centric Process Mining (OCPM).
+
+OCPM is a revolutionary new approach invented by Prof. Wil van der Aalst, allowing businesses to: 
+
+- View all business activities from any perspective using a single source of truth. 
+- Discover new value opportunities that live at the intersection points of processes and departments. 
+- Move from two-dimensional views of processes to a three-dimensional and dynamic view of the entire business.
+
+If you want to understand in details what challenges Object-Centric Process Mining solves, and how it’s going to redefine today’s execution of end-to-end business processes, read the [whitepaper from our partner celonis by Prof. Wil van der Aalst](https://assets.ctfassets.net/zmrtlfup12q3/3ocxcGPuVbPOCR1ZFKQ0ON/12e0a52c2c07fcb826e443f9b669fb76/OBJECT-CENTRIC-PROCESS-MINING_WHITEPAPER_FINAL_LD.pdf)
+
+[![What is Object-Centric Process Mining Video](https://img.youtube.com/vi/5PES99aVpW4/0.jpg)](https://www.youtube.com/watch?v=5PES99aVpW4)
