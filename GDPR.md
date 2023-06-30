@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [General](#general)
-- [Qilin.Cloud is a processor, API consumer is a controller](#qilincloud-is-a-processor--api-consumer-is-a-controller)
+- [Qilin.Cloud is a processor, API consumer is a controller](#qilincloud-is-a-processor-api-consumer-is-a-controller)
 - [Delete personal data](#delete-personal-data)
 
 ***
