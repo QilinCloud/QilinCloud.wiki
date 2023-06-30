@@ -4,8 +4,8 @@
 - [Model definition](#model-definition)
   * [JSON error message response format](#json-error-message-response-format)
   * [Format details](#format-details)
-    + [_BadRequestExceptionModel_](#-badrequestexceptionmodel-)
-    + [_QilinError_](#-qilinerror-)
+    + [_BadRequestExceptionModel_](#badrequestexceptionmodel)
+    + [_QilinError_](#qilinerror)
 
 ***
 
