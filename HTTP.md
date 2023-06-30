@@ -77,4 +77,4 @@ Each endpoint implements different HTTP methods. The information aboout which ar
 
 Our basic concern is that basically all HTTP Methods are allowed in the [standardized way](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
 
-💡 _Note that these methods should behave as specified by their [standardized meaning (idempotency)](http://restcookbook.com/HTTP%20Methods/idempotency/)._
+💡 _Note that these methods should behave as specified by their [standardized meaning (idempotency)](https://restcookbook.com/HTTP%20Methods/idempotency/)._
