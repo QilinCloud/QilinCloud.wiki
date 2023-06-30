@@ -206,6 +206,9 @@ As you make improvements, conformance checking helps you measure how many more c
 
 ## The next step: how to move from process mining to action
 
+Now that you know how process mining works, it’s time to move from simply understanding processes to improving them.
+
+Once you’ve used process mining to gain visibility into a process, you can start to ask questions like:
 
 
 # Object-Centric Process Mining (OCPM)
