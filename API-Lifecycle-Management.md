@@ -21,7 +21,7 @@ You can look at this as the equivalent of the expiration dates you find on food 
 
 # Deprecation and Sunsetting
 
-Looking at Qilin.Cloud APIs there are two useful pieces of information that can are exposed in our APIs:
+Looking at Qilin.Cloud APIs there are two useful pieces of information that are used in our APIs:
 
 - _**Deprecation**_ means that the API is no longer recommended for use, even though it is still operational. This may be because it will be discontinued, or because a new version of the API is available, and consumers are encouraged to switch to that newer version. See [RFC Draft: Deprecation Header](https://datatracker.ietf.org/doc/html/draft-dalal-deprecation-header) for more details.
 - _**Sunsetting**_ means that the API will be shut down, meaning that at the announced time, the API will no longer be available. This is a hard stop for consumers who should be able to plan ahead regarding how they are going to handle this. See [RFC 8594: Sunset Header](https://datatracker.ietf.org/doc/html/rfc8594) for more details.
