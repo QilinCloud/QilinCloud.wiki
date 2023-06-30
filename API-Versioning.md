@@ -40,7 +40,8 @@ where:
 - **patch** is used for some bugfixing - non breaking.
 
 
-💡 **Each segmnet can consist of up to 4 numbers**, so the maximum version is v9999.9999.9999.
+💡 **Each segmnet can consist of up to 4 numbers**, so the maximum version is 
+`v9999.9999.9999`.
 
 # URL
 
