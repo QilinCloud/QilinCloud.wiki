@@ -36,6 +36,63 @@ Process mining is the technology at the heart of Qilin.Cloud, enabling enterpris
 
 Let’s get back to basics by defining processes first. 
 
-A process is *a series of actions or steps repeated in a progression from a defined or recognized 'start' to a defined or recognized 'finish'*. The purpose of a process is to establish and maintain a commonly understood flow that allows a task to be completed as efficiently and consistently as possible.
+A process is **a series of actions or steps repeated in a progression from a defined or recognized 'start' to a defined or recognized 'finish'**. The purpose of a process is to establish and maintain a commonly understood flow that allows a task to be completed as efficiently and consistently as possible.
 
-*Every business process step leaves a digital footprint* in Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform). It is using this data that our process mining software works *to create a living picture of what your actual processes really look like* — which does not always match the definition you might have worked out in process mapping workshops.
+**Every business process step leaves a digital footprint** in Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform). It is using this data that our process mining software works **to create a living picture of what your actual processes really look like** — which does not always match the definition you might have worked out in process mapping workshops.
+
+# What are common business processes?
+
+Common business processes include Purchase-to-Pay (P2P), Order-to-Cash (O2C) or Customer Service processes, for instance. And while nearly every company has some version of these processes as the backbone of their business, there are many others that support a company’s daily operations, including:
+
+- Accounts Payable processes
+- Accounts Receivable processes
+- Procurement Processes
+- Order Management processes
+- Inventory Management processes
+
+These are just a sample, of course. Moreover, different companies define certain processes differently depending on their business needs, the systems they use, and other variables.
+
+By their nature, **processes are not static** — nor do they always follow the path defined for them. Even the best-made plans go awry, and over time these deviations can become the rule without attention to continuous process improvement and business process management. 
+
+**Dynamic markets also force change**: customer expectations, new product lines, acquisitions, changing geographies, and any number of other things can impact a process’ ability to perform at well as it should. This is where process mining comes in, as it enables process owners to find and capture hidden value opportunities in their business processes by giving them complete real-time visibility. 
+
+# The shortfalls of other technologies
+
+## Business Process Mapping
+
+Provides some insight into processes, but it’s lengthy, subjective, and outdated as soon as it’s completed.
+
+## RPA
+
+Helps you reduce man hours, but automating a poor process will get you poor results, faster.
+
+## BI
+
+Helps you understand your data, but does not analyze root causes of process problems, and so can’t detect value opportunities and take action on them in real time.
+
+# Process mining use cases
+
+Process mining use cases are almost infinite given the technology cuts across multiple business functions and industries. 
+
+For instance, process mining can make the supply chain more resilient by eliminating inefficiencies. Process mining also has a big role to play in sustainability efforts. 
+
+Any function can be made more efficient and use cases for process mining are continually evolving. 
+
+Common use cases today include:
+
+- Process excellence to uncover hidden value opportunities, fast. 
+- Finance, to speed up transformation efforts and delivers quarter-on-quarter results.
+- Supply chain, to help increase resiliency.
+- Shared services, to drive the evolution from cost center to always-on value magnet.
+- System transformation, to de-risk and accelerate all phases of migration journeys.
+- Sustainability, to reduce shipping emissions and drive sustainable spend management.
+
+These use cases are seen across multiple process mining customers in industries including automotive, consumer, energy, financial services, healthcare, manufacturing, professional services, retail, telco and media, life sciences, pharma, travel and transportation. 
+
+# Why process mining has become a business necessity
+
+The era of ‘growth at all cost’ is over. Today, every single department in every company needs to cut costs and optimize for efficiency. Year on year, quarter on quarter, month on month.
+
+So every department in those businesses has to optimize for efficiency. But while most departments intuitively know that their process isn’t quite working, they often don’t know how to find the value opportunities that really move the needle. 
+
+Because their tools weren’t designed for it.
