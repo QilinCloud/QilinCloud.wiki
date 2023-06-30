@@ -39,6 +39,9 @@ where:
 - **minor** is used for some addet functionality - non breaking,
 - **patch** is used for some bugfixing - non breaking.
 
+
+💡 **Each segmnet can consist of up to 4 numbers**, so the maximum version is v9999.9999.9999.
+
 # URL
 
 This is the scheme for all Qilin.Cloud API endpoints:
