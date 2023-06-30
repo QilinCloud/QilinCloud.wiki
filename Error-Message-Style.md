@@ -59,3 +59,42 @@ _QilinError_
 | ReferenceTo | string | No | Optional: Shows you a reference on which fields this error occured |  
 | AdditionalInformation | string | No | Optional: Some additional information |  
 | Options | Dictionary<string, List<object>> | No | Optional: A list of additional options related to this error. |  
+
+_Enum(ErrorCode)_
+
+| Value | Description |
+| --- | --- |
+| Unknown | an unknown error that is not possible to categorize |
+| NotSupported | this error occurs, when a choosen functionality is not supported |
+| TemporaryError | this error gets resolved automatically, just wait a little bit and retry |
+| InvalidData | The data that was processed in Qilin.Cloud where not valid |
+| InvalidFormat | The data that was processed in Qilin.Cloud had a wrong format |
+| APIError | The was an error in the API modules |
+| MarketplaceError | A marketplace channel returend some error |
+| ERPError | An ERP channel returned some error |
+| ShopError | A shop channel returned some error |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
