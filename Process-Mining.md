@@ -157,7 +157,34 @@ You can slice and dice the process anyway you’d like to see how it’s really 
 
 ![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/07456ec3-313d-4beb-b772-a711ad6f7e3c)
 
+### 3. Process analytics
 
+Process analytics allow you to understand the root causes of process inefficiencies, and to quantify their impact on your KPIs.
+
+You can start to get the answers to questions about the causes of process inefficiencies:
+
+- Where are the bottlenecks?
+- Why are cases running late?
+- Which resources are overloaded?
+- Which activities are often skipped?
+- Which resources create deviations?
+
+Or about the impact of process variants:
+
+- How does a certain variant affect a process KPI like operational cost?
+- How does automation, or lack thereof, impact the process cycle time?
+- How does a specific business action (e.g. customer credit block) impact a business KPI (e.g. on-time delivery rate)
+- What percentage of cases are conforming to the established process?
+
+If you have assumptions about the inefficiencies, you can verify them. There are views and components that allow you to filter, slice and dice, and drill down into the data.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/c4ee7d4e-64cb-4bc7-af79-7a8a223d2c49)
+
+Or you can explore the process as-is and allow Qilin.Cloud to automatically surface the most impactful inefficiencies for you using AI and machine learning.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/27d1091f-e0d6-45bd-8e62-93899546d962)
+
+### 4. Process benchmarking
 
 # Object-Centric Process Mining (OCPM)
 
