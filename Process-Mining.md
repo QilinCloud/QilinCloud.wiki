@@ -12,8 +12,6 @@ Want a quick wrap-up? Enjoy this video of our partner [celonis](https://www.celo
 
 Process mining works by extracting knowledge from Qilin.Cloud's event logs, in order to visualize business processes — and their every variation — as they run.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXHow Does Process Mining Work?
-
 # There are many benefits to process mining
 
 - **_Objective, fact-based insights_**: It offers objective, fact-based insights, derived from actual data, to help you audit, analyze, and improve your existing business processes
@@ -112,6 +110,32 @@ There are several benefits to process mining. The technology enables you to:
 - **_Get stakeholder alignment_**: Make data-driven suggestions complete with expected ROI — driving stakeholder buy-in and alignment.
 
 - **_Prioritize initiatives effectively_**: Prioritize and direct energy and resources as needed by quantifying the value that stands to be gained.
+
+# How Does Process Mining Work?
+
+Since the rise of databases and transactional systems like ERPs, companies have invested in digitizing processes and optimizing them to run more efficiently.
+
+In most cases, companies have outlined the way that these processes should run in an ideal world. But the way they actually run in the real world... can be a very different story.
+
+The problem is many organizations aren’t able to see and understand what’s happening in these processes on a day-to-day basis, so they can’t identify the difference between the process “as is” and “as expected.”
+
+And as they say, you can’t fix what you can’t see.
+
+## Process mining step-by-step
+
+### 1. Data ingestion
+
+Modern business processes are incredibly complex. They run across a variety of systems that use different types of data, have different users, and belong to different departments.
+
+Most process mining tools provide a few different methods for getting this data from the underlying systems. In its most basic form, a user can simply export an event log from a system as a .csv and upload it to the process mining tool. But Qilin.Cloud uses the most advanced approach to deliver real-time data ingestion to continuously sync process data by it's own designed event logging mechanisms.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/6109ec6c-3c51-40fe-9f62-c1a2d2b0ee08)
+
+As individual business objects, or cases, within a process move through our technology platform, they leave a trail of breadcrumbs — whether it’s an invoice making its way from “requested” to “paid,” or a customer service ticket going from “submitted” to “resolved.” Throughout the stages of the cycle, these cases leave behind digital footprints, which are called events.
+
+The Process mining technology picks up these breadcrumbs by ingesting Qilin.Cloud logs of these events and visually reconstructing what’s happening in the process.
+
+
 
 # Object-Centric Process Mining (OCPM)
 
