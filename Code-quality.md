@@ -223,3 +223,27 @@ Qilin.Cloud automate vulnerability scanning through CI/CD pipelines with [sonarc
 We have implemented DevSecOps into our CI/CD pipeline to identify such vulnerabilities before deployed to a production system.
 
 # Bug Bounty Program
+
+Bug bounty programs, also called vulnerability reward programs (VRP), are initiatives that enable ethical hackers to use their technical skills to discover vulnerabilities in a company's network and get paid depending on the severity. Bug bounties enable organizations to harness the combined expertise of hackers from all around the world.
+
+## The benefits of a bug bounty program
+
+Bug bounty programs open organizations up to an array of talent, meaning organizations are not reliant on the limitations of their own testing methodologies, which might overlook certain vulnerabilities. Bug bounty programs are usually continuous -- the organization defines the scope and the bug bounty program exists for the lifetime of those in-scope services. This way, new vulnerabilities are discovered quickly, and organizations don't have to wait until the next pen testing cycle.
+
+Organizations also only pay for each discovered vulnerability. If a company has a secure network, it can be extremely good value for money. The combined time hackers spend testing your network will likely exceed a standard pen test. When critical or high-risk vulnerabilities are discovered, however, the payment must be enough to incentivize skilled hackers to continue testing the system.
+
+Qilin.Cloud has a bug bounty programm on [bugcrowd.com/qilincloud](https://bugcrowd.com/qilincloud).
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/d889fff3-4eec-4d7a-906c-b29e1908b7f0)
+
+## The challenges of a bug bounty program
+
+Bug bounty programs come with their own challenges. They are hard to manage and expensive to run if an organization does not plan accordingly or lacks cybersecurity maturity.
+
+As mentioned, organizations pay for each unique vulnerability disclosure. While also a potential benefit, costs can skyrocket if a network has multiple vulnerabilities. Security teams can also quickly become inundated with vulnerability reports due to the influx of people checking their network. These reports must be validated and then mitigated, which can be time-consuming.
+
+Another challenge of bug bounty programs is organizations don't benefit from the close relationships that are[established with a pen testing team that knows the company's network. Enterprises usually have vulnerabilities with mitigating factors that are not visible from the outside or are considered an accepted risk. These can be explained to pen testers and adapted accordingly. In bug bounty programs, hackers have no knowledge of these vulnerabilities.
+
+If your company is planning to create a bug bounty program, it must also consider trust. Inviting thousands of ethical hackers to target your network may put personal data at risk, especially if a serious vulnerability is discovered. Your company should ask, "Do we trust hackers to safely delete the data they've discovered?"
+
+# Penetration testing
