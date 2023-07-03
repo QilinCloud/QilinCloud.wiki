@@ -1,3 +1,15 @@
+# Table of Contents
+
+- [General](#general)
+- [Closed vs. open platforms](#closed-vs-open-platforms)
+- [Open commerce advantages](#open-commerce-advantages)
+- [Speed of innovation](#speed-of-innovation)
+- [Security and quality in the open](#security-and-quality-in-the-open)
+- [Avoiding lock-in](#avoiding-lock-in)
+- [Total cost of ownership](#total-cost-of-ownership)
+
+***
+
 # General
 Fron our point of view, open commerce is the future of e-commerce. 
 
