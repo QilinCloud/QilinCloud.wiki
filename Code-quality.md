@@ -234,8 +234,6 @@ Organizations also only pay for each discovered vulnerability. If a company has 
 
 Qilin.Cloud has a bug bounty programm on [bugcrowd.com/qilincloud](https://bugcrowd.com/qilincloud).
 
-![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/d889fff3-4eec-4d7a-906c-b29e1908b7f0)
-
 ## The challenges of a bug bounty program
 
 Bug bounty programs come with their own challenges. They are hard to manage and expensive to run if an organization does not plan accordingly or lacks cybersecurity maturity.
@@ -246,4 +244,73 @@ Another challenge of bug bounty programs is organizations don't benefit from the
 
 If your company is planning to create a bug bounty program, it must also consider trust. Inviting thousands of ethical hackers to target your network may put personal data at risk, especially if a serious vulnerability is discovered. Your company should ask, "Do we trust hackers to safely delete the data they've discovered?"
 
-# Penetration testing
+# Penetration Testing
+
+## What is penetration testing
+
+**Penetration testing** (or pentesting for short) is a type of security testing that is used to test the insecurity of a Company Environment. Whether it is an application or a network environment, it also attempts to exploit the vulnerabilities to determine whether unauthorized access or other malicious activity is possible. If a system is not secured, then any attacker can disrupt or take authorized access to that system.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/d889fff3-4eec-4d7a-906c-b29e1908b7f0)
+
+## Types of penetration testing
+
+- PCI Penetration Testing
+- Network Penetration Testing
+- Application Penetration Testing
+- Wireless Penetration Testing
+- Infrastructure Penetration Testing
+
+Penetration testing is an essential feature that needs to be performed regularly for securing the functioning of a system. In addition to this, it should be performed whenever −
+
+- Security system discovers new threats by attackers.
+- You add a new network infrastructure.
+- You update your system or install new software.
+- You relocate your office.
+- You set up a new end-user program/policy.
+
+Many clients have incorrect assumptions about penetration testing. They often schedule this type of project under false expectations, such as:
+
+- After a penetration test, the company will be safe.
+- A penetration test will find all of my vulnerabilities in its environment.
+- A single penetration testing is enough for future business.
+
+Companies who do penetration tests for these reasons do not get the real benefits of this service, and practically they will face disappointing outcomes in the future.
+
+Unfortunately, every business works in a different way, and the value of conducting a penetration test varies in each case. Some businesses might manage IT security in a different way than others, and therefore a penetration test might be relevant in different ways. However, it is possible to find some common ground which will almost certainly apply to every organization.
+
+## Manage the risk properly
+For many organizations, one of the most popular benefits of penetration testing is that it will give you a baseline to work upon to cure the risk in a structured and optimal way. A penetration test will show you the list of vulnerabilities in the target environment and the risks associated with it. A high order evaluation of the risk will be performed so that the vulnerabilities can be reported as High/Medium/Low-risk issues.
+
+The sequence of the risk will help you to tackle the highest risks first, and then others.
+
+## Increase business continuity
+Business continuity is the prime concern for any successful organization. A break in the business continuity can happen for many reasons. Lack of security loopholes is one of them.
+
+Insecure systems suffer more breaches in their availability than the secured ones. Today attackers are hired by other organizations to stop the continuity of business by exploiting the vulnerabilities to gain the access and to produce a denial of service condition which usually crashes the vulnerable service and breaks the server availability.
+
+## Protect clients, partners, and third parties
+
+A security breach can affect not only the target organization but also their associated clients, partners and third parties working with it. Especially when there is a security breach in technology platforms like Qilin.Cloud.
+
+However, if company schedules a penetration test regularly and takes necessary actions towards security, it will help professionals build trust and confidence in the organization.
+
+## Helps to evaluate security investment
+Penetration testing helps take a picture of the current security posture and an opportunity to identify potential breach points.
+
+The penetration test will give us an independent view of the effectiveness of existing security processes, ensuring that configuration management practices have been followed correctly.
+
+This is an ideal opportunity to review the efficiency of the current security investment. What needs to be improved and what is working and what is not working and how much investment needed to build the more secure environment in the organization. 
+
+## Help protect public relationships and guard the reputation of a company
+
+A good public relationship and company reputation are built up after taking many years struggle and hard work and with a huge amount of investment. This can be suddenly changed due to a single security breach. The viewpoint of the public for an organization is very sensitive to security issues and can have destructive consequences which may take years to repair. So if a proper penetrating test is conducted on a regular basis, it can create a strong wall for the unauthorized attackers who always tried to penetrate and gain the access in any organization.
+
+## Comply with regulation or security certification
+
+PCI DSS addresses penetration testing to relevant systems performed by qualified penetration testers.
+
+The compliance section in the ISO27001 standard requires managers and system owners to perform regular (after every six months) security reviews and penetration tests, undertaken by competent testers.
+
+## Helps to tests cyber-defense capability
+
+During a penetration test, the target company’s security team should be able to detect multiple attacks and respond accordingly on time. Furthermore, if an intrusion is detected, the security and forensic teams should start investigations, and the penetration testers should be blocked and their tools removed.
