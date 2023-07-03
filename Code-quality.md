@@ -41,6 +41,8 @@ Some of the code quality evaluation platforms like [SonarCloud](#quality-gates) 
 
 Also, there are practices where you can enforce the development team to check linting before committing the code, reducing the overall iteration time. You can do that for example by adding the linter execution at git pre-commit hooks.
 
+Qilin.Cloud developers are using [ReSharper](https://www.jetbrains.com/resharper/) and [sonarlint](https://www.sonarsource.com/products/sonarlint).
+
 # Define Coding Standards
 
 Defining standards has a positive impact on any organization or team. So it’s the same for software development as well. Defining the coding standard helps organizations organize and sheers the software development team’s focus to meet quality goals.
@@ -59,6 +61,8 @@ Besides, it’s also essential to establish values for the team to improve quali
 🗣️ "Always leave the campground cleaner than you found it. If you find a mess on the ground, you clean it up regardless of who might have made it" — _Robert C. Martin, The Boy Scout Rule, Chapter 8_
 
 This is an excellent analogy to tell your team to ensure that they don’t leave half-done code.
+
+An good example of how Qilin.Cloud is defining internal coding standards is by the using of the [SOLID principle](https://en.wikipedia.org/wiki/SOLID).
 
 # Right Balance of Comments
 
@@ -81,11 +85,25 @@ In addition, well-supported libraries tend to have better documentation, which c
 
 Finally, using a well-supported library can give you peace of mind knowing that your code is compatible with the latest version of the library.
 
+A good example of Qilin.Cloud using highly-supported libraries is the use of [redis](https://redis.io/).
+
 # Test Automation
 
 Testing code is essential for writing quality code. Automating the testing will help to reduce the manual overheads of repetitive testing. However, this doesn’t mean that we can eliminate manual testing.
 
+-> Semiautomated Unit-, Integration- and End2End-tests
+-> positive tests / negative tests / destructive tests in aware of false positive results / false negative results
+
 # Manual Code Review
+
+-> clean as you code
+-> 4-eyes approval on QC
+
 # Quality Gates
+
+-> sonarcloud
+
 # Vulnerability Scanning
+
+-> sonarcloud
 
