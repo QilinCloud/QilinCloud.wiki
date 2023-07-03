@@ -195,9 +195,23 @@ With CaYC the responsibility for new code stays with the developer who wrote it.
 
 # Quality Gates
 
--> sonarcloud
+Quality gates set up conditions and guidelines that indicate if the project is analyzed to see if it meets the necessary criteria to move into the next phase.
+
+Quality Gate help identifies the quality issues in code and blocks bad code before reaching the production environment. Following activities, we typically carried out in Quality Gates.
+
+- Measure Test Coverage and ensure it’s above a certain level.
+- Execute automated tests (Unit, Integration, E2E).
+- Execute static code analysis.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/bc7e59b4-4704-4fc3-b166-e2884c5a7560)
+
+However, it is essential to understand the execution time and place these gates at the right place in the CI/CD pipeline.
+
+For example, we can execute Unit Tests, Static Code Quality Analysis on top of the Pull Request while running Integration Tests and E2E tests after merging the code or periodically depending on the time and resources it requires.
+
+Qilin.Cloud is using [sonarcloud](https://sonarcloud.io/) quality gate tests after each PR.
 
 # Vulnerability Scanning
 
--> sonarcloud
+
 
