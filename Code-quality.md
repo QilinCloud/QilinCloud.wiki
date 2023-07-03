@@ -50,6 +50,17 @@ Regardless of the choice to use a closed or open platform, sometimes change is n
 TCO is perhaps the most misunderstood and abused metric across the commerce landscape – it’s magical how every platform manages to have the best/lowest TCO, right? However, the purported TCO advantages of black box systems are offset by two categories of cost: the literal cost of licensing, transaction, and extension fees, and the insidious opportunity cost of not being able to deliver or to drive exactly what your customers need due to the limitation of closed platforms.
 
 # Use a Linter
+
+The use of linter will help you to avoid many problems. As we all know, linters reads the codes and gives errors and warnings if the code is not compliant with the language’s specific standard defined. We recommend to use it directly in your IDE.
+
+Popular IDEs such as VS Code, JetBrains, Atom has numerous integrations and add-ons for code lint. For example, VS Code has [linting for Python](https://code.visualstudio.com/docs/python/linting), [JS lint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), and other popular programming languages.
+
+🗣️ _When adding Linting for an existing code base, I would recommend starting with a minimal ruleset. Then you can add more rules gradually based on manual code review findings._
+
+Integrate Linter tools with the CI process help teams to enforce code quality and establish governance. We can do it with CI/CD tools such as Jenkins, Azure DevOps, Bamboo, etc. Few examples for automated linter are [flake8](https://flake8.pycqa.org/en/latest/), [black](https://github.com/psf/black), [pre-commit](https://pre-commit.com/).
+
+Some of the code quality evaluation platforms like SonarCloud also provide the linter to run at the IDE level, imposing the same rule set defined for the platform in one place.
+
 # Define Coding Standards
 # Right Balance of Comments
 # Highly-Supported Libraries
