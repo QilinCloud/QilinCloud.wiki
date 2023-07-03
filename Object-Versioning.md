@@ -1,3 +1,11 @@
+# Table of Contents
+
+- [General](#general)
+- [Usage](#usage)
+- [Object History](#object-history)
+
+***
+
 # General
 
 When it comes to creating a conector for Qilin.Cloud, it is often important to know, if a object the connector got from Qilin.Cloud has changed since it's last occurence. Since not every connector provides this functionality (because of the lack of hashing mechanismes, filtering out to delta updates or even because of security mechanisms to upload all objects periodically), Qilin.Cloud is working with a versioning on each object.
@@ -14,9 +22,21 @@ This field is an simple integer which increases by any:
 access.
 _(Delete also, because Qilin.Cloud is working with soft delete mechanisms)_.
 
+```json
+{
+   "id": "12345",
+   "version": 42,
+   "history": {
+```
+
+
 💡 Although we recommend working with [endpoint subscriptions](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-Subscriptions) (where no changes are overlooked and processing can be done as quickly as possible and with maximum resource efficiency), applications that retrieve objects periodically can check as quickly as possible whether anything has changed in the object since the last retrieval.
 
 To do this, the application only needs to compare the current version number of the object with the one from last occurence (this should be stored -for example- by a connector in an internal mapping table for the object).
+
+
+- The minimum version is: 0
+- The maximum version is: 2.147.483.647 _(Int32.MaxValue)_
 
 # Object History
 
