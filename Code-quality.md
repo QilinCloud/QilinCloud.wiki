@@ -101,7 +101,29 @@ Have a look at the test pyramid to get a better understandnig of the tests requi
 
 ![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/a304f506-8c22-472c-a93d-890ef5593bc2)
 
-## Static: Sometimes theres is also one more baselayer which is called "static test". Normally this is done by your linter
+## Unit test
+
+A unit test verifies, that a individual, isolated part work as expected. Often a unit test is linked to a method in your code. 
+
+## Integration test
+
+An integration test verifies, taht several units work together in harmondy. Often methods with database access are tested with an integration test.
+Unlike in unit testing, an individual module is tested in isolation.
+
+Integration testing covers the connection between two or more modules. 
+The sole purpose of Integration testing is to ensure all the modules work fine without disturbing the functionalities of the modules that are put together. 
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/875e6420-dee9-49f3-aa78-a00dcddc89f2)
+
+An example for a powerfull language for writing integration tests is [Kotlin](https://kotlinlang.org/).
+
+## End2End test
+
+A helping proxy, robot, testsuite, ... that behaves like a real user click around your app or consumes your API and verify that it functions correctly. This test is sometimes also called "functional testing".
+Typically these will run the entire application (both frontend and backend) and your test will interact with the app just like a typical user would. An example of a testing suite is [cypress](https://www.cypress.io/).
+
+## Static test
+Sometimes theres is also one more baselayer which is called "static test". Normally this is done by your [linter](#use-a-linter) which catches typos and type errors as you write the code in your IDE.
 
 -> Semiautomated Unit-, Integration- and End2End-tests
 -> positive tests / negative tests / destructive tests in aware of false positive results / false negative results
