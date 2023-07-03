@@ -8,7 +8,7 @@ With this diff your application is empowered to only process the changes, that r
 # Usage
 
 You can retrieve a diff between 2 specific [versions](https://github.com/QilinCloud/QilinCloud/wiki/Object-Versioning) by using the `.../{id}/history` - endpoints of each Qilin.Cloud API. For the endpoints, you will find more information in out [endpoint documentation](https://documentation.api.qilin.cloud/).
-With 2 query parameters you can control the diff creation:
+You can control the diff creation with the following two query parameters:
 
 | name | example value | remark |
 | --- | --- | --- |
