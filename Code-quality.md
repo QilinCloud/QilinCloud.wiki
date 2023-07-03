@@ -41,6 +41,14 @@ Closed platforms may allow for speedy local customization, but new core features
 
 Closed platforms claim security through obscurity: the application is safe in part because the core code is not available. Open source takes a completely difference stance: because the core is built in the open, there are countless eyes on it, and both issues and exploits are much more likely to be identified and resolved. The ongoing success of [bug bounty programs](https://github.com/QilinCloud/QilinCloud/security) is a testament to this approach. Developers should feel assured by the robust security and quality of open source code and by the freedom it grants should they ever choose to move providers or even to switch platforms if need be.
 
+## Avoiding lock-in
+
+Regardless of the choice to use a closed or open platform, sometimes change is necessary. Open commerce ecosystems can be a safe bet in this case, especially when developer education is freely available, and the stack is easy to learn – as is the case with Qilin.Cloud. And in the rare occasion when a user outgrows a platform, the data remains under the merchant’s control, facilitating migration.
+
+## Total cost of ownership
+
+TCO is perhaps the most misunderstood and abused metric across the commerce landscape – it’s magical how every platform manages to have the best/lowest TCO, right? However, the purported TCO advantages of black box systems are offset by two categories of cost: the literal cost of licensing, transaction, and extension fees, and the insidious opportunity cost of not being able to deliver or to drive exactly what your customers need due to the limitation of closed platforms.
+
 # Use a Linter
 # Define Coding Standards
 # Right Balance of Comments
