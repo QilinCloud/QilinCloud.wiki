@@ -187,8 +187,13 @@ By considering all angles of testing and writing positive, negative, and destruc
 
 # Manual Code Review
 
--> clean as you code
--> 4-eyes approval on QC
+Code review is the most crucial step for writing quality code. Typically developers do code review at the Git Pull Request level, where modern Git platforms like GitHub, Azure DevOps, GitLab facilitating it. It will allow verifying the code before merging into the relevant branch.
+
+However, no static analyzer at the moment is capable of entirely replacing a seasoned developer who is doing a manual review.
+Therefore Qilin.Cloud is using the 4-eyes approval on QC, which means every pull request must be audited by 2 individual QualityControl engineers before it can be merged.
+
+But reviewing code is not only part of external QC, we are evangelist of the [Clean as You Code](https://www.sonarsource.com/solutions/our-unique-approach/) ™️ approach (CaYC). By always committing clean code, it incrementally improve the overall quality of the application.
+With CaYC the responsibility for new code stays with the developer who wrote it. Learn more about Clean as You Code ™️ here: [docs.sonarcloud.io/improving/clean-as-you-code](https://docs.sonarcloud.io/improving/clean-as-you-code/)
 
 # Quality Gates
 
