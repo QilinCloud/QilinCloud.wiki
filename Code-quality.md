@@ -91,6 +91,18 @@ A good example of Qilin.Cloud using highly-supported libraries is the use of [re
 
 Testing code is essential for writing quality code. Automating the testing will help to reduce the manual overheads of repetitive testing. However, this doesn’t mean that we can eliminate manual testing.
 
+Having a comprehensive test suit helps identify code failures and gives us the freedom to refactor with confidence.
+
+🗣️ _It’s also important to write testable code._
+
+*So you might wonder, where should we start? What tests should we focus on?*
+
+Have a look at the test pyramid to get a better understandnig of the tests required:
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/a304f506-8c22-472c-a93d-890ef5593bc2)
+
+## Static: Sometimes theres is also one more baselayer which is called "static test". Normally this is done by your linter
+
 -> Semiautomated Unit-, Integration- and End2End-tests
 -> positive tests / negative tests / destructive tests in aware of false positive results / false negative results
 
