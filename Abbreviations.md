@@ -27,3 +27,5 @@
 * HR
 * DB
 * IDE
+* CI
+* CD
