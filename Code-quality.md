@@ -30,7 +30,7 @@
   * [Types of penetration testing](#types-of-penetration-testing)
   * [Manage the risk properly](#manage-the-risk-properly)
   * [Increase business continuity](#increase-business-continuity)
-  * [Protect clients, partners, and third parties](#protect-clients--partners--and-third-parties)
+  * [Protect clients, partners, and third parties](#protect-clients-partners-and-third-parties)
   * [Helps to evaluate security investment](#helps-to-evaluate-security-investment)
   * [Help protect public relationships and guard the reputation of a company](#help-protect-public-relationships-and-guard-the-reputation-of-a-company)
   * [Comply with regulation or security certification](#comply-with-regulation-or-security-certification)
