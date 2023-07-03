@@ -61,6 +61,10 @@ Integrate Linter tools with the CI process help teams to enforce code quality an
 
 Some of the code quality evaluation platforms like [SonarCloud](#quality-gates) also provide the linter to run at the IDE level, imposing the same rule set defined for the platform in one place.
 
+![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/4fe9fa5b-1424-42e6-9b15-c97db0f37a20)
+
+Also, there are practices where you can enforce the development team to check linting before committing the code, reducing the overall iteration time. You can do that for example by adding the linter execution at git pre-commit hooks.
+
 # Define Coding Standards
 # Right Balance of Comments
 # Highly-Supported Libraries
