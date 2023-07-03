@@ -104,6 +104,12 @@ Have a look at the test pyramid to get a better understandnig of the tests requi
 ## Unit test
 
 A unit test verifies, that a individual, isolated part work as expected. Often a unit test is linked to a method in your code. 
+Unit testing is a process of testing an individual code of an application in isolation to ensure that the code is working fine. The testing is done in isolation to avoid any code interaction with dependencies.
+
+- The primary characteristic of a unit test is that it is performed in isolation; that is, the code under test should not rely on external systems. 
+- Unit tests are designed to ensure the code meets the developer’s expectations as intended.
+- In addition, unit tests are carried out early in the development process to identify and eliminate the cost of bug fixes when the individual components are merged and tested as an entire system. 
+- Unit testing is easily executed in comparison to Integration tests.
 
 ## Integration test
 
