@@ -26,3 +26,4 @@
 * KPI
 * HR
 * DB
+* IDE
