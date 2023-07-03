@@ -131,7 +131,7 @@ Typically these will run the entire application (both frontend and backend) and 
 ## Static test
 Sometimes theres is also one more baselayer which is called "static test". Normally this is done by your [linter](#use-a-linter) which catches typos and type errors as you write the code in your IDE.
 
-## Test cases
+# Test cases
 
 We have previously talked a lot about test documentation. It’s an integral part of software testing, and one of its major players is the test case. When writing test cases, it’s important to select the correct style for the test case you are working on.
 
