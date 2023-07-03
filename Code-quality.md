@@ -16,6 +16,31 @@ This all is even more critical when it comes to Qilin.Cloud as a [technology pla
 We share this information with you, not only to build trust on our technology platform, but also to help you create the best possible product.
 
 # Be open
+
+Fron our point of view, [open commerce](https://github.com/QilinCloud/QilinCloud/wiki/Open-Commerce) is the future of e-commerce. 
+
+🗣️ "Rome wasn’t built in a day, and neither are ecommerce experiences. Much like city planning, crafting efficient, meaningful customer journeys involve a chain of decisions across numerous disciplines and an ecosystem of vendors. Early choices have an outsize effect on the experience you deliver to your customers." - _Ben Marks, Director shopware AG_
+
+Ultimately the capacity to shape and grow these experiences over time comes back to one of the earliest choices: your technology platform. When it comes to choosing a platform to help you create and convert opportunities while minimizing opportunity cost, open commerce platforms like Qilin.Cloud provide clear advantages over closed platforms.
+
+## Closed vs. open platforms
+
+Closed platforms offer a “black box” core in which integrations and limited customization are possible through rigid configuration and predefined extension points. Black box commerce platforms are numerous and varied in their approach: Shopify, commercetools, Spryker and Salesforce Commerce Cloud are examples serving different markets and requirements. This approach isn’t inherently bad, but it is limiting. 
+
+Open platforms like Qilin.Cloud are based on open source code and its inherently collaborative culture which allows developers like you to build the exact experience their customers and teams need – without limitation. Everything – literally everything – is open for customization, extension, and integration. This is significant to developers who must differentiate themselves from their competitors, deliver insightful & authentic experiences for their customers, and innovate their way to be future-proof.
+
+## Open commerce advantages
+
+Qilin.Cloud and other open commerce technology platforms are among the largest in the business – and there is tremendous strength in numbers. The number of participants and the [open exchange](https://github.com/QilinCloud/QilinCloud/discussions) of code, ideas, and feedback allows open platforms to rapidly prioritize, develop, and deliver core features which meet today’s customer expectation – and to set new expectations for tomorrow in a virtuous cycle of innovation.
+
+## Speed of innovation 
+
+Closed platforms may allow for speedy local customization, but new core features are only gradually released according to the demands of the bulk of their users. Open platforms allow developers and their teams to engage the endless variety of requirements in this business head-on. Open source and the free exchange of ideas allows for rapid prototyping of cutting-edge features, driving the next generation of unique customer experiences. This real-world laboratory allows open commerce vendors like Qilin.Cloud to remain at the forefront of “what comes next” – while ensuring robustness of the core.
+
+## Security and quality in the open
+
+Closed platforms claim security through obscurity: the application is safe in part because the core code is not available. Open source takes a completely difference stance: because the core is built in the open, there are countless eyes on it, and both issues and exploits are much more likely to be identified and resolved. The ongoing success of bug bounty programs is a testament to this approach. Merchants should feel assured by the robust security and quality of open source code and by the freedom it grants should they ever choose to move providers or even to switch platforms if need be.
+
 # Use a Linter
 # Define Coding Standards
 # Right Balance of Comments
