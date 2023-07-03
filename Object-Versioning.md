@@ -17,11 +17,11 @@ This field is an simple integer which increases by any:
 
 - create
 - update
-- delete
+- delete _(delete also, because Qilin.Cloud is working with soft delete mechanisms)_
 
 access.
-_(Delete also, because Qilin.Cloud is working with soft delete mechanisms)_.
 
+## Example
 ```json
 {
    "id": "12345",
