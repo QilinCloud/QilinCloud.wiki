@@ -23,31 +23,7 @@ Fron our point of view, [open commerce](https://github.com/QilinCloud/QilinCloud
 
 Ultimately the capacity to shape and grow these experiences over time comes back to one of the earliest choices: your technology platform. When it comes to choosing a platform to help you create and convert opportunities while minimizing opportunity cost, open commerce platforms like Qilin.Cloud provide clear advantages over closed platforms.
 
-## Closed vs. open platforms
-
-Closed platforms offer a “black box” core in which integrations and limited customization are possible through rigid configuration and predefined extension points. Black box commerce platforms are numerous and varied in their approach: Shopify, commercetools, Spryker and Salesforce Commerce Cloud are examples serving different markets and requirements. This approach isn’t inherently bad, but it is limiting. 
-
-Open platforms like Qilin.Cloud are based on open source code and its inherently collaborative culture which allows developers like you to build the exact experience their customers and teams need – without limitation. Everything – literally everything – is open for customization, extension, and integration. This is significant to developers who must differentiate themselves from their competitors, deliver insightful & authentic experiences for their customers, and innovate their way to be future-proof.
-
-## Open commerce advantages
-
-Qilin.Cloud and other open commerce technology platforms are among the largest in the business – and there is tremendous strength in numbers. The number of participants and the [open exchange](https://github.com/QilinCloud/QilinCloud/discussions) of code, ideas, and feedback allows open platforms to rapidly prioritize, develop, and deliver core features which meet today’s customer expectation – and to set new expectations for tomorrow in a virtuous cycle of innovation.
-
-## Speed of innovation 
-
-Closed platforms may allow for speedy local customization, but new core features are only gradually released according to the demands of the bulk of their users. Open platforms allow developers and their teams to engage the endless variety of requirements in this business head-on. Open source and the free exchange of ideas allows for rapid prototyping of cutting-edge features, driving the next generation of unique customer experiences. This real-world laboratory allows open commerce vendors like Qilin.Cloud to remain at the forefront of “what comes next” – while ensuring robustness of the core.
-
-## Security and quality in the open
-
-Closed platforms claim security through obscurity: the application is safe in part because the core code is not available. Open source takes a completely difference stance: because the core is built in the open, there are countless eyes on it, and both issues and exploits are much more likely to be identified and resolved. The ongoing success of [bug bounty programs](https://github.com/QilinCloud/QilinCloud/security) is a testament to this approach. Developers should feel assured by the robust security and quality of open source code and by the freedom it grants should they ever choose to move providers or even to switch platforms if need be.
-
-## Avoiding lock-in
-
-Regardless of the choice to use a closed or open platform, sometimes change is necessary. Open commerce ecosystems can be a safe bet in this case, especially when developer education is freely available, and the stack is easy to learn – as is the case with Qilin.Cloud. And in the rare occasion when a user outgrows a platform, the data remains under the merchant’s control, facilitating migration.
-
-## Total cost of ownership
-
-TCO is perhaps the most misunderstood and abused metric across the commerce landscape – it’s magical how every platform manages to have the best/lowest TCO, right? However, the purported TCO advantages of black box systems are offset by two categories of cost: the literal cost of licensing, transaction, and extension fees, and the insidious opportunity cost of not being able to deliver or to drive exactly what your customers need due to the limitation of closed platforms.
+We've created an extra wiki page for this important topic, read it here: [Open Commerce](https://github.com/QilinCloud/QilinCloud/wiki/Open-Commerce)
 
 # Use a Linter
 
@@ -66,9 +42,49 @@ Some of the code quality evaluation platforms like [SonarCloud](#quality-gates) 
 Also, there are practices where you can enforce the development team to check linting before committing the code, reducing the overall iteration time. You can do that for example by adding the linter execution at git pre-commit hooks.
 
 # Define Coding Standards
+
+Defining standards has a positive impact on any organization or team. So it’s the same for software development as well. Defining the coding standard helps organizations organize and sheers the software development team’s focus to meet quality goals.
+
+Coding standards help developers and team members work on a project that follows a specific set of guidelines—advantages of Implementing Coding Standards.
+
+- Enhanced Efficiency
+- The risk of project failure is reduced.
+- Minimal Complexity
+- Easy to Maintain
+- Cost-Efficient
+
+
+Besides, it’s also essential to establish values for the team to improve quality. A good example would be the **boy scouts rule**:
+
+🗣️ "Always leave the campground cleaner than you found it. If you find a mess on the ground, you clean it up regardless of who might have made it" — _Robert C. Martin, The Boy Scout Rule, Chapter 8_
+
+This is an excellent analogy to tell your team to ensure that they don’t leave half-done code.
+
 # Right Balance of Comments
+
+🗣️ _We can identify two types of developers, who comment on everything and don’t comment on anything._
+
+As many of us experienced, adding too many comments to the code makes it more cluttered and hard to read. On the other hand, not commenting anything leaves future developers in a state of turmoil.
+
+Therefore, we typically recommend making the code itself self-explanatory to require minimal comments to explain it to best practices.
+We would also recommend explaining what the code does instead of explaining what’s defined in the code.
+
+However, adding comments is of no use unless they are updated while modifying the code relates to it.
+
 # Highly-Supported Libraries
+
+When it comes to using libraries for your code, it's important to choose ones that are well-supported. Well-supported libraries are those that are actively maintained by the development community.
+
+This means that if you run into any problems with the library, there is a good chance that someone has already fixed it. If you happen to discover something that breaks your code, your solution is sure to be somewhere within the community.
+
+In addition, well-supported libraries tend to have better documentation, which can save you time when you're trying to figure out how to use them.
+
+Finally, using a well-supported library can give you peace of mind knowing that your code is compatible with the latest version of the library.
+
 # Test Automation
+
+Testing code is essential for writing quality code. Automating the testing will help to reduce the manual overheads of repetitive testing. However, this doesn’t mean that we can eliminate manual testing.
+
 # Manual Code Review
 # Quality Gates
 # Vulnerability Scanning
