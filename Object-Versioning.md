@@ -2,6 +2,7 @@
 
 - [General](#general)
 - [Usage](#usage)
+  * [Example](#example)
 - [Object History](#object-history)
 
 ***
