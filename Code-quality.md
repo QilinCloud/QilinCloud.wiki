@@ -59,7 +59,7 @@ Popular IDEs such as VS Code, JetBrains, Atom has numerous integrations and add-
 
 Integrate Linter tools with the CI process help teams to enforce code quality and establish governance. We can do it with CI/CD tools such as Jenkins, Azure DevOps, Bamboo, etc. Few examples for automated linter are [flake8](https://flake8.pycqa.org/en/latest/), [black](https://github.com/psf/black), [pre-commit](https://pre-commit.com/).
 
-Some of the code quality evaluation platforms like SonarCloud also provide the linter to run at the IDE level, imposing the same rule set defined for the platform in one place.
+Some of the code quality evaluation platforms like [SonarCloud](#quality-gates) also provide the linter to run at the IDE level, imposing the same rule set defined for the platform in one place.
 
 # Define Coding Standards
 # Right Balance of Comments
