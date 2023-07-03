@@ -13,7 +13,7 @@ When it comes to creating a conector for Qilin.Cloud, it is often important to k
 
 # Usage
 
-You will find this object `version` field in every object result that is readable by [GET] HTTP verb on any Qilin.Cloud API.
+You will find this object `version` field in every object result that is readable by _[GET]_ HTTP verb on any Qilin.Cloud API.
 This field is an simple integer which increases by any:
 
 - create
