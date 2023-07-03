@@ -135,8 +135,6 @@ Sometimes theres is also one more baselayer which is called "static test". Norma
 
 We have previously talked a lot about test documentation. It’s an integral part of software testing, and one of its major players is the test case. When writing test cases, it’s important to select the correct style for the test case you are working on.
 
-![image](https://github.com/QilinCloud/QilinCloud/assets/130165257/eeb676a6-edd6-4f93-87a2-a18e9212cb18)
-
 What is the goal? To validate what the software is supposed to do? To validate what it’s not supposed to do? Or is the goal to see if the software breaks down at a certain point? In general, there are three styles of test cases in software testing that cover these approaches:
 
 1. Positive test cases
