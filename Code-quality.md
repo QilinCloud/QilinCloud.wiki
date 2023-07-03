@@ -1,3 +1,43 @@
+# Table of Contents
+
+- [General](#general)
+- [Be open](#be-open)
+- [Use a Linter](#use-a-linter)
+- [Define Coding Standards](#define-coding-standards)
+- [Right Balance of Comments](#right-balance-of-comments)
+- [Highly-Supported Libraries](#highly-supported-libraries)
+- [Test Automation](#test-automation)
+  * [Unit test](#unit-test)
+  * [Integration test](#integration-test)
+  * [End2End test](#end2end-test)
+  * [Static test](#static-test)
+- [Test cases](#test-cases)
+  * [Positive Test Cases](#positive-test-cases)
+      - [Examples of Positive Test Cases](#examples-of-positive-test-cases)
+  * [Negative Test Cases](#negative-test-cases)
+    + [Examples of Negative Test Cases](#examples-of-negative-test-cases)
+  * [Destructive Test Cases](#destructive-test-cases)
+    + [Examples of Destructive Test Cases](#examples-of-destructive-test-cases)
+  * [Applying These Test Cases Styles In Software Testing](#applying-these-test-cases-styles-in-software-testing)
+- [Manual Code Review](#manual-code-review)
+- [Quality Gates](#quality-gates)
+- [Vulnerability Scanning](#vulnerability-scanning)
+- [Bug Bounty Program](#bug-bounty-program)
+  * [The benefits of a bug bounty program](#the-benefits-of-a-bug-bounty-program)
+  * [The challenges of a bug bounty program](#the-challenges-of-a-bug-bounty-program)
+- [Penetration Testing](#penetration-testing)
+  * [What is penetration testing](#what-is-penetration-testing)
+  * [Types of penetration testing](#types-of-penetration-testing)
+  * [Manage the risk properly](#manage-the-risk-properly)
+  * [Increase business continuity](#increase-business-continuity)
+  * [Protect clients, partners, and third parties](#protect-clients--partners--and-third-parties)
+  * [Helps to evaluate security investment](#helps-to-evaluate-security-investment)
+  * [Help protect public relationships and guard the reputation of a company](#help-protect-public-relationships-and-guard-the-reputation-of-a-company)
+  * [Comply with regulation or security certification](#comply-with-regulation-or-security-certification)
+  * [Helps to tests cyber-defense capability](#helps-to-tests-cyber-defense-capability)
+
+***
+
 # General
 
 Code quality is important for a number of reasons.
