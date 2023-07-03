@@ -31,11 +31,11 @@ Result:
 [
    {
       "version": 39,
-      "created": "2019-08-24T14:15:22Z",
+      "applied": "2019-08-24T14:15:22Z",
       "API-User": "1123agf-1298fa3-14f2",
       "HTTP Method": "Add",
       "HTTP Path": "/name",
-      "Data": {
+      "data": {
          "name": "FMCG, Europe West, Main, A"
       } 
    }
@@ -43,11 +43,11 @@ Result:
 [
    {
       "version": 40,
-      "created": "2019-08-27T09:27:31Z",
+      "applied": "2019-08-27T09:27:31Z",
       "API-User": "9a36agf-1298fa3-15g1",
       "HTTP Method": "Update",
       "HTTP Path": "/name",
-      "Data": {
+      "data": {
          "name": "FMCG, D-A-CH, Main"
       }  
    }
@@ -55,11 +55,11 @@ Result:
 [
    {
       "version": 41,
-      "created": "2021-01-06T07:58:41Z",
+      "applied": "2021-01-06T07:58:41Z",
       "API-User": "9a36agf-1298fa3-15g1",
       "HTTP Method": "Update",
       "HTTP Path": "/address",
-      "Data": {
+      "data": {
          "entryCode": "9135572",
          "additionalAddressInformation": "Please use entry system on left side of security area"
       }
@@ -68,11 +68,11 @@ Result:
 [
    {
       "version": 42,
-      "created": "2023-07-03T15:07:26Z",
+      "applied": "2023-07-03T15:07:26Z",
       "API-User": "1123agf-1298fa3-14f2",
       "HTTP Method": "Update",
       "HTTP Path": "/name",
-      "Data": {
+      "data": {
          "name": "FMCG, Germany, Main"
       } 
    }
