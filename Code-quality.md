@@ -213,5 +213,13 @@ Qilin.Cloud is using [sonarcloud](https://sonarcloud.io/) quality gate tests aft
 
 # Vulnerability Scanning
 
+Vulnerability management is a key responsibility of any IT security teams and software development teams. It involves assessing, mitigating and reporting any security vulnerabilities in an organization’s systems and software.
 
+A vulnerability scanner is an application that identifies any [CVS](https://www.cvedetails.com/vulnerability-list/vendor_id-442/CVS.html) vulnerabilities within the code. It scans the application’s codebase and notifies if any known vulnerabilities are placed within the code.
 
+If you plan to start minimal, you can use the “npm audit” command in the CI/CD pipeline for JavaScript, Node library vulnerability analysis.
+
+Qilin.Cloud automate vulnerability scanning through CI/CD pipelines with [sonarcloud](https://sonarcloud.io/).
+We have implemented DevSecOps into our CI/CD pipeline to identify such vulnerabilities before deployed to a production system.
+
+# Bug Bounty Program
