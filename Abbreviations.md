@@ -30,3 +30,4 @@
 * CI
 * CD
 * CaYC (Clean as You Code)
+* PR
