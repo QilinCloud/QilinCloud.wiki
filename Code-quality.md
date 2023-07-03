@@ -39,7 +39,7 @@ Closed platforms may allow for speedy local customization, but new core features
 
 ## Security and quality in the open
 
-Closed platforms claim security through obscurity: the application is safe in part because the core code is not available. Open source takes a completely difference stance: because the core is built in the open, there are countless eyes on it, and both issues and exploits are much more likely to be identified and resolved. The ongoing success of bug bounty programs is a testament to this approach. Merchants should feel assured by the robust security and quality of open source code and by the freedom it grants should they ever choose to move providers or even to switch platforms if need be.
+Closed platforms claim security through obscurity: the application is safe in part because the core code is not available. Open source takes a completely difference stance: because the core is built in the open, there are countless eyes on it, and both issues and exploits are much more likely to be identified and resolved. The ongoing success of [bug bounty programs](https://github.com/QilinCloud/QilinCloud/security) is a testament to this approach. Developers should feel assured by the robust security and quality of open source code and by the freedom it grants should they ever choose to move providers or even to switch platforms if need be.
 
 # Use a Linter
 # Define Coding Standards
