@@ -181,7 +181,7 @@ By performing some of these unpredictable scenarios, you’ll determine whether 
 
 ### Applying These Test Cases Styles In Software Testing
 
-It’s easy to test the happy path (positive test cases), but it’s important to not overlook the other two styles of test cases (negative and destructive test cases). These three styles of test cases in software testing can be applied to a variety of different types of test cases such as [integration tests](https://blog.testlodge.com/integration-testing-guide/), [non functional tests](https://blog.testlodge.com/non-functional-testing/), [functional tests](https://blog.testlodge.com/what-is-functional-testing/), and [user acceptance tests](https://blog.testlodge.com/what-is-user-acceptance-testing/). These approaches to testing have varying goals and purposes, and as a result, their test cases are very different.
+It’s easy to test the happy path (positive test cases), but it’s important to not overlook the other two styles of test cases (negative and destructive test cases). These three styles of test cases in software testing can be applied to a variety of different types of test cases such as [integration tests](#integration-test), non functional tests, [end2end tests](https://blog.testlodge.com/what-is-functional-testing/), and [user acceptance tests](https://blog.testlodge.com/what-is-user-acceptance-testing/). These approaches to testing have varying goals and purposes, and as a result, their test cases are very different.
 
 By considering all angles of testing and writing positive, negative, and destructive test cases, your test coverage will be greater and your product will retain a higher level of quality.
 
