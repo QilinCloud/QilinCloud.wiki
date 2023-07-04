@@ -28,42 +28,42 @@ An order management system (OMS) is a digital way to manage the lifecycle of an 
 
 Learn more here: [What is order management?](https://www.ibm.com/topics/order-management)
 
-* QMS
+# QMS
 
 A quality management system (QMS) is defined as a formalized system that documents processes, procedures, and responsibilities for achieving quality policies and objectives. A QMS helps coordinate and direct an organization’s activities to meet customer and regulatory requirements and improve its effectiveness and efficiency on a continuous basis.
 
 Learn more here: [ASQ - What is a Quality Management System](https://asq.org/quality-resources/quality-management-system)
 
-* WMS
+# WMS
 
 A warehouse management system (WMS) is a software solution that offers visibility into a business’ entire inventory and manages supply chain fulfillment operations from the distribution center to the store shelf.
 
 Learn more here: [Oracle - What Is a Warehouse Management System?](https://www.oracle.com/scm/logistics/warehouse-management/what-is-warehouse-management/)
 
-* AI
-* ML
-* MACH
-* SDK
-* SOLID
-* QC
-* QA
-* DI
-* DX
-* UI
-* UX
-* ETL
-* DOE
-* EMS
-* RFC
-* QUIC
-* gRPC
-* TOS
-* KPI
-* HR
-* DB
-* IDE
-* CI
-* CD
-* CaYC (Clean as You Code)
-* PR
-* VRP
+# AI
+# ML
+# MACH
+# SDK
+# SOLID
+# QC
+# QA
+# DI
+# DX
+# UI
+# UX
+# ETL
+# DOE
+# EMS
+# RFC
+# QUIC
+# gRPC
+# TOS
+# KPI
+# HR
+# DB
+# IDE
+# CI
+# CD
+# CaYC (Clean as You Code)
+# PR
+# VRP
