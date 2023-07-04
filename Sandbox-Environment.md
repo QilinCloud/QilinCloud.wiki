@@ -24,3 +24,11 @@ API Sandboxes offers various benefits to enterprises in both the technical and b
 
 - **Cost-effective**: Sandboxes reduces infrastructure costs by eliminating the need for dedicated testing environments. This makes it easier for businesses to test new applications and features without incurring additional costs.
 - **Scalability**: Sandboxes allows businesses to scale up or down their testing environments quickly and easily. This is particularly important for businesses that experience seasonal fluctuations in demand.
+
+# How Qilin.Cloud has included Sandboxes
+
+Most APIs provides some sandboxing methods through an separate API, often combined with separate URL and completly separated API managements in the backoffice. While this is a clear approach, it has a major weak point:
+
+🗣️ _The value of a sandbox is defined by the exact mirroring of the productive environment._
+
+And as we all know, there are millions of sandboxes that hang behind the productive environment and therefore are not useable (or in best case, only partial usable for testing). In a worst case scenario a developer team is testing with a sandbox environment, that is already outdated - but giving the developers the wrong belief, the product is now ready for deployment... and when it comes to real usage with customers, the whole product fails.
