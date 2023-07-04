@@ -53,6 +53,18 @@ Machine learning (ML) is the process of using mathematical models of data to hel
 Learn more here: [Microsoft - What is machine learning?](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-machine-learning-platform)
 
 # MACH
+
+M.A.C.H. is an acronym and stands for a modern software and platform architecture that is composed of
+
+- microservices (individual pieces of business functionality that are independently developed, deployed, and managed),
+- the API-first principle (all functionality is exposed through an API),
+- cloudnative (SaaS that leverages the cloud, beyond storage and hosting, including elastic scaling and automatically updating) as well as
+- headless frontend technologies (front-end presentation is decoupled from back-end logic and channel, programming language, and is framework agnostic)
+
+for commerce applications.
+
+Learn more here: [Qilin.Cloud - MACH Alliance](https://github.com/QilinCloud/QilinCloud/wiki/MACH-Alliance)
+
 # SDK
 # SOLID
 # QC
