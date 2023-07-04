@@ -10,7 +10,7 @@ The API sandbox makes it possible to:
 
 Following what has been mentioned above, an API sandbox is a feature that allows developers to imitate the characteristics of a production environment in a dedicated testing environment. Within the sandbox, developers create simulated responses from all APIs the application relies on. 
 
-# Why API aandboxes are a game-changer for enterprises? 
+# Why API sandboxes are a game-changer for enterprises? 
 
 API Sandboxes offers various benefits to enterprises in both the technical and business aspects.
 
