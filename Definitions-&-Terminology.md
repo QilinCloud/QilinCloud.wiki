@@ -24,7 +24,7 @@ _(the green region in the picture)_
 - A connector is channel-specific.
 - A connector is never hosted in Qilin.Cloud (that means a connector must be hosted for example on premise of the connector user, on infrastructure from the developer of the connector, on professional hosting infrastructure of a third party hoster, and so on ...)
 
-Whether the channels has some API the connector can connect to, or only a database the connector must make CRUD (🔗 [Definition of CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)) operations on, or even another type of communication - it is up to the connector to establish and maintain the communication with its channel.
+Whether the channels has some API the connector can connect to, or only a database the connector must make [CRUD](https://github.com/QilinCloud/QilinCloud/wiki/Abbreviations#crud) operations on, or even another type of communication - it is up to the connector to establish and maintain the communication with its channel.
 
 It resolves the channel-specific needs into requests for the Qilin.Cloud API and resolves the results from Qilin.Cloud API into channel-specific information and pushes these information into the channel.
 
