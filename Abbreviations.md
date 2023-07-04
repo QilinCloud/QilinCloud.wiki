@@ -41,7 +41,17 @@ A warehouse management system (WMS) is a software solution that offers visibilit
 Learn more here: [Oracle - What Is a Warehouse Management System?](https://www.oracle.com/scm/logistics/warehouse-management/what-is-warehouse-management/)
 
 # AI
+
+While a number of definitions of artificial intelligence (AI) have surfaced over the last few decades, John McCarthy offers the following definition in this 2004 [paper](https://www-formal.stanford.edu/jmc/whatisai.pdf), "It is the science and engineering of making intelligent machines, especially intelligent computer programs. It is related to the similar task of using computers to understand human intelligence, but AI does not have to confine itself to methods that are biologically observable."
+
+Learn more here: [IBM - What is artificial intelligence?](https://www.ibm.com/topics/artificial-intelligence)
+
 # ML
+
+Machine learning (ML) is the process of using mathematical models of data to help a computer learn without direct instruction. It’s considered a subset of artificial intelligence (AI).
+
+Learn more here: [Microsoft - What is machine learning?](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-machine-learning-platform)
+
 # MACH
 # SDK
 # SOLID
