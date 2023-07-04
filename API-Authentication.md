@@ -29,7 +29,7 @@ While choosing roles, scopes and some additional information when creating sub a
 
 _(You can read more about our sandbox environment [here](https://github.com/QilinCloud/QilinCloud/wiki/Sandbox-Environment))_
 
-💡 We recommend to not use the initial SA API key under any circumstances in productive environments.
+⚠️ We highly recommend to not use the initial SA API key under any circumstances in productive environments.
 There you should generate fine granulated sub accounts at least for:
 - each member in you team working with Qilin.Cloud
 - each external application or service working with Qilin.Cloud
