@@ -40,3 +40,8 @@ A new functionality is released on an API that is forgotten to be integrated int
 # How Qilin.Cloud has included Sandboxes
 
 Well, Qilin.Cloud rethinks the way how to use an API sandbox.
+Instead of mirroring a produtive API and offering for each API and each version of its endpoints a secondary virtual sandbox environment, Qilin.Cloud sandboxes are includet into the productive APIs.
+
+The difference of using a sandboxed version of Qilin.Cloud API or the productive version is made by the [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication). Qilin.Cloud enables you to separate between `sandbox usage` and `productive usage` when generating new sub accounts in the [user management](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication#user-management).
+
+
