@@ -86,7 +86,19 @@ The SOLID ideas are
 Learn more here: [DigitalOcean - SOLID: The First 5 Principles of Object Oriented Design](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 
 # QC
+
+Quality control (QC) is a process through which a business seeks to ensure that product quality is maintained or improved. Quality control requires the company to create an environment where management and employees strive for perfection. This is done by training personnel, creating benchmarks for product quality, and testing products to check for statistically significant variations.
+
+Quality control can be defined as "part of quality management focused on fulfilling quality requirements." While [QA](#QA) relates to how a process is performed or how a product is made, quality control is more the inspection aspect of quality management. An alternate definition is "the operational techniques and activities used to fulfill requirements for quality."
+
+Learn more here: [Investopedia - Quality Control: What it is and how it works](https://www.investopedia.com/terms/q/quality-control.asp)
+
 # QA
+
+Quality assurance (QA) can be defined as "part of quality management focused on providing confidence that quality requirements will be fulfilled." The confidence provided by quality assurance is twofold—internally to management and externally to customers, government agencies, regulators, certifiers, and third parties. An alternate definition is "all the planned and systematic activities implemented within the quality system that can be demonstrated to provide confidence that a product or service will fulfill requirements for quality."
+
+Learn more here: [ASQ - Quality Assurance vs Quality Control](https://asq.org/quality-resources/quality-assurance-vs-control)
+
 # DI
 # DX
 # UI
