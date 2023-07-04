@@ -127,10 +127,43 @@ User Experience (UX) is the practice of optimizing how a consumer interacts with
 Learn more here: [Indeed - What is UX?](https://www.indeed.com/career-advice/career-development/what-is-ux)
 
 # ETL
+
+ETL, which stands for extract, transform and load, is a data integration process that combines data from multiple data sources into a single, consistent data store that is loaded into a data warehouse or other target system.
+
+Learn more here: [IBM - What is ETL?](https://www.ibm.com/topics/etl)
+
 # DOE
+
+Design of Experiments (DOE) is a data analytics method that helps you plan, conduct, analyze and interpret controlled tests to determine which factors exert influence over your product quality, stability or other key process attributes.  Rather than experimenting with one parameter at a time, DOE speeds up the process and helps you identify important interactions by manipulating multiple factors at the same time. 
+
+DOE supports a quality by design (QbD) approach to product development that is favored by regulatory agencies. By building experiment certainty and reproducibility into your process, you can be confident in the robustness of your formulation and quality of your final product.
+
+Learn more here: [SARTORIUS - DOE Software](https://www.sartorius.com/en/products/process-analytical-technology/data-analytics-software/doe-software)
+
+# QbD
+
+Quality by Design (QbD) is a concept based on the book "Juran on Quality by Design" by the industrial engineer Joseph M. Juran. This is a sub-area of quality management that includes several quality tests already during the product development process, which should enable more targeted defect identification and more efficient defect reduction. Consequently, the required final quality of the product should already be achieved through targeted defect-reducing measures in manufacturing.
+
+Learn more here: [TULIP - What is Quality by Design?](https://tulip.co/glossary/quality-by-design/)
+
 # EMS
+
+An Execution Management System (EMS) helps businesses maximize execution capacity across the enterprise.
+
+Learn more here: [Celonis - Execution Management System](https://www.celonis.com/ems/platform/)
+
 # RFC
+
+A Request for Comments (RFC) is a publication in a series from the principal technical development and standards-setting bodies for the Internet, most prominently the Internet Engineering Task Force (IETF).
+
+Learn more here: [IETF - RFCs](https://www.ietf.org/standards/rfcs/)
+
 # QUIC
+
+QUIC is a multiplexed transport built on top of UDP. HTTP/3 is designed to take advantage of QUIC's features, including lack of Head-Of-Line blocking between streams.
+
+Learn more here: [Chromium - QUIC](https://www.chromium.org/quic/)
+
 # gRPC
 # TOS
 # KPI
