@@ -1,1 +1,3 @@
-to be done
+# General
+
+Today’s applications architecture relies on [technology platforms](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform) like Qilin.Cloud. The way how they communicate with the platform is through APIs. That reliance on APIs means that application testers have to test the application’s reaction to a variety of API responses. But, how can you fully test against them? This is where an API sandbox comes in. Fundamentally, an API sandbox is an environment that testers can use to mimic the characteristics of the production environment and create simulated responses from all APIs the application relies on.
