@@ -16,10 +16,30 @@ API is the acronym for application programming interface — a software intermed
 
 Learn more here: [IBM - What is an API?](https://www.ibm.com/topics/api)
 
-* PIM
-* OMS
+# PIM
+
+Product information management (PIM) systems let users store, enrich, and manage complex product information. PIM tools centralize product-related data, streamlining the process of updating and managing accurate information throughout multiple sales and marketing channels.
+
+Learn more here: [Adobe - What is an PIM?](https://business.adobe.com/blog/perspectives/product-information-management)
+
+# OMS
+
+An order management system (OMS) is a digital way to manage the lifecycle of an order. It tracks all the information and processes, including order entry, inventory management, fulfillment and after-sales service. An OMS offers visibility to both the business and the buyer. Organizations can have near real-time insight into inventories and customers can check when an order will arrive.
+
+Learn more here: [What is order management?](https://www.ibm.com/topics/order-management)
+
 * QMS
+
+A quality management system (QMS) is defined as a formalized system that documents processes, procedures, and responsibilities for achieving quality policies and objectives. A QMS helps coordinate and direct an organization’s activities to meet customer and regulatory requirements and improve its effectiveness and efficiency on a continuous basis.
+
+Learn more here: [ASQ - What is a Quality Management System](https://asq.org/quality-resources/quality-management-system)
+
 * WMS
+
+A warehouse management system (WMS) is a software solution that offers visibility into a business’ entire inventory and manages supply chain fulfillment operations from the distribution center to the store shelf.
+
+Learn more here: [Oracle - What Is a Warehouse Management System?](https://www.oracle.com/scm/logistics/warehouse-management/what-is-warehouse-management/)
+
 * AI
 * ML
 * MACH
