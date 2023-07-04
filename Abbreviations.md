@@ -99,10 +99,33 @@ Quality assurance (QA) can be defined as "part of quality management focused on 
 
 Learn more here: [ASQ - Quality Assurance vs Quality Control](https://asq.org/quality-resources/quality-assurance-vs-control)
 
-# DI
 # DX
+
+Developer experience (DX, sometimes DevEx) refers to how easy or difficult it is for a developer to perform essential tasks needed to implement a change. A positive developer experience would mean these tasks are relatively easy for the team.
+
+The essential tasks are identified below.
+
+- Build - Verify that changes are free of syntax error and compile.
+- Test - Verify that all automated tests pass.
+- Start - Launch end-to-end to simulate execution in a deployed environment.
+- Debug - Attach debugger to started solution, set breakpoints, step through code, and inspect variables.
+
+If effort is invested to make these activities as easy as possible, the returns on that effort will increase the longer the project runs, and the larger the team is.
+
+Learn more here: [Microsoft - Developer Experience](https://microsoft.github.io/code-with-engineering-playbook/developer-experience/)
+
 # UI
+
+The user interface (UI) is the point at which human users interact with a computer, website or application. The goal of effective UI is to make the user's experience easy and intuitive, requiring minimum effort on the user's part to receive the maximum desired outcome.
+
+Learn more here: [Indeed - What Is User Interface](https://www.indeed.com/career-advice/career-development/user-interface)
+
 # UX
+
+User Experience (UX) is the practice of optimizing how a consumer interacts with a product. While UX can refer to a company’s physical products, the term is most popular among professionals who work on digital products like apps and websites. UX encompasses many dimensions of an interactive experience like visual elements, interactive features and functional design. The goal of UX design is to make sure the experience of using a product is a positive and rewarding one. Since it's a process that can be applied to such a wide range of products, there isn't one unified process that defines UX design. It largely depends not only on the nature of your product but also on our target audience’s preferences. 
+
+Learn more here: [Indeed - What is UX?](https://www.indeed.com/career-advice/career-development/what-is-ux)
+
 # ETL
 # DOE
 # EMS
