@@ -14,3 +14,4 @@ topics:
 - process chains/trees
 - endpoint subscriptions
 - backchannel
+- middleware
