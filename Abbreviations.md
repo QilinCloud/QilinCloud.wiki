@@ -165,9 +165,31 @@ QUIC is a multiplexed transport built on top of UDP. HTTP/3 is designed to take 
 Learn more here: [Chromium - QUIC](https://www.chromium.org/quic/)
 
 # gRPC
+
+gRPC is a modern open source high performance Remote Procedure Call (RPC) framework that can run in any environment. It can efficiently connect services in and across data centers with pluggable support for load balancing, tracing, health checking and authentication. It is also applicable in last mile of distributed computing to connect devices, mobile applications and browsers to backend services.
+
+Learn more here: [gRPC - Why gRPC?](https://grpc.io/)
+
 # TOS
+
+Terms of service (ToS) is a commonly used phrase for the set of rules and regulations a provider attaches to a software service or Web-delivered product. These kinds of agreements are so common in the digital world that most consumers understand the use of a terms-of-service agreement and must often agree to it before utilizing the software service.
+
+Terms of service are also known as terms and conditions or terms of use (TOU).
+
+Learn more here: [Technopedia - Terms of Service](https://www.techopedia.com/definition/9746/terms-of-service-tos)
+
 # KPI
+
+KPI is an abbreviation for key performance indicator, data that has been collected, analyzed, and summarized to help decision making. KPIs may be a single calculation or value that summarizes a period of activity, such as “450 sales in the month of October.” By themselves, KPIs do not add any value to a company. However, a company can use this information to make more informed decisions about business operations and strategies.
+
+Learn more here: [Investopedia - KPI: Definition, Types, and Examples](https://www.investopedia.com/terms/k/kpi.asp)
+
 # HR
+
+Human resources, or HR, manages the employee life cycle, including recruiting, hiring, onboarding, training, performance management, administering benefits, compensation and firing. Regardless of a company’s size, it needs an effective human resources department to manage workforce labor, company policies and ensure legal compliance.
+
+Learn more here: [Human Resources: Definition and Role Responsibilities](https://www.indeed.com/career-advice/finding-a-job/human-resources-definition)
+
 # DB
 # IDE
 # CI
