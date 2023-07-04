@@ -49,4 +49,14 @@ With this approach, Qilin.Cloud can guarantee that testing with our sandbox is a
 The difference of using a sandboxed mode of Qilin.Cloud API or the productive mode is made by the [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication). Qilin.Cloud enables you to separate between `sandbox usage` and `productive usage` when generating new sub accounts in the [user management](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication#user-management).
 This let's you create not only as much sub acconts for testing as you need, but it also enables you to create different sub accounts for different testing approaches, products or whatever you want! It's completly up to you 😎 
 
-# Generate sample data in sandbox mode
+# Generate testing data in sandbox mode
+
+Imagine the following scenario:
+
+You are creating a new connector based on the Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform) which connects the platform to an marketplace like amazon. You've tested the import of orders from the marketplace into Qilin.Cloud and everything worked well. The next part, that you like to test is the "shippment" transmission. So what you need is getting some of the imported orders marked as "shipped" with some sample data (like logistican, tracking id, warehouse, and so on).
+
+So, instead of now connecting your Qilin.Cloud account to an OMS or ERP to import the orders and mark them as shipped (which would generate a lot of overhead work for your testing case, but also would create some new possible points of failure), Qilin.Cloud APIs offers you "testing endpoints".
+
+For the abo
+
+⚠️ These testing endpoints can only requested by sub accounts that are in `sandbox mode`. When you try to request a testing endpoint from an sub account that is in productive mode, you will receive an `403 - Forbidden`.
