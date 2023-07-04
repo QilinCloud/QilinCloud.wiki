@@ -1,5 +1,15 @@
-* ERP
-* CRM
+# ERP
+
+Enterprise resource planning (ERP) is a software system that helps small companies run their entire business, supporting automation and processes in finance, human resources, manufacturing, supply chain, services, procurement, and more.
+
+Learn more here: [SAP: What is ERP?](https://www.sap.com/products/erp/what-is-erp.html)
+
+# CRM
+
+Customer Relationship Management (CRM) is a strategy that companies use to manage interactions with customers and potential customers. CRM helps organisations streamline processes, build customer relationships, increase sales, improve customer service, and increase profitability.
+
+Learn more here: [salesforce: What is CRM?](https://www.salesforce.com/eu/learning-centre/crm/what-is-crm/)
+
 * API
 * PIM
 * OMS
