@@ -1,3 +1,43 @@
+# Table of Contents
+
+- [ERP](#erp)
+- [CRM](#crm)
+- [API](#api)
+- [PIM](#pim)
+- [OMS](#oms)
+- [QMS](#qms)
+- [WMS](#wms)
+- [AI](#ai)
+- [ML](#ml)
+- [MACH](#mach)
+- [SDK](#sdk)
+- [SOLID](#solid)
+- [QC](#qc)
+- [QA](#qa)
+- [DX](#dx)
+- [UI](#ui)
+- [UX](#ux)
+- [ETL](#etl)
+- [DOE](#doe)
+- [QbD](#qbd)
+- [EMS](#ems)
+- [RFC](#rfc)
+- [QUIC](#quic)
+- [gRPC](#grpc)
+- [TOS](#tos)
+- [KPI](#kpi)
+- [HR](#hr)
+- [DB](#db)
+- [IDE](#ide)
+- [CI](#ci)
+- [CD](#cd)
+- [CP](#cp)
+- [CaYC (Clean as You Code)](#cayc-clean-as-you-code)
+- [PR](#pr)
+- [VRP](#vrp)
+
+***
+
 # ERP
 
 Enterprise resource planning (ERP) is a software system that helps small companies run their entire business, supporting automation and processes in finance, human resources, manufacturing, supply chain, services, procurement, and more.
