@@ -42,6 +42,11 @@ A new functionality is released on an API that is forgotten to be integrated int
 Well, Qilin.Cloud rethinks the way how to use an API sandbox.
 Instead of mirroring a produtive API and offering for each API and each version of its endpoints a secondary virtual sandbox environment, Qilin.Cloud sandboxes are includet into the productive APIs.
 
-The difference of using a sandboxed version of Qilin.Cloud API or the productive version is made by the [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication). Qilin.Cloud enables you to separate between `sandbox usage` and `productive usage` when generating new sub accounts in the [user management](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication#user-management).
+With this approach, Qilin.Cloud can guarantee that testing with our sandbox is a 100% exactly mirroring of the productive mode of its APIs.
+
+# How to choose sandbox mode in Qiiln.Cloud
+
+The difference of using a sandboxed mode of Qilin.Cloud API or the productive mode is made by the [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication). Qilin.Cloud enables you to separate between `sandbox usage` and `productive usage` when generating new sub accounts in the [user management](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication#user-management).
+This let's you create not only as much sub acconts for testing as you need, but it also enables you to create different sub accounts for different testing approaches, products or whatever you want! It's completly up to you 😎 
 
 
