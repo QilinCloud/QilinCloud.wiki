@@ -66,7 +66,25 @@ for commerce applications.
 Learn more here: [Qilin.Cloud - MACH Alliance](https://github.com/QilinCloud/QilinCloud/wiki/MACH-Alliance)
 
 # SDK
+
+A software development kit (SDK) is a set of tools provided by the manufacturer of a technology platform, operating system (OS), or programming language. SDKs help software developers create applications for that specific platform, system, or programming language. Think of it kind of like a toolkit, or the plastic bag of tools that comes packaged with the parts of a dresser you’ve bought to assemble yourself—only for app development.
+
+Learn more here: [RedHat - What is SDK?](https://www.redhat.com/en/topics/cloud-native-apps/what-is-SDK)
+
 # SOLID
+
+In software engineering, SOLID is a mnemonic acronym for five design principles intended to make object-oriented designs more understandable, flexible, and maintainable.
+
+The SOLID ideas are
+
+- The Single-responsibility principle
+- The Open–closed principle
+- The Liskov substitution principle
+- The Interface segregation principle
+- The Dependency inversion principle
+
+Learn more here: [DigitalOcean - SOLID: The First 5 Principles of Object Oriented Design](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
+
 # QC
 # QA
 # DI
