@@ -191,9 +191,55 @@ Human resources, or HR, manages the employee life cycle, including recruiting, h
 Learn more here: [Human Resources: Definition and Role Responsibilities](https://www.indeed.com/career-advice/finding-a-job/human-resources-definition)
 
 # DB
+
+A database (DB) is an organized collection of structured information, or data, typically stored electronically in a computer system. A database is usually controlled by a database management system (DBMS). Together, the data and the DBMS, along with the applications that are associated with them, are referred to as a database system, often shortened to just database.
+
+Learn more here: [Oracle - What is a database?](https://www.oracle.com/database/what-is-database/)
+
 # IDE
+
+An integrated development environment (IDE) is software for building applications that combines common developer tools into a single graphical user interface (GUI). An IDE typically consists of:
+
+- **Source code editor**: A text editor that can assist in writing software code with features such as syntax highlighting with visual cues, providing language specific auto-completion, and checking for bugs as code is being written.
+- **Local build automation**: Utilities that automate simple, repeatable tasks as part of creating a local build of the software for use by the developer, like compiling computer source code into binary code, packaging binary code, and running automated tests.
+- **Debugger**: A program for testing other programs that can graphically display the location of a bug in the original code.
+
+Learn more here: [RedHat - What is an IDE?](https://www.redhat.com/en/topics/middleware/what-is-ide)
+
 # CI
+
+Continuous integration (CI) helps developers merge their code changes back to a shared branch, or “trunk,” more frequently—sometimes even daily. Once a developer’s changes to an application are merged, those changes are validated by automatically building the application and running different levels of automated testing, typically unit and integration tests, to ensure the changes haven’t broken the app. This means testing everything from classes and function to the different modules that comprise the entire app. If automated testing discovers a conflict between new and existing code, CI makes it easier to fix those bugs quickly and often.
+
+Learn more here: [RedHat - What is CI/CD?](https://www.redhat.com/en/topics/devops/what-is-ci-cd)
+
 # CD
+
+Following the automation of builds and unit and integration testing in [CI](#CI), continuous delivery (CD) automates the release of that validated code to a repository. So, in order to have an effective continuous delivery process, it’s important that CI is already built into your development pipeline. The goal of continuous delivery (CD) is to have a codebase that is always ready for deployment to a production environment.
+
+In continuous delivery, every stage—from the merger of code changes to the delivery of production-ready builds—involves test automation and code release automation. At the end of that process, the operations team is able to deploy an app to production quickly and easily.
+
+Learn more here: [RedHat - What is CI/CD?](https://www.redhat.com/en/topics/devops/what-is-ci-cd)
+
+# CP
+
+The final stage of a mature CI/CD pipeline is continuous deployment (CP). As an extension of continuous delivery, which automates the release of a production-ready build to a code repository, continuous deployment automates releasing an app to production. Because there is no manual gate at the stage of the pipeline before production, continuous deployment relies heavily on well-designed test automation.
+
+Learn more here: [RedHat - What is CI/CD?](https://www.redhat.com/en/topics/devops/what-is-ci-cd)
+
 # CaYC (Clean as You Code)
+
+Clean as You Code™️ (CaYC) is an approach to code quality that eliminates many of the challenges that come with traditional methodologies. As a developer, you focus on maintaining high standards and taking responsibility specifically in the new code you're working on.
+
+Learn more here: [Sonarqube Docs - Clean as You Code](https://docs.sonarqube.org/latest/user-guide/clean-as-you-code/)
+
 # PR
+
+Pull requests (PR) let you tell other developers, QC, ... about changes you've pushed to a branch in a repository. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
+
+Learn more here: [GitHub Docs - About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+
 # VRP
+
+A vulnerability rewards program (VRP) offers rewards to individuals for uncovering and reporting software bugs. As part of a vulnerability management strategy, these crowdsourcing initiatives are often used by companies to supplement penetration tests and internal code audits.
+
+Learn more here: [Intellipaat - What is VRP](https://intellipaat.com/blog/what-is-bug-bounty-program/?US)
