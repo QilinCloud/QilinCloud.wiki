@@ -10,22 +10,22 @@ The API sandbox makes it possible to:
 
 Following what has been mentioned above, an API sandbox is a feature that allows developers to imitate the characteristics of a production environment in a dedicated testing environment. Within the sandbox, developers create simulated responses from all APIs the application relies on. 
 
-# Why API Sandboxes are a Game-Changer for Enterprises? 
+# Why API aandboxes are a game-changer for enterprises? 
 
 API Sandboxes offers various benefits to enterprises in both the technical and business aspects.
 
-## From a technical perspective, Sandboxes offers the following advantages
+## From a technical perspective, sandboxes offers the following advantages
 
 - **Improved testing**: Sandboxes allows developers to test applications in a controlled environment. This helps to identify and fix issues before deploying them to production. Testing in a Sandbox environment ensures that the application works as intended and is compatible with other applications.
 - **Faster time-to-market**: With Sandboxes, developers can test new applications or features quickly, without having to set up new infrastructure. This leads to a faster time-to-market for new products or services.
 - **Enhanced security**: Sandbox environments are isolated from the production environment and are designed to prevent data breaches. Sandboxes provides a secure testing environment, which reduces the risk of data loss or theft.
 
-## From a business perspective, SaaS offers the following benefits
+## From a business perspective, Sandboxes offers the following benefits
 
 - **Cost-effective**: Sandboxes reduces infrastructure costs by eliminating the need for dedicated testing environments. This makes it easier for businesses to test new applications and features without incurring additional costs.
 - **Scalability**: Sandboxes allows businesses to scale up or down their testing environments quickly and easily. This is particularly important for businesses that experience seasonal fluctuations in demand.
 
-# Classic API Sandbox approach
+# Classic API sandbox approach
 
 Most APIs provides some sandboxing methods through an separate API, often combined with separate URL and completly separated API managements in the backoffice. While this is a clear approach, it has a major weak point:
 
@@ -37,7 +37,7 @@ But the reverse is also often the case:
 
 A new functionality is released on an API that is forgotten to be integrated into the sandbox. Developers who now want to adapt their application have no possibility to test the new function in a protected environment and are forced to do this in productive, which is realy bad and can lead into major costs & problems.
 
-# How Qilin.Cloud has included Sandboxes
+# How Qilin.Cloud has included sandboxes
 
 Well, Qilin.Cloud rethinks the way how to use an API sandbox.
 Instead of mirroring a produtive API and offering for each API and each version of its endpoints a secondary virtual sandbox environment, Qilin.Cloud sandboxes are includet into the productive APIs.
@@ -49,4 +49,4 @@ With this approach, Qilin.Cloud can guarantee that testing with our sandbox is a
 The difference of using a sandboxed mode of Qilin.Cloud API or the productive mode is made by the [API authentication](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication). Qilin.Cloud enables you to separate between `sandbox usage` and `productive usage` when generating new sub accounts in the [user management](https://github.com/QilinCloud/QilinCloud/wiki/API-Authentication#user-management).
 This let's you create not only as much sub acconts for testing as you need, but it also enables you to create different sub accounts for different testing approaches, products or whatever you want! It's completly up to you 😎 
 
-
+# Generate sample data in sandbox mode
