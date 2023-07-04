@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [CRUD](#crud)
 - [ERP](#erp)
 - [CRM](#crm)
 - [API](#api)
@@ -37,6 +38,12 @@
 - [VRP](#vrp)
 
 ***
+
+# CRUD
+
+CRUD is the acronym for CREATE, READ, UPDATE and DELETE. These terms describe the four essential operations for creating and managing persistent data elements, mainly in relational and NoSQL databases.
+
+Learn more here: [Crowdstrike - What is CRUD?](https://www.crowdstrike.com/cybersecurity-101/observability/crud)
 
 # ERP
 
