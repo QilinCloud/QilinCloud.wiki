@@ -43,5 +43,5 @@ To do this, the application only needs to compare the current version number of 
 # Object History
 
 The object `version` field is perfectly usable together with the `history` of an object.
-First do a quick check if version has changed. If so, check `history` retrieve the precise diff without any unnecessary overhead.
+First do a quick check if version has changed. If so, check `history` and retrieve the precise diff without any unnecessary overhead.
 Read more object the `history` field here: [Object History](https://github.com/QilinCloud/QilinCloud/wiki/Object-History)
