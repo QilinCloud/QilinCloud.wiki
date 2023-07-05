@@ -11,7 +11,7 @@
 Each object in Qilin.Cloud API that is readable by _[GET]_ HTTP verb has an internal history.
 With this history you are able to get a precise diff between two [versions](https://github.com/QilinCloud/QilinCloud/wiki/Object-Versioning) of an object.
 
-With this diff your application is empowered to only process the changes, that really occurred, without without any unnecessary overhead, helping you to keep traffic and ressources as small as possible to reduce time and costs and rise efficieness.
+With this diff your application is empowered to only process the changes, that really occurred, without any unnecessary overhead, helping you to keep traffic and ressources as small as possible to reduce time and costs and rise efficieness.
 
 # Usage
 
