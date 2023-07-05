@@ -24,10 +24,11 @@ access.
 
 ## Example
 ```json
-{
-   "id": "12345",
+{   
    "version": 42,
-   "history": {
+   "orderId": "123456789",
+   "orderLineItems": [
+      {
 ```
 
 
