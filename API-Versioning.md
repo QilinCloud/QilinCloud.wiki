@@ -45,9 +45,11 @@ where:
 
 # URL
 
+You will find all information how to create the API URL on this wiki page: [API URL](https://github.com/QilinCloud/QilinCloud/wiki/API-URL).
+
 This is the scheme for all Qilin.Cloud API endpoints:
 
-`https://api.qilin.cloud/<apiName>/<version>/<endpoint>`
+`https://<stage?>api.qilin.cloud/<apiName>/<version>/<endpoint>`
 
 Example:
 
