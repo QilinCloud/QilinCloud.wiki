@@ -28,7 +28,7 @@ You could find them all in our GitHub repositories or just use the GitHub search
 
 You will find the API name in the [endpoint documentatio](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-Documentation).
 
-The API name segment must follow the stage-combined base URL, for example:
+The API name segment must follow the stage-combined base URL - for example:
 
 `https://api.qilin.cloud/products/`
 
@@ -39,6 +39,15 @@ You will find the different possible versions in the [endpoint documentatio](htt
 
 💡 For more information about the API versioning, please read carefully this: [API versioning](https://github.com/QilinCloud/QilinCloud/wiki/API-Versioning)
 
-The API version segment must follow the combination of stage, base URL and apiName, for example:
+The API version segment must follow the combination of stage, base URL and apiName - for example:
 
 `https://api.qilin.cloud/products/v1.0.1`
+
+# Endpoint
+
+Each Qilin.Cloud API have different endpoints.
+You will find the endpoints in the [endpoint documentatio](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-Documentation).
+
+The endpoint segment must follow the combination of stage, base URL, apiName and version - for example:
+
+`https://api.qilin.cloud/products/v1.0.1/brand`
