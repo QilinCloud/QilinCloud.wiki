@@ -1,10 +1,10 @@
 # General
 
-Qilin.Cloud have different APIs. They are all using the same base URL:
+Qilin.Cloud have different APIs. They are constructed by the following scheme:
 
-`api.qilin.cloud`
+`https://<stage?>api.qilin.cloud/<apiName>/<version>/<endpoint>`
 
-Outside of this base URL, there are 4 other parameters for the routing:
+There are 4 parameters for the routing:
 
 - stage
 - apiName
