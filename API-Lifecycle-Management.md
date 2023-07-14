@@ -30,13 +30,13 @@ Looking at Qilin.Cloud APIs there are two useful pieces of information that are 
 
 The mechanisms presented here are easy to use. Qilin.Cloud APIs will integrate 2 Header fields in every result:
 
-**If there is no newer version of the API**
+**If this is the newest version of the API**
 |  Header-Key | Value  |
 |---|---|
 | deprecation | null |
 | sunset | null  |
 
-**If there is a newer version of the API**
+**If there is a newer version of the API (or this API will get discontinued at all)**
 |  Header-Key | Value  |
 |---|---|
 | deprecation | 2023-06-21T13:45:09.5983972Z |
