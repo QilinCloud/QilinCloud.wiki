@@ -73,7 +73,7 @@ You are creating a new connector based on the Qilin.Cloud [technology platform](
 So, instead of now connecting your Qilin.Cloud account to an OMS or ERP to import the orders and mark them as cancelled (which would generate a lot of overhead work for your testing case, but also would create some new possible points of failure), Qilin.Cloud APIs offers you `testing endpoints`.
 
 For the upper imagined scenarios this means you can request the Qilin.Cloud API to mark selected orders as cancelled. You can either pass no further body in your request and Qilin.Cloud will generate some sample cancellation data, or you can specify how the cancellation information should look like (by passing the body you like to have as cancellation information in the request).
-This must be done by the sub account that has imported the orders, but is also in `sandbox mode`.
+This must be done by the sub account that has imported the orders, and this sub account must also be in `sandbox mode`.
 
 You can find the testing endpoints in our API [endpoint documentation](https://github.com/QilinCloud/QilinCloud/wiki/Endpoint-Documentation).
 
