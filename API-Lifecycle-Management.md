@@ -9,7 +9,7 @@
 ***
 
 # General
-Qilin.Cloud APIs go through lifecycle like all products, technologies and platforms. They get created, see some usage, get improved over time based on you feedback and product management and sometimes -eventually- they will be discontinued. This may either be the case because an improved (but different) API is available, or it simply may not make sense anymore to distribute the API.
+Qilin.Cloud APIs go through lifecycle like all products, technologies and platforms. They get created, see some usage, get improved over time based on you feedback and product management and sometimes -eventually- they will be discontinued. This may either be the case because an improved (but different) API -or at least a new version- is available, or it simply may not make sense anymore to distribute the API.
 
 # Important aspect
 
