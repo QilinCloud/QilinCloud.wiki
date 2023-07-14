@@ -28,7 +28,7 @@ Qilin.Cloud is a continuously improved product. While some stages are public, ot
 | Name | URL segment | Publicity | Explanation |
 | --- | --- | --- | --- |
 | Development | `https://dev.api.qilin.cloud` | no public access | This stage is used for internal development on new features and bugfixing, as well as QC & QA |
-| Test | `https://test.api.qilin.cloud` | restricted public access | This stage is used to let choosen alpha/beta user test a new feature / bugfix. This test should never be productive and the user must know, that unexpected problems can occur. If you want to be able to use this stage, please contact us on [development@qilin.cloud](mailto:development@qilin.cloud?subject=Registration%20for%20test-stage) |
+| Test | `https://test.api.qilin.cloud` | restricted public access | This stage is used to let specified alpha/beta user test a new feature / bugfix. This test should never be productive and the user must know, that unexpected problems can occur. If you want to be able to use this stage, please contact us on [development@qilin.cloud](mailto:development@qilin.cloud?subject=Registration%20for%20test-stage) |
 | Productive | `https://api.qilin.cloud` | public access | This stage is used for productive environments |
 
 # API name
