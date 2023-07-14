@@ -68,7 +68,7 @@ This let's you create not only as much sub acconts for testing as you need, but 
 
 Imagine the following scenario:
 
-You are creating a new connector based on the Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform) which connects the platform to an shopsystem. You've tested the import of orders from the shopsystem into Qilin.Cloud and everything worked well. The next part, that you like to test is the cancellation transmission from the oms to the shopsystem. So what you need is getting some of the imported orders marked as "cancelled" with some sample data (like cancellation reason and so on).
+You are creating a new connector based on the Qilin.Cloud [technology platform](https://github.com/QilinCloud/QilinCloud/wiki/Technology-Platform) which connects the platform to an shopsystem. You've tested the import of orders from the shopsystem into Qilin.Cloud and everything worked well. The next part, that you like to test is the cancellation transmission from an OMS to the shopsystem. So what you need is getting some of the imported orders marked as "cancelled" with some sample data (like cancellation reason and so on).
 
 So, instead of now connecting your Qilin.Cloud account to an OMS or ERP to import the orders and mark them as cancelled (which would generate a lot of overhead work for your testing case, but also would create some new possible points of failure), Qilin.Cloud APIs offers you `testing endpoints`.
 
