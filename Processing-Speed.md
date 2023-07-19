@@ -26,11 +26,11 @@ While most reconciliation scenarios are often fast enough at normal speed, diffe
 
 For this reason, Qilin.Cloud has implemented several different MessageQueues that allow different processing speeds.
 
-| Name | Processing speed | Cost factor | IO per day* |
+| Name | Processing speed | IO per day* | Cost factor |
 | --- | --- | --- | --- |
-| _normal_ | 1x | 1x | 0.12M |
-| _fast_ | 10x | 10x | 1.2M |
-| _hyper_ | 100x | 100x | 12M |
+| _normal_ | 1x | 0.12M | 1x |
+| _fast_ | 10x | 1.2M | 10x |
+| _hyper_ | 100x | 12M | 100x |
 
 _* IO per day = input/output operations per day. Each entity in a request to or from the Qilin.Cloud API is an input or output operation. Imagine an request from a ERP system with an updated stock for 1 offer (= 1 input operation). This stockupdate should be spread by Qilin.Cloud to 5 different channels (= 5 output operations). In total this transaction costs 6 input/output operations. If data get enriched, changed (or anything else thats causes input or output traffic) in between by some plugin or processor, these incoming and outgoing entities in requests are also addet to the total transaction costs of input/output operations. When using [bulk requests](https://github.com/QilinCloud/QilinCloud/wiki/Bulk-requests), each entity in the bulk is calculated separately. You can read more about the IO per day here: [Limitations](https://github.com/QilinCloud/QilinCloud/wiki/Limitations)._
 
@@ -43,7 +43,7 @@ _Only use the fast or hyper speed if you send sufficiently large bulk requests t
 
 ## Example
 
-If a collection of 1000 bulk requests where each containing 500 objects is sent to Qilin.Cloud and its triggering updates on 30 destination channels (= 15,000,000 destination updates) and would have 30 days processing time under _normal_ speed, the same task is processed in < 8h when choosing _hyper_ speed.
+If a collection of 500 bulk requests where each containing 1000 entities is sent to Qilin.Cloud and its triggering updates on 20 destination channels (= 10,000,000 destination updates) and would have 84 days processing time under _normal_ speed, the same task is processed in 20h when choosing _hyper_ speed.
 
 # Enable processing speed
 
