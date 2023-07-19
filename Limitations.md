@@ -13,7 +13,7 @@
 - [Qilin.Cloud API limitations](#qilincloud-api-limitations)
   * [Rate limits](#rate-limits-1)
   * [Quota management](#quota-management-1)
-  * [IO per day](#IO-per-day)
+  * [IO per day](#io-per-day)
   * [Best practice](#best-practice)
 
 ***
@@ -25,7 +25,7 @@ Qilin.Cloud ensures this by relying on 2 processes:
 
 - [Rate limits](#rate-limits)
 - [Quota management](#quota-management)
-- [IO per day](#IO-per-day)
+- [IO per day](#io-per-day)
 
 # Explanation and differences
 
