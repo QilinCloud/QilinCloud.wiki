@@ -13,7 +13,7 @@
 - [Qilin.Cloud API limitations](#qilincloud-api-limitations)
   * [Rate limits](#rate-limits-1)
   * [Quota management](#quota-management-1)
-  * [IO per day](https://github.com/QilinCloud/QilinCloud/wiki/Limits#IO-per-day)
+  * [IO per day](#IO-per-day)
   * [Best practice](#best-practice)
 
 ***
@@ -23,9 +23,9 @@ A high volume of calls on any API service at any given time would increase serve
 
 Qilin.Cloud ensures this by relying on 2 processes:
 
-- [Rate limits](https://github.com/QilinCloud/QilinCloud/wiki/Limits#rate-limits)
-- [Quota management](https://github.com/QilinCloud/QilinCloud/wiki/Limits#quota-management)
-- [IO per day](https://github.com/QilinCloud/QilinCloud/wiki/Limits#IO-per-day)
+- [Rate limits](#rate-limits)
+- [Quota management](#quota-management)
+- [IO per day](#IO-per-day)
 
 # Explanation and differences
 
