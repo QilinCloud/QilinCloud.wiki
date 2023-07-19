@@ -21,7 +21,7 @@
 # General
 A high volume of calls on any API service at any given time would increase server resource consumption and can lead into processing for whole community. If the load is due to an unauthorized intrusion it would be a chaos. Thus, limiting becomes extremely important for any API service to stay healthy.
 
-Qilin.Cloud ensures this by relying on 2 processes:
+Qilin.Cloud ensures this by relying on 3 processes:
 
 - [Rate limits](#rate-limits)
 - [Quota management](#quota-management)
@@ -94,6 +94,17 @@ Exceeding the quota limit results in a `403 Forbidden` response status code and 
 If you are experiencing repeated difficulties with the quota limit, please [contact us](mailto:development@marcossoftware.com) for an individual discussion and optional adjustment of this subscriptions quota limit.
 
 ## IO per day
+
+IO per day stands for _"input/output operations per day"_.
+An input or output operation is any entity of a request sent to or from the Qilin.Cloud API.
+
+Depending on the [speed of processing](https://github.com/QilinCloud/QilinCloud/wiki/Processing-Speed), the number of possible input and output operations per day is calculated.You can independently select the processing speed (for example: _normal, fast, hyper_) with each request. A higher processing speed allows more input and output operations per day.
+
+Please note that in bulk requests each entity is counted separately to the input and output operations.
+
+### Example
+
+Imagine an request from a ERP system with an updated stock for 1 offer (= 1 input operation). This stockupdate should be spread by Qilin.Cloud to 5 different channels (= 5 output operations). In total this transaction costs 6 input/output operations. If data get enriched, changed (or anything else thats causes input or output traffic) in between by some plugin or processor, these incoming and outgoing entities in requests are also addet to the total transaction costs of input/output operations.
 
 ## Best practice
 
