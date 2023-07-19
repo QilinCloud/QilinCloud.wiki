@@ -13,6 +13,7 @@
 - [Qilin.Cloud API limitations](#qilincloud-api-limitations)
   * [Rate limits](#rate-limits-1)
   * [Quota management](#quota-management-1)
+  * [IO per day](https://github.com/QilinCloud/QilinCloud/wiki/Limits#IO-per-day)
   * [Best practice](#best-practice)
 
 ***
@@ -24,6 +25,7 @@ Qilin.Cloud ensures this by relying on 2 processes:
 
 - [Rate limits](https://github.com/QilinCloud/QilinCloud/wiki/Limits#rate-limits)
 - [Quota management](https://github.com/QilinCloud/QilinCloud/wiki/Limits#quota-management)
+- [IO per day](https://github.com/QilinCloud/QilinCloud/wiki/Limits#IO-per-day)
 
 # Explanation and differences
 
@@ -90,6 +92,8 @@ API calls are have a quota of **5000 requests per day** for each subscription.
 Exceeding the quota limit results in a `403 Forbidden` response status code and the response includes a `Retry-After` header whose value is the recommended retry interval in seconds.
 
 If you are experiencing repeated difficulties with the quota limit, please [contact us](mailto:development@marcossoftware.com) for an individual discussion and optional adjustment of this subscriptions quota limit.
+
+## IO per day
 
 ## Best practice
 
