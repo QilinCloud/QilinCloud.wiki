@@ -32,7 +32,7 @@ For this reason, Qilin.Cloud has implemented several different MessageQueues tha
 | _fast_ | 10x | 10x | 1.2M |
 | _hyper_ | 100x | 100x | 12M |
 
-_* IO per day = input/output operations per day. Each request to or from the Qilin.Cloud API is an input or output operation. Imagine an request from a ERP system with an updated stock for 1 product (=1 input operation). This stockupdate will be spread by Qilin.Cloud to 5 different channels (= 5 output operations). In total this transaction costs 6 input/output operations. If data get enriched in between by some plugin or anything else, these incoming and outgoing requests are also addet to the total transaction costs of input/output operations._
+_* IO per day = input/output operations per day. Each request to or from the Qilin.Cloud API is an input or output operation. Imagine an request from a ERP system with an updated stock for 1 product (= 1 input operation). This stockupdate should be spread by Qilin.Cloud to 5 different channels (= 5 output operations). In total this transaction costs 6 input/output operations. If data get enriched in between by some plugin or anything else, these incoming and outgoing requests are also addet to the total transaction costs of input/output operations._
 
 ⚠️  Both _fast_ and _hyper_ speeds can only be selected after the Subscription ID has requested (and allowed) them.
 There is a separate endpoint within the [Platform-API](https://github.com/QilinCloud/API-Platform) for this, including budgeting to avoid unwanted costs.
