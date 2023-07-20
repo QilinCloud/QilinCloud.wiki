@@ -22,9 +22,11 @@ You should tag your requests with a request identifier using the header `x-reque
 
 💡 The maximum allowed length for `x-request-id` is 36 chars.
 
+While the x-request-id not only helps on debugging when getting in exchange with the Qilin.Cloud crew, it also helps you to identify the link between a request and its response, especially in asynchronous environments.
+
 # X-Correlation-ID
 
-In addition to the x-request-id HTTP header, Qilin.Cloud endpoints response will also carry a `x-correlation-id` HTTP header (sometimes also known as transit-id). This is an auto-generated unique identifier that is unique to every request.
+In addition to the x-request-id HTTP header, Qilin.Cloud endpoints response will also carry a `x-correlation-id` HTTP header (sometimes also known as transit-id). This is an auto-generated unique that is unique to every request. It is used to trace the chain within Qilin.Cloud.
 
 # Differences
 
