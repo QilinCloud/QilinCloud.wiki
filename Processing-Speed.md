@@ -32,7 +32,7 @@ For this reason, Qilin.Cloud has implemented several different MessageQueues tha
 | _fast_ | 10x | 1.2M | 10x |
 | _hyper_ | 100x | 12M | 100x |
 
-_* IO per day = input/output operations per day. You can read more about the IO per day here: [Limitations](https://github.com/QilinCloud/QilinCloud/wiki/Limitations)._
+_* IO per day = input/output operations per day. You can read more about the IO per day here: [Limitations](https://github.com/QilinCloud/QilinCloud/wiki/Limitations#io-per-day)._
 
 ⚠️  Both _fast_ and _hyper_ speeds can only be selected after the Subscription ID has requested (and allowed) them.
 There is a separate endpoint within the [Platform-API](https://github.com/QilinCloud/API-Platform) for this, including budgeting to avoid unwanted costs.
