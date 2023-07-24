@@ -4,7 +4,7 @@
 
 ***
 
-In addition to our [contributing guidelines](https://github.com/QilinCloud/.github/CONTRIBUTING.md) we have several topics explained on a more detailled level here.
+In addition to our [contributing guidelines](https://github.com/QilinCloud/.github/blob/main/CONTRIBUTING.md) we have several topics explained on a more detailled level here.
 
 # Cosmetic Patch
 
