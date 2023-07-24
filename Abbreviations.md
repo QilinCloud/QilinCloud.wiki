@@ -36,6 +36,9 @@
 - [CaYC (Clean as You Code)](#cayc-clean-as-you-code)
 - [PR](#pr)
 - [VRP](#vrp)
+- [IaaS](#iaas)
+- [Paas](#paas)
+- [SaaS](#saas)
 
 ***
 
@@ -290,3 +293,44 @@ Learn more here: [GitHub Docs - About pull requests](https://docs.github.com/en/
 A vulnerability rewards program (VRP) offers rewards to individuals for uncovering and reporting software bugs. As part of a vulnerability management strategy, these crowdsourcing initiatives are often used by companies to supplement penetration tests and internal code audits.
 
 Learn more here: [Intellipaat - What is VRP](https://intellipaat.com/blog/what-is-bug-bounty-program/?US)
+
+# IaaS
+
+IaaS stands for Infrastructure-as-a-Service. It allows companies to buy virtualized computing resources (e.g., networking or on-demand storage) instead of investing money in costly hardware. IaaS is dynamically scalable and offers businesses more flexibility than on-premises solutions. 
+
+IaaS can be considered the foundation of cloud computing. The virtualized components are made available through the web and function just like the servers and hardware that companies used to have physically in their buildings.
+
+## When should companies use IaaS?
+
+All businesses can benefit from IaaS, regardless of their size. Small businesses that either don't want to buy hardware or simply don't have the time, staff or ability to run large on-site data centers can turn to IaaS. The same is true for large enterprises that want to maintain control over their applications and use only the resources they really need. The scalability of IaaS is particularly advantageous for those companies that are in a strong growth phase.
+
+# PaaS
+
+PaaS stands for Platform-as-a-Service. The platform can be used via the web and offers developers both a framework and tools to develop customized applications and software.
+
+PaaS can be considered a "light version" of IaaS. Just like IaaS, customers have access to servers and data centers that are maintained and managed by a third-party provider. However, the main benefit of PaaS is the development of custom-fit SaaS applications.
+
+## When should companies use PaaS?
+
+There are many situations where PaaS lends itself as a cloud computing solution - for example, when many developers are working on the same development project. PaaS is great for streamlining workflows.
+
+You can even bring in other providers and remain flexible throughout the process. If your company needs to develop and deploy customized applications in a short period of time, you should also opt for PaaS in this case.
+
+# SaaS
+
+SaaS stands for Software-as-Service. This all-in-one cloud application service is probably the most common form of cloud computing. The services are out-of-the-box and often run from the customer's web browser, so software does not need to be installed or downloaded.
+
+SaaS is run on remote servers and managed, updated and maintained by the provider. This gives the end user less responsibility - but also less control over the services.
+
+## When should companies use SaaS?
+
+SaaS is great for small businesses or startups that lack the capacity to develop their own applications. From e-commerce to more small-scale projects, SaaS is the fastest and easiest solution for businesses that don't need custom applications. SaaS is also a good option for applications that are used relatively infrequently, such as tax software.
+
+# How do IaaS, PaaS and SaaS differ?
+IaaS (Infrastructure-as-a-Service), PaaS (Platform-as-a-Service) and SaaS (Software-as-a-Service) describe different ways in which companies can use the cloud for themselves. The service models are not mutually exclusive, but in some cases include IT management, offering an alternative to on-premises IT solutions that companies have to manage themselves.
+
+While "traditional" solutions require companies to manage IT infrastructure and in-house software, IaaS offers a "pay-as-you-go" approach to storage, networking and virtualization. PaaS offers even more services, such as hardware and software development tools that can be accessed over the web. SaaS allows enterprises to "rent" comprehensive software solutions, leaving full responsibility for managing and maintaining the services to the providers. 
+
+The diagram below shows the differences between IaaS, PaaS and SaaS. It also shows how responsibilities are distributed between users and providers in the different cloud computing models.
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/128606937/e864bafa-87d6-4b72-8f9b-ad0227d75b7b)
