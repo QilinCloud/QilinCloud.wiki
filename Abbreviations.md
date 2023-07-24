@@ -39,6 +39,7 @@
 - [IaaS](#iaas)
 - [Paas](#paas)
 - [SaaS](#saas)
+- [How do IaaS, PaaS and SaaS differ](#how-do-iaas-paas-and-saas-differ)
 
 ***
 
