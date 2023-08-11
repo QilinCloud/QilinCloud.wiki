@@ -37,7 +37,7 @@ _* IO per day = input/output operations per day. You can read more about the IO 
 ⚠️  Both _fast_ and _hyper_ speeds can only be selected after the Subscription ID has requested (and allowed) them.
 There is a separate endpoint within the [Platform-API](https://github.com/QilinCloud/API-Platform) for this, including budgeting to avoid unwanted costs.
 
-💡  _As the increased speeds are achieved through parallelisation on the MessageQueue, these can **only work for [bulk requests](https://github.com/QilinCloud/QilinCloud/wiki/Bulk-requests)**. Terefore you should never run a single request (a request with only one object) at an increased processing speed._
+💡  _As the increased speeds are achieved through parallelisation on the MessageQueue, these can **only work for [bulk requests](https://github.com/QilinCloud/QilinCloud/wiki/Bulk-requests)**. Therefore you should never run a single request (a request with only one object) at an increased processing speed._
 _The increased processing speed would be billed without generating any advantage for you._
 _Only use the fast or hyper speed if you send sufficiently large bulk requests to the Qilin.Cloud APIs._
 
