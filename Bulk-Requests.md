@@ -73,28 +73,49 @@ An example entity would be:
 
 From the response page you will find the link to the specific result page.
 After checking, that `state = finished` the client should follow the result link and process on the result.
-There the client can find the detailed results of the bulk request.
+There the client can find the detailed results of the bulk request and each entity in the bulk.
+
+💡 The container "detail" for each entity in the result page is the same, as the results of the single requests.
+To learn more about the error message style, check this out: [error-message-style-wiki-page](https://github.com/QilinCloud/QilinCloud/wiki/Error-Message-Style)
 
 An example entity of a result page would be:
 
 ```json
-{
-   "state": "pending",
-   "message": "is running boy",   
-   "total": "100",
-   "progress": "35",
-   "succeeded": "29",
-   "failed": "6",
-   "checkAgainAfter": "2022-08-14T19:24:18+0200",
-   "links": [
-      {
-         "rel": "self",
-         "href": "/interface/foo/123"
-      },
-      {
-         "rel": "result",
-         "href": "/interface/foo/123/result"
-      }
-   ]
-}
+[
+   {
+      "state": "failed",
+      "message": "/interface/foo/123",
+      "detail": 
+         {
+             "id": "456789-abcdefghijklmnop-987654",
+             "errors": [
+                 {
+                     "errorCode": "11059",
+                     "shortDescription": "GTIN not valid",
+                     "description": "The GTIN that you provided is invalid. It's checksum does not match",
+                     "moreInformationUrl": "https://documentation.api.qilin.cloud",
+                     "referenceTo": "{"gtin[2] = '1234567890123'",
+                     "errorType": 4,
+                     "additionalInformation": "This GTIN is GTIN13. Its checksum should be: 7, it actually is: 13, therefore this GTIN is invalid.",
+                     "options": null
+                 }
+             ],
+             "creationTime": "2022-08-14T19:19:43+0200",
+             "correlationId": "1894cwe-48612ad156awd2asd-asdas564",
+             "requestAPI": "/interface/foo/",
+             "requestHttpVerb": "PATCH",
+             "requestParameters": { id = 123},
+             "requestBody": ...
+         }
+   },
+   {
+      "state": "succeed",
+      "message": "",
+      "detail":
+         {
+            ...
+         }
+   }
+]
+
 ```
