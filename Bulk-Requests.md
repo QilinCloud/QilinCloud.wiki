@@ -49,8 +49,8 @@ An example entity would be:
    "message": "is running boy",   
    "total": "100",
    "progress": "35",
-   "succeeded": "31",
-   "failed": "4",
+   "succeeded": "29",
+   "failed": "6",
    "checkAgainAfter": "2019-05-01T13:25:12+0200",
    "links": [
       {
