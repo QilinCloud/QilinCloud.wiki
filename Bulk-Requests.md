@@ -78,13 +78,13 @@ There the client can find the detailed results of the bulk request and each enti
 💡 The container "detail" for each entity in the result page is the same, as the results of the single requests.
 To learn more about the error message style, check this out: [error-message-style-wiki-page](https://github.com/QilinCloud/QilinCloud/wiki/Error-Message-Style)
 
-An example entity of a result page would be:
+An example of a result page with 2 entities can look like this:
 
 ```json
 [
    {
       "state": "failed",
-      "message": "/interface/foo/123",
+      "message": "The GTIN that you provided is invalid. It's checksum does not match",
       "detail": 
          {
              "id": "456789-abcdefghijklmnop-987654",
@@ -94,9 +94,9 @@ An example entity of a result page would be:
                      "shortDescription": "GTIN not valid",
                      "description": "The GTIN that you provided is invalid. It's checksum does not match",
                      "moreInformationUrl": "https://documentation.api.qilin.cloud",
-                     "referenceTo": "{"gtin[2] = '1234567890123'",
+                     "referenceTo": "{ 'gtin[2]' = '1234567890123'} ",
                      "errorType": 4,
-                     "additionalInformation": "This GTIN is GTIN13. Its checksum should be: 7, it actually is: 13, therefore this GTIN is invalid.",
+                     "additionalInformation": "This GTIN '1234567890123' is GTIN13. Its checksum should be: 7, it actually is: 13, therefore this GTIN is invalid.",
                      "options": null
                  }
              ],
@@ -104,17 +104,14 @@ An example entity of a result page would be:
              "correlationId": "1894cwe-48612ad156awd2asd-asdas564",
              "requestAPI": "/interface/foo/",
              "requestHttpVerb": "PATCH",
-             "requestParameters": { id = 123},
-             "requestBody": ...
+             "requestParameters": { "id": "123" },
+             "requestBody": {}
          }
    },
    {
       "state": "succeed",
       "message": "",
-      "detail":
-         {
-            ...
-         }
+      "detail": {}
    }
 ]
 
