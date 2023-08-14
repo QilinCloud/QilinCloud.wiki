@@ -75,8 +75,8 @@ From the response page you will find the link to the specific result page.
 After checking, that `state = finished` the client should follow the result link and process on the result.
 There the client can find the detailed results of the bulk request and each entity in the bulk.
 
-💡 The container "detail" for each entity in the result page is the same, as the results of the single requests.
-To learn more about the error message style, check this out: [error-message-style-wiki-page](https://github.com/QilinCloud/QilinCloud/wiki/Error-Message-Style)
+💡 _The container "detail" for each entity in the result page is the same, as the results of the single requests.
+To learn more about the error message style, check this out: [error-message-style-wiki-page](https://github.com/QilinCloud/QilinCloud/wiki/Error-Message-Style)_
 
 An example of a result page with 2 entities can look like this:
 
