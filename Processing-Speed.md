@@ -43,7 +43,7 @@ _Only use the fast or hyper speed if you send sufficiently large bulk requests t
 
 ## Example
 
-If a collection of 500 bulk requests where each containing 1000 entities is sent to Qilin.Cloud and its triggering updates on 20 destination channels (= 10,000,000 destination updates) and would have 4.5 days (1.3/s) processing time under _normal_ speed, the same task is processed in < 1h (139/s) when choosing _hyper_ speed.
+If a collection of 500 bulk requests where each containing 1000 entities is sent to Qilin.Cloud and its triggering updates on 20 destination channels (= 10,000,000 destination updates) and would have 89 days (1.3/s) processing time under _normal_ speed, the same task is processed in < 20h (139/s) when choosing _hyper_ speed.
 
 # Enable processing speed
 
