@@ -46,22 +46,20 @@ An example entity would be:
 ```json
 {
    "state": "pending",
-   "message": "is running boy",
-   "progress": "35",
+   "message": "is running boy",   
    "total": "100",
+   "progress": "35",
+   "succeeded": "31",
+   "failed": "4",
    "checkAgainAfter": "2019-05-01T13:25:12+0200",
    "links": [
       {
          "rel": "self",
-         "href": "/foo/bar/123"
+         "href": "/interface/foo/123"
       },
       {
-         "rel": "failed",
-         "href": "/foo/bar/123/failed"
-      },
-      {
-         "rel": "succeeded",
-         "href": "/foo/bar/123/succeeded"
+         "rel": "result",
+         "href": "/interface/foo/123/result"
       }
    ]
 }
