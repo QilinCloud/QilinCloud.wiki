@@ -37,11 +37,45 @@ HTTP STATUS 202 (Accepted)
 ## Check the result state
 
 The client should follow the `href` to check the state of processing.
+The field is named "state" and it can have the values:
+
+* pending
+* finished
 
 ## Best-practice
 As long as the `state = pending` the attribute `checkAgainAfter` dictates when to send a new request.
 
 An example entity would be:
+
+```json
+{
+   "state": "pending",
+   "message": "is running boy",   
+   "total": "100",
+   "progress": "35",
+   "succeeded": "29",
+   "failed": "6",
+   "checkAgainAfter": "2022-08-14T19:24:18+0200",
+   "links": [
+      {
+         "rel": "self",
+         "href": "/interface/foo/123"
+      },
+      {
+         "rel": "result",
+         "href": "/interface/foo/123/result"
+      }
+   ]
+}
+```
+
+## Check the result page
+
+From the response page you will find the link to the specific result page.
+After checking, that `state = finished` the client should follow the result link and process on the result.
+There the client can find the detailed results of the bulk request.
+
+An example entity of a result page would be:
 
 ```json
 {
