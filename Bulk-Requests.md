@@ -51,7 +51,7 @@ An example entity would be:
    "progress": "35",
    "succeeded": "29",
    "failed": "6",
-   "checkAgainAfter": "2019-05-01T13:25:12+0200",
+   "checkAgainAfter": "2022-08-14T19:24:18+0200",
    "links": [
       {
          "rel": "self",
