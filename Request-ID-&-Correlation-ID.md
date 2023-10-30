@@ -9,8 +9,8 @@
 
 # General
 
-When it comes to unexpected behaviour, it's a powerfull way to explore what happened if you have as much information as detailed as possible.
-Especially when a requests is going its path through a variety of processes and procedures, it is helpfull to find every modification on the data among this path.
+When it comes to unexpected behaviour, it's a powerful way to explore what happened if you have as much information as detailed as possible.
+Especially when a requests is going its path through a variety of processes and procedures, it is helpful to find every modification on the data among this path.
 
 Therefore, Qilin.Cloud, has implemented two identifiers for this.
 
