@@ -16,13 +16,35 @@ Each module on the Qilin Cloud Platform was standardized in the ability of exten
 
 ## Qilin Connector
 
-https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector
+- [Qilin Channel](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#channel)
+- [Qilin Connector](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector)
 
 ## Qilin Portal
+
+The end user experiences are researched and developed by Qilin's UI/UX experts based on 10+ years of experience developing Unicorn2 (the predecessor of Qilin Cloud) and using major e-commerce marketplaces.
+All actions on the Qilin Portal are performed via Qilin API. That means you can build your own UI Portal module.
+
 ## Qilin API
+
+The Qilin Rest API provides programmatic access to Qilin Data storage, and commands, and controls the Qilin process in real-time. Read, and write data, set up data routing, start and stop data flows, query provenance data, and more. Each endpoint below includes a description, definitions of the expected input and output, potential response codes, and the authorizations required to invoke each service.
+
 ## Qilin Ingression Data
+
+Qilin Ingression Data Module is responsible for:
+
+- Receive data from Connector
+- Verify and Combine data
+- Store data in data storage
+
 ## Qilin Egression Data
+
+The Qilin regression data model is responsible for:
+- Transport data to the Connector
+ - Schedule management
+ - Traffic management
+
 ## Qilin Data Orchestrator
+
 ## Qilin Data Storage
 ## Azure Cloud
 
