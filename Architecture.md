@@ -1,5 +1,4 @@
-# QILIN CLOUD PLATFORM ARCHITECTURE
-
+# Qilin cloud platform architecture
 ***
 
 ![Qillin-Qilin_Modules_Components_Diagram](https://github.com/QilinCloud/QilinCloud/assets/7514574/b46513ba-877d-4986-9388-0cd16c4aff60)
@@ -15,7 +14,7 @@ Each module on the Qilin Cloud Platform was standardized in the ability of exten
 
 ***
 
-# QILIN CLOUD COMPONENTS
+# Qilin cloud components
 ![Qillin-Qilin_Modules_Components_Diagram_2](https://github.com/QilinCloud/QilinCloud/assets/7514574/2c95109f-a468-4e5a-93ef-3278b1c02fad)
 to be done.
 
