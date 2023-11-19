@@ -25,9 +25,10 @@ _(the green region in the picture)_
 - A connector is System-specific.(System can be ERP, PIM, Shop systems, Shipment provider...)
 - A connector is either an input data pipeline or output data pipeline or both input/output data pipelines. Imagine that Connector is like a bridge from island to island. It can be a 1-way street or a 2-way street.
 - A connector is never hosted in Qilin. Cloud (that means a connector must be hosted for example on premise of the connector user, on infrastructure from the developer of the connector, on professional hosting infrastructure of a third party hoster, and so on ...)
-Ex:
-- JTL Wawi/ Shopware 6 connector is 2-way Connector (contains both input/output channels: )
-- DHL connector is a 1-way Connector (contains input channel: shipment information comes from DHL, no need to send back information to DHL)
+
+> Ex:
+> > - JTL Wawi/ Shopware 6 connector is 2-way Connector (contains both input/output channels: )
+> > - DHL connector is a 1-way Connector (contains input channel: shipment information comes from DHL, no need to send back information to DHL)
 
 Whether the External System have some API the connector can connect to, or only a database the connector must make [CRUD](https://github.com/QilinCloud/QilinCloud/wiki/Abbreviations#crud) operations on, or even another type of communication - it is up to the connector to establish and maintain the communication with its channel.
 
