@@ -9,14 +9,23 @@ Following Composable Thinking and Composable Architecture, Qilin Cloud Platform 
 
 Each module on the Qilin Cloud Platform was standardized in the ability of extension and integration and was documentation fully. It would help partners and 3rd developers build their products based on Qilin Cloud technology. Even if they think any components of Qilin are not good or functional enough for their business requirements, they can build their own by using Qilin APIs
 
-
-
-
 ***
 
-# Qilin cloud components
-![Qillin-Qilin_Modules_Components_Diagram_2](https://github.com/QilinCloud/QilinCloud/assets/7514574/2c95109f-a468-4e5a-93ef-3278b1c02fad)
-to be done.
+# Qilin Cloud Modules
+![Qillin-Qilin_Modules_Components_Diagram_2](https://github.com/QilinCloud/QilinCloud/assets/7514574/d77c2311-8318-460b-b830-e4e45e7206be)
+
+## Qilin Connector
+
+https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector
+
+## Qilin Portal
+## Qilin API
+## Qilin Ingression Data
+## Qilin Egression Data
+## Qilin Data Orchestrator
+## Qilin Data Storage
+## Azure Cloud
+
 
 topics:
 
