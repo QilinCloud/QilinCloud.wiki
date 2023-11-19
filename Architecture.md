@@ -38,15 +38,26 @@ Qilin Ingression Data Module is responsible for:
 
 ## Qilin Egression Data
 
-The Qilin regression data model is responsible for:
+The Qilin regression data module is responsible for:
 - Transport data to the Connector
- - Schedule management
- - Traffic management
+- Schedule management
+- Traffic management
 
 ## Qilin Data Orchestrator
+The Data Orchestrator module is responsible for:
+- Data routing management
+- Data filtering
+- Data Enrichment
 
 ## Qilin Data Storage
+The Data Storage module is responsible for:
+- Database
+- Blob files
+- Data analysis
+- Centralized Logging and Auditing
+
 ## Azure Cloud
+Infor partners with Microsoft Azure Cloud to deliver the most flexible, reliable, scalable, and secure cloud computing environment with the highest quality global network performance available today. 
 
 
 topics:
