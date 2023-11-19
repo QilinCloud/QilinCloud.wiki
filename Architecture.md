@@ -49,6 +49,13 @@ The Data Orchestrator module is responsible for:
 - Data filtering
 - Data Enrichment
 
+## Qilin Shared Services
+The Qilin Shared Services module is responsible for:
+- Authentication and Authorization services
+- Qilin Subscription & User management
+- Customer Services and Helping Center
+ 
+
 ## Qilin Data Storage
 The Data Storage module is responsible for:
 - Database
@@ -57,7 +64,7 @@ The Data Storage module is responsible for:
 - Centralized Logging and Auditing
 
 ## Azure Cloud
-Infor partners with Microsoft Azure Cloud to deliver the most flexible, reliable, scalable, and secure cloud computing environment with the highest quality global network performance available today. 
+Qilin Cloud partners with Microsoft Azure Cloud to deliver the most flexible, reliable, scalable, and secure cloud computing environment with the highest quality global network performance available today. 
 
 
 topics:
