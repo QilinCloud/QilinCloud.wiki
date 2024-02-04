@@ -8,7 +8,17 @@
 
 # General
 
-Introduced in 2016, and implemented in 2018, GDPR ([General Data Protection Regulation](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)) was introduced to give individuals more control over their personal data. It's important to understand the roles of Qilin.Cloud and the API consumers in GDPR compliance.
+Over the last 10 years, more and more laws have been introduced around the world to protect the privacy of personal data and to give individuals more control over their personal data.
+
+
+Depending on the region, these can be roughly broken down as follows:
+
+Europe: [GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
+(North) America: [ADPPA](https://en.wikipedia.org/wiki/American_Data_Privacy_and_Protection_Act) / [CCPA](https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act)
+Asia: [PIPL](https://en.wikipedia.org/wiki/Personal_Information_Protection_Law_of_the_People%27s_Republic_of_China)
+
+
+It's important to understand the roles of Qilin.Cloud and the API consumers in GDPR compliance.
 
 # Qilin.Cloud is a processor, API consumer is a controller
 
@@ -20,7 +30,7 @@ As a Data Controller, you (the API consumer) are responsible for safeguarding th
 
 # Delete personal data
 
-GDPR law requires from your customers to delete personal data after they got requested within 1 month.
+The laws requires from your application to delete personal data within 1 month after they person requested it.
 
 In Qilin.Cloud there are 2 regions where personal data of your customer can exist:
 
@@ -30,6 +40,6 @@ In Qilin.Cloud there are 2 regions where personal data of your customer can exis
 You, as the API consumer, have the full power to delete every object from the databases thats belong to your subscription. Therefore it's your responsibility to implement the necessary functionality to empower your users comply with the GDPR law.
 _(Although Qilin.Cloud is working with soft deletion mechanisms, the requirements of GDPR are met, because soft deleted objects are not stored more than 1 month, before they get hard deleted automatically.)_
 
-In case of logs, Qilin.Cloud is GDPR compliant by design. Qilin.Cloud does not store any log longer than 1 month before they get hard deleted automatically.
+In case of logs, Qilin.Cloud is compliant by design. Qilin.Cloud does not store any log longer than 1 month before they get hard deleted automatically.
 
-In both ways, 1 month is the deadline required by GDPR law for deletion the personal data.
+In both ways, 1 month is the deadline required by laws for deletion the personal data.
