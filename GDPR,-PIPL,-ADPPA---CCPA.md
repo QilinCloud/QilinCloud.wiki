@@ -13,9 +13,9 @@ Over the last 10 years, more and more laws have been introduced around the world
 
 Depending on the region, these can be roughly broken down as follows:
 
-Europe: [GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
-(North) America: [ADPPA](https://en.wikipedia.org/wiki/American_Data_Privacy_and_Protection_Act) / [CCPA](https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act)
-Asia: [PIPL](https://en.wikipedia.org/wiki/Personal_Information_Protection_Law_of_the_People%27s_Republic_of_China)
+- Europe: [GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
+- (North) America: [ADPPA](https://en.wikipedia.org/wiki/American_Data_Privacy_and_Protection_Act) / [CCPA](https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act)
+- Asia: [PIPL](https://en.wikipedia.org/wiki/Personal_Information_Protection_Law_of_the_People%27s_Republic_of_China)
 
 
 It's important to understand the roles of Qilin.Cloud and the API consumers in GDPR compliance.
