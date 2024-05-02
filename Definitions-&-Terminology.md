@@ -16,7 +16,7 @@
 
 # Channel
 
-Channel is a data pipeline where data is either in or out of Qilin Cloud. It contains instructions and regulations for Qilin Cloud to receive and transport data from the source system to the destination system 
+Channel is an entry point where data is either in or out of Qilin Cloud. It contains instructions and regulations for Qilin Cloud to receive and transport data from the source system to the destination system 
 
 # Connector
 
@@ -24,7 +24,7 @@ _(the green region in the picture)_
 
 - A connector is System-specific.(System can be ERP, PIM, Shop systems, Shipment provider...)
 - A connector is either an input data pipeline or output data pipeline or both input/output data pipelines. Imagine that Connector is like a bridge from island to island. It can be a 1-way street or a 2-way street.
-- A connector is never hosted in Qilin. Cloud (that means a connector must be hosted for example on premise of the connector user, on infrastructure from the developer of the connector, on professional hosting infrastructure of a third party hoster, and so on ...)
+- A connector is never hosted in Qilin. Cloud (that means a connector must be hosted for example on the premise of the connector user, on infrastructure from the developer of the connector, on professional hosting infrastructure of a third party hoster, and so on ...)
 
 > Ex:
 > > - JTL Wawi/ Shopware 6 connector is 2-way Connector (contains both input/output channels: )
