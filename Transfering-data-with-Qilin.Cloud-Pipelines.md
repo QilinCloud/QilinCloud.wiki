@@ -46,7 +46,8 @@ Qilin.Cloud is a composable cloud platform that supports the transfer of data fr
 Qilin pipeline is a set of processes designed to systematically move and transform data from one system to another. Typically, data is pushed in from various sources, which can include ERP, PIM, WMS... Once gathered, the data might be cleaned, aggregated, or enriched the data. The transformed data is then loaded into different destination systems such as a marketplace, storefront, or other sale channels for further selling. Data pipelines are crucial for automating the flow of data and are essential for data-driven decision-making processes in businesses.
 
 From a simple Qilin pipeline, we will have an overall diagram like this:
-![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/c81750fe-1d7f-4067-92d2-e8aa9d9d47be)
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/b152d4cc-3a3b-4b52-a9ba-aa4e758a9b2f)
 
 ## From the above diagram, we have these important components:
 
@@ -1464,7 +1465,7 @@ Product is synced to Marketplace Y with:
 - In detail, it defines what fields are used for verifying, the conditions and operations.
 - FilterPredicate is used in Data Filtering & Data Enrichment
 
-![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/b1fa0b47-472a-4f6c-8a61-587e460b226e)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/48f92783-b7e0-49d9-96dc-69c60e6de4b0)
     
 
 ### Idea
