@@ -1,3 +1,22 @@
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [FilterPredicate](#filterpredicate)
+   * [Idea](#idea)
+   * [Allowed operators](#allowed-operators)
+   * [Model](#model)
+   * [Unsupported field for each Operator ](#unsupported-field-for-each-operator)
+- [EnrichmentBlock](#enrichmentblock)
+   * [EnrichmentPredicateBranch](#enrichmentpredicatebranch)
+   * [EnrichmentBranch](#enrichmentbranch)
+- [EnrichmentAction](#enrichmentaction)
+   * [Main Model](#main-model)
+   * [Numeric actions](#numeric-actions)
+   * [String actions](#string-actions)
+   * [Array actions](#array-actions)
+   * [External action](#external-action)
+
+<!-- TOC end -->
+
 ## FilterPredicate
 
 - Is an expression containing conditions to check whether an object is satisfied or not. Each FilterPredicate, after being declared, will receive an object and return a boolean result.
