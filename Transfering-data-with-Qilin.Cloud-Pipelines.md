@@ -11,7 +11,6 @@
       + [Data Enrichment](#data-enrichment)
 - [Example & Setup Guideline](#example--setup-guideline)
    * [Use case](#use-case)
-   * [Diagram](#diagram)
    * [Config Instruction](#config-instruction)
       + [Create channels](#create-channels)
       + [Create two basic data pipelines](#create-two-basic-data-pipelines)
@@ -34,22 +33,9 @@
    * [EnrichmentAction](#enrichmentaction)
       + [Main Model](#main-model)
       + [Numeric actions](#numeric-actions)
-         - [EnrichmentAddAction (Action == "add")](#enrichmentaddaction-action--add)
-         - [EnrichmentSubstractAction (Action == "substract")](#enrichmentsubstractaction-action--substract)
-         - [EnrichmentMultiplyAction (Action == "multiply")](#enrichmentmultiplyaction-action--multiply)
-         - [EnrichmentDivideAction (Action == "divide")](#enrichmentdivideaction-action--divide)
-         - [EnrichmentRoundUpAction (Action == "roundUp") & EnrichmentRoundDownAction (Action == "roundDown")](#enrichmentroundupaction-action--roundup--enrichmentrounddownaction-action--rounddown)
       + [String actions](#string-actions)
-         - [EnrichmentAddPrefixAction (Action == "addPrefix")](#enrichmentaddprefixaction-action--addprefix)
-         - [EnrichmentAddPostfixAction (Action == "addPostfix")](#enrichmentaddpostfixaction-action--addpostfix)
-         - [EnrichmentReplaceAction (Action == "Replace")](#enrichmentreplaceaction-action--replace)
-         - [EnrichmentChangeCaseAction (Action == "changeCase")](#enrichmentchangecaseaction-action--changecase)
       + [Array actions](#array-actions)
-         - [EnrichmentAddFirstAction (Action == "addFirst")](#enrichmentaddfirstaction-action--addfirst)
-         - [EnrichmentAddLastAction (Action == "addLast")](#enrichmentaddlastaction-action--addlast)
-         - [EnrichmentRemoveAtAction (Action == "removeAt")](#enrichmentremoveataction-action--removeat)
       + [External action](#external-action)
-         - [EnrichmentDeepLTranslateAction (Action == "deepLTranslate")](#enrichmentdeepltranslateaction-action--deepltranslate)
 
 <!-- TOC end -->
 
@@ -77,7 +63,7 @@ The Egression module is a component of Qilin.Cloud plays the role of controlling
 Data routing is a mechanism for knowing where data comes from into Qilin and then where it is transported by Qilin. After going through the Data Routing component, data will be duplicated and triggered in different pipelines parallel & independence. That means if data in one pipeline fails, it won't affect other pipelines.
 
 ### Data Filtering
-Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/764/FilterPredicate).
+Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](#filterpredicate).
 
 ### Data Enrichment
 - Data Enrichment is part of the Data Pipeline and could be located optionally before & after Data Filtering.
@@ -1485,9 +1471,6 @@ Product is synced to Marketplace Y with:
 We referred to JSON Predicate (http://www.watersprings.org/pub/id/draft-snell-json-test-01.html) to create the FilterPredicate model.
 
 ### Allowed operators
-
-https://marcossoftware-my.sharepoint.com/:x:/p/m_costea/EdIfYsPzUtNFrlqmpOKc0f0BtFeAkLt-K-2Q470q3WjJSQ?rtime=wT6ha97-20g
-
 - Generic: Null, NotNull, Equals (Eq), EqualIgnoreCase (EqIgnoreCase), NotEqual
 - String: Empty, NotEmpty, Contains, ContainsIgnoreCase
 - Number: GreaterThan (GT), GreaterThanOrEqual (GTE), LessThan (GT), LessThanOrEqual (LTE)
