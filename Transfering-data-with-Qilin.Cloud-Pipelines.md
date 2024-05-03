@@ -1474,7 +1474,6 @@ Example:
 
 
 ## EnrichmentBlock
-### EnrichmentBlock ###
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Name | string | Yes | The name of the EnrichmentBlock. |  |
@@ -1482,21 +1481,21 @@ Example:
 | PredicateBranches | List<EnrichmentPredicateBranch> | Yes | A list of conditional enrichment actions in the enrichment block. | |
 | DefaultBranch | EnrichmentBranch | Yes | A list of default enrichment actions in the enrichment block. | |
 
-### EnrichmentPredicateBranch ###
+### EnrichmentPredicateBranch
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Predicate | [FilterPredicate](/Qilin-Technical-Document/Transfering-data-with-Qilin.Cloud-Pipelines/Data-models-&-API-specification/FilterPredicate) | Yes | The condition to execute the data enrichment action. | |
 | Actions | List<[EnrichmentAction](/Qilin-Technical-Document/Transfering-data-with-Qilin.Cloud-Pipelines/Data-models-&-API-specification/EnrichmentAction)> | Yes | A list of actions to execute if the condition is true. | |
 | IsCompleted | bool | Yes | Indicates if the successful execution of this enrichment branch causes the completion of data enrichment. | |
 
-### EnrichmentBranch ###
+### EnrichmentBranch
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Actions | List<[EnrichmentAction](/Qilin-Technical-Document/Transfering-data-with-Qilin.Cloud-Pipelines/Data-models-&-API-specification/EnrichmentAction)> | Yes | A list of actions to execute if the condition is true. | |
 | IsCompleted | bool | Yes | Indicates if the successful execution of this enrichment branch causes the completion of data enrichment. | |
 
 ## EnrichmentAction
-### Main Model ###
+### Main Model
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
@@ -1508,31 +1507,31 @@ These are the base properties of EnrichmentAction, which means that every type o
 
 ### Numeric actions
 
-#### EnrichmentAddAction (Action == "add") ####
+#### EnrichmentAddAction (Action == "add")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | decimal | Yes | The value to perform addition with the designated property's value. |  |
 
-#### EnrichmentSubstractAction (Action == "substract") ####
+#### EnrichmentSubstractAction (Action == "substract")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | decimal | Yes | The value to perform subtraction with the designated property's value. |  |
 
-#### EnrichmentMultiplyAction (Action == "multiply") ####
+#### EnrichmentMultiplyAction (Action == "multiply")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | decimal | Yes | The value to perform multiplication with the designated property's value. |  |
 
-#### EnrichmentDivideAction (Action == "divide") ####
+#### EnrichmentDivideAction (Action == "divide")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | decimal | Yes | The value to perform division with the designated property's value. |  |
 
-#### EnrichmentRoundUpAction (Action == "roundUp") & EnrichmentRoundDownAction (Action == "roundDown") & ####
+#### EnrichmentRoundUpAction (Action == "roundUp") & EnrichmentRoundDownAction (Action == "roundDown")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
@@ -1540,19 +1539,19 @@ These are the base properties of EnrichmentAction, which means that every type o
 
 ### String actions
 
-#### EnrichmentAddPrefixAction (Action == "addPrefix") ####
+#### EnrichmentAddPrefixAction (Action == "addPrefix")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | string | Yes | The value to be added as the prefix of a string. |  |
 
-#### EnrichmentAddPostfixAction (Action == "addPostfix") ####
+#### EnrichmentAddPostfixAction (Action == "addPostfix")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | string | Yes | The value to be added as the postfix of a string. |  |
 
-#### EnrichmentReplaceAction (Action == "Replace") ####
+#### EnrichmentReplaceAction (Action == "Replace")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
@@ -1562,7 +1561,7 @@ These are the base properties of EnrichmentAction, which means that every type o
 | IsReplaceAll | bool | Yes |  |  |
 | IsCaseSensitive | bool | Yes |  |  |
 
-#### EnrichmentChangeCaseAction (Action == "changeCase") ####
+#### EnrichmentChangeCaseAction (Action == "changeCase")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
@@ -1570,19 +1569,19 @@ These are the base properties of EnrichmentAction, which means that every type o
 
 ### Array actions
 
-#### EnrichmentAddFirstAction (Action == "addFirst") ####
+#### EnrichmentAddFirstAction (Action == "addFirst")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | object | Yes | The value to be added as the first element in an array. |  |
 
-#### EnrichmentAddLastAction (Action == "addLast") ####
+#### EnrichmentAddLastAction (Action == "addLast")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
 | Value | object | Yes | The value to be added as the last element in an array. |  |
 
-#### EnrichmentRemoveAtAction (Action == "removeAt") ####
+#### EnrichmentRemoveAtAction (Action == "removeAt")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
@@ -1590,7 +1589,7 @@ These are the base properties of EnrichmentAction, which means that every type o
 
 ### External action
 
-#### EnrichmentDeepLTranslateAction (Action == "deepLTranslate") ####
+#### EnrichmentDeepLTranslateAction (Action == "deepLTranslate")
 
 | Column name | Type | IsRequired | Description | Remark |
 |--|--|--|--|--|
