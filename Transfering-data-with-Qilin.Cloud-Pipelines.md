@@ -1417,6 +1417,62 @@ Product is synced to Marketplace Y with:
 
 ## FilterPredicate
 
+- Is an expression containing conditions to check whether an object is satisfied or not. Each FilterPredicate, after being declared, will receive an object and return a boolean result.
+- In detail, it defines what fields are used for verifying, the conditions and operations.
+- FilterPredicate is used in Data Filtering & Data Enrichment
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/b1fa0b47-472a-4f6c-8a61-587e460b226e)
+    
+
+### Idea
+
+We referred to JSON Predicate (http://www.watersprings.org/pub/id/draft-snell-json-test-01.html) to create the FilterPredicate model.
+
+### Allowed operators
+
+https://marcossoftware-my.sharepoint.com/:x:/p/m_costea/EdIfYsPzUtNFrlqmpOKc0f0BtFeAkLt-K-2Q470q3WjJSQ?rtime=wT6ha97-20g
+
+- Generic: Null, NotNull, Equals (Eq), EqualIgnoreCase (EqIgnoreCase), NotEqual
+- String: Empty, NotEmpty, Contains, ContainsIgnoreCase
+- Number: GreaterThan (GT), GreaterThanOrEqual (GTE), LessThan (GT), LessThanOrEqual (LTE)
+- Array: ArrayContains, ArrayEmpty, ArrayNotEmpty
+- Logic: And, Or, Not, XOr
+
+### Model
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/c22750ec-868d-4271-8df2-ea7548e5a456)
+
+Example:
+- Non-logical operator:
+```
+"FilterPredicate": {
+   "operator": "Eq",
+   "path": "$.BrandId",
+   "value": "external-brand-53"
+}
+```
+- Logical operator:
+```
+"FilterPredicate": {
+    "operator": "And",
+    "conditions": [
+       {
+           "operator": "ArrayContains",
+           "path": "$.CategoryIds",
+           "value": "category_external_id_1"
+       },
+       {
+           "operator": "ArrayContains",
+           "path": "$.CategoryIds",
+           "value": "category_external_id_2"
+       }
+    ]
+},
+```
+
+### Unsupported field for each Operator 
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/fdf5e530-4652-4309-8a77-3b1cd99d2fb0)
+
+
 ## EnrichmentBlock
 
 ## EnrichmentAction
