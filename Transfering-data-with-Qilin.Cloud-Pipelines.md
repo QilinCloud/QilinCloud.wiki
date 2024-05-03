@@ -125,6 +125,7 @@ The next, we use channel ids from  previous step to create pipelines. Then save 
 - Marketplace Y
   - Enrichment before Filtering: Update title postfix
   - Enrichment after Filtering: Using DeepL API to translate German title, we put after Filtering to reduce call to external API
+
 ![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/370cf816-b985-487f-ad3a-28c487f0130f)
 
 
