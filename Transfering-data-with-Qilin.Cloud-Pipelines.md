@@ -1,0 +1,1422 @@
+# Overview
+Qilin.Cloud is a composable cloud platform that supports the transfer of data from multiple sources to multiple targets. For example, it could transfer product information data from an ERP to Marketplaces and vice versa.
+
+# Qilin Pipelines
+Qilin pipeline is a set of processes designed to systematically move and transform data from one system to another. Typically, data is pushed in from various sources, which can include ERP, PIM, WMS... Once gathered, the data might be cleaned, aggregated, or enriched the data. The transformed data is then loaded into different destination systems such as a marketplace, storefront, or other sale channels for further selling. Data pipelines are crucial for automating the flow of data and are essential for data-driven decision-making processes in businesses.
+
+From a simple Qilin pipeline, we will have an overall diagram like this:
+
+![image.png](/.attachments/image-3707de28-a7e4-495c-82c6-5f72eca0e98c.png)
+
+## From the above diagram, we have these important components:
+
+### Input/Output Connector
+[https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector)
+
+### Ingression Module
+The ingression module is an important part of Qilin.Cloud, responsible for receiving and processing downstream data for Qilin. This module includes tasks such as: receiving data, comparing differences, processing, business validation, and storing data asynchronously into Qilin.Cloud
+
+### Egression Module
+The Egression module is a component of Qilin.Cloud plays the role of controlling upstream data for Qilin before data is sent out. This module includes tasks such as scheduling data transfering, validation, and storing the status of data after it is sent to the Connector.
+
+### Data Routing
+Data routing is a mechanism for knowing where data comes from into Qilin and then where it is transported by Qilin. After going through the Data Routing component, data will be duplicated and triggered in different pipelines parallel & independence. That means if data in one pipeline fails, it won't affect other pipelines.
+
+### Data Filtering
+Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/764/FilterPredicate).
+
+### Data Enrichment
+- Data Enrichment is part of the Data Pipeline and could be located optionally before & after Data Filtering.
+- Data Enrichment allows for modification of data payload before sending it to a target system. This includes features like currency conversion, text translating, address validator, filtering out violating words, etc. This feature helps us flexibly customize and change data based on the business requirements of each specific target channel.
+- Data Enrichment is a list of Enrichment Blocks, data should be enriched by every single Enrichment Block sequentially, the output of the 1st Enrichment Block will be the input of the 2nd Enrichment Block, and so on. Enrichment flow also could be early completed in every single EnrichmentBlock by setting up a special flag call IsCompleted (It means, data is not needed to run all EnrichmentBlocks in the list)
+- The smallest operator of Data Enrichment called EnrichmentAction. An EnrichmentAction is able to modify data such as mathematical changes, cut of text, and so on. Data Enrichment is a plugin system, so the EnrichmentAction not only developed by Qilin, but also able made by external developers. For example, someone provided a plugins that receive current product information (title, description, ...) then send to a custom trained generative AI model to optimize these texts.
+
+- Within a single EnrichmentBlock:
+    - It has a list of PredicateEnrichmentBranch & one default PredicateBranch.
+    - If PredicateEnrichmentBranches is not empty, we need to select the first branch that has Predicate True result to execute.
+    - If no PredicateBranch is executed, DefaultBranch will be executed.
+    - Each Branch has a flag called IsCompleted to early complete the list of EnrichmentBlock
+    - When executing an EnrichmentBranch, objects will be enriched step by step by EnrichmentActions.
+
+Note: To learn more about [EnrichmentBlock](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/872/EnrichmentBlock), [EnrichmentBranch](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/872/EnrichmentBlock?anchor=enrichmentbranch), [EnrichmentAction](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/876/EnrichmentAction) please read in linked pages.
+
+<!-- Example & Setup Guideline START -->
+# Example & Setup Guideline
+## Use case
+A customer wants to use Qilin Cloud to solve their problem, here are their requirements:
+- They already have one ERP to manage all product information and have 2 marketplaces (X & Y).
+- They need to sell only "book" products at Marketplace X, "phone" products at Marketplace Y.
+- When someone Create/Update products at ERP, product details will be synced directly to the correct Marketplace.
+- Before syncing data to Marketplace Y to sell "phone", they want to modify something based on some specific conditions:
+  - Add postfix to English product title:
+    - If ConditionName is AsNew => (As New)
+    - If ConditionName is Demo => (Demo)
+    - Otherwise do nothing
+  - Translate the title to German from English if German title is empty
+
+## Diagram
+![image.png](/.attachments/image-9d0f6fe2-557b-4027-a9bd-902f4ae163ce.png)
+
+## Config Instruction
+### Create channels
+The first step is create our channels. After created successfully, we need to save 3 channel ids returned by Qilin for using later. 
+- The ERP where to manage products
+![image.png](/.attachments/image-18a9270f-01a9-4c63-8bf4-8c5a5ad5b8b7.png)
+- Marketplace X
+![image.png](/.attachments/image-c474bc29-f55d-4587-a273-1cefa452e19a.png)
+- Marketplace Y
+![image.png](/.attachments/image-08950bea-c135-4f36-8f47-62d7f122fc77.png)
+
+### Create two basic data pipelines
+The next, we use channel ids from  previous step to create pipelines. Then save pipeline id returned by Qilin for using later. 
+- Pipeline From ERP to MP X
+![image.png](/.attachments/image-9f1b604c-0bf7-4f05-a1c1-fee5c45f901f.png)
+- Pipeline From ERP to MP Y
+![image.png](/.attachments/image-f958d3ba-28d7-4e67-9d99-145923668821.png)
+
+### Config Data Filtering for each pipeline
+- Marketplace X only sells "book" Products
+![image.png](/.attachments/image-caf93413-6868-4371-898a-293b4163ac6f.png)
+- Marketplace Y only sells "phone" Products
+![image.png](/.attachments/image-2f97d70b-d869-476f-994a-aac65ce1751a.png)
+
+### Config Data Enrichment for each pipeline
+- Marketplace X: Not set up
+- Marketplace Y
+  - Enrichment before Filtering: Update title postfix
+  - Enrichment after Filtering: Using DeepL API to translate German title, we put after Filtering to reduce call to external API
+  ![image.png](/.attachments/image-7c28b026-157b-4323-b045-588b69d966b3.png)
+
+
+## Testing Our Config
+
+For testing our config, we will use our logs provided by Data Flow Tracking (DFT).
+We should need to look details on "blocks" field return by DFT API, this is a list of items showing how data pass to every single Qilin Component. Each block with has it Id and ParentId which refer to the previous block.
+
+
+### Create Product with is not "book" or "phone"
+Because the tags is empty => Product not sync to any MarketPlace
+We could see two Filtering blocks in DFT has status Stopped
+![image.png](/.attachments/image-b2aa06c0-a2e4-4dc4-9967-57521b6fd543.png)
+
+<details>
+  <summary>View Full Product Payload</summary>
+
+```JSON
+{
+    "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+    "productId": "prod_demo0205_001",
+    "title": {
+        "en-GB": "Super product"
+    },
+    "brandId": "brand_hh_nike",
+    "description": {
+        "en-GB": "Product description"
+    },
+    "GTINs": [
+        "12341234"
+    ],
+    "SKUs": [
+        "sku_hh_{{$randomPassword}}"
+    ],
+    "MPNs": [
+        "mnp_1",
+        "mpn_2"
+    ],
+    "shortDescription": {
+        "en-GB": "this is short desc for product1"
+    },
+    "tags": [],
+    "deepLinks": [
+        "https://example.com/",
+        "https://example2.com/"
+    ],
+    "seoTitle": {
+        "en-GB": "this is seo title for product1"
+    },
+    "seoKeywords": {
+        "en-GB": [
+            "product1",
+            "seo-product1",
+            "ontop"
+        ]
+    },
+    "seoDescription": {
+        "en-GB": "this is seo desc for product1"
+    },
+    "length": 10,
+    "width": 10,
+    "height": 10,
+    "weightNet": 10,
+    "weightGross": 10,
+    "variations": [],
+    "variationGroupId": "",
+    "categoryIds": [],
+    "shippingClassificationId": "ship-1",
+    "productGroup": {
+        "en-GB": "shoe"
+    },
+    "crossSellingIds": null,
+    "ISBNs": [
+        "978-3-16-148410-0"
+    ],
+    "ASINs": [
+        "B017VXKVXE"
+    ],
+    "hazardCodes": [
+        "hazardCode-1"
+    ],
+    "TARICs": [
+        "taric-1",
+        "taric-2"
+    ],
+    "countryOfOrigin": "VNM",
+    "MSRP": {
+        "amountInFractionalUnit": 10,
+        "currency": "USD",
+        "divisor": 100
+    },
+    "unit": 1,
+    "container": "container-1",
+    "basePriceReferenceVolume": 10,
+    "basePriceReferenceUnit": 1,
+    "minimumPurchaseQuantity": 10,
+    "purchaseQuantity": 12,
+    "condition": 1,
+    "flexibleAttributes": null,
+    "productStatus": "open",
+    "updatedDateExternal": null
+}
+```
+</details>
+
+<details>
+  <summary>View Full DFT</summary>
+
+```JSON
+{
+    "message": null,
+    "resultTime": "2024-05-02T10:10:26.5167557Z",
+    "body": {
+        "transaction": {
+            "id": "01HWWCGC6ND7798AS6H6B3AF8G",
+            "subscriptionId": "bfc12c9e-821d-4351-93db-4092508f5a6e",
+            "createdAt": "2024-05-02T10:09:55.021+00:00",
+            "fields": {
+                "objectType": "Product",
+                "action": "create",
+                "internalId": "54d8f50e-92e4-4ddd-8c91-1de8514ec6b3",
+                "externalId": "prod_demo0205_001",
+                "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+                "requestId": null,
+                "correlationId": null,
+                "targetIds": [
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                ]
+            },
+            "progress": {
+                "prePipelines": null,
+                "pipelines": {
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3": {
+                        "step": "Filtering",
+                        "status": "Stopped"
+                    },
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2": {
+                        "step": "Filtering",
+                        "status": "Stopped"
+                    }
+                }
+            },
+            "status": "Passed",
+            "additionalInformation": {}
+        },
+        "blocks": [
+            {
+                "id": "01HWWCGERN4Z8GC3F3C81K3B10",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGC6SCKW03TSM4T4M1PAY",
+                "createdAt": "2024-05-02T10:09:58.915+00:00",
+                "step": "Routing",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGERTR4Y6YSECKE024RHH",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGERN4Z8GC3F3C81K3B10",
+                "createdAt": "2024-05-02T10:09:58.917+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGERZGRPZ2HCB0C1JNMMS",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGERTR4Y6YSECKE024RHH",
+                "createdAt": "2024-05-02T10:09:58.917+00:00",
+                "step": "Filtering",
+                "status": "Stopped",
+                "additionalInformation": {
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "book",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGES0NYMH0WAFD0TYWQ0F",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGERN4Z8GC3F3C81K3B10",
+                "createdAt": "2024-05-02T10:09:58.917+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGES8XG15DQ02V49BKH8W",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGES0NYMH0WAFD0TYWQ0F",
+                "createdAt": "2024-05-02T10:09:58.917+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Add Postfix base on ConditionName",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "AsNew",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                },
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "Demo",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": [
+                        {
+                            "Op": "replace",
+                            "Path": "$.title.en-GB",
+                            "Value": "Super product (As New)",
+                            "From": null
+                        }
+                    ]
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGES85Q0RDHY35QSD63KD",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": "01HWWCGES8XG15DQ02V49BKH8W",
+                "createdAt": "2024-05-02T10:09:58.917+00:00",
+                "step": "Filtering",
+                "status": "Stopped",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "phone",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWCGC6SCKW03TSM4T4M1PAY",
+                "transactionId": "01HWWCGC6ND7798AS6H6B3AF8G",
+                "parentId": null,
+                "createdAt": "2024-05-02T10:09:59.965+00:00",
+                "step": "Ingression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            }
+        ]
+    },
+    "pagination": null
+}
+```
+</details>
+
+
+### Create "book" Product
+Product now sync to Marketplace X only. Marketplace Y filtered out.
+![image.png](/.attachments/image-02ad8fc4-2858-4329-8df4-1c52a67dda0c.png)
+
+<details>
+  <summary>View Full Product Payload</summary>
+
+```JSON
+{
+    "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+    "productId": "prod_demo0205_003",
+    "title": {
+        "en-GB": "Super product"
+    },
+    "brandId": "brand_hh_nike",
+    "description": {
+        "en-GB": "Product description"
+    },
+    "GTINs": [
+        "12341234"
+    ],
+    "SKUs": [
+        "sku_hh_{{$randomPassword}}"
+    ],
+    "MPNs": [
+        "mnp_1",
+        "mpn_2"
+    ],
+    "shortDescription": {
+        "en-GB": "this is short desc for product1"
+    },
+    "tags": ["book"],
+    "deepLinks": [
+        "https://example.com/",
+        "https://example2.com/"
+    ],
+    "seoTitle": {
+        "en-GB": "this is seo title for product1"
+    },
+    "seoKeywords": {
+        "en-GB": [
+            "product1",
+            "seo-product1",
+            "ontop"
+        ]
+    },
+    "seoDescription": {
+        "en-GB": "this is seo desc for product1"
+    },
+    "length": 10,
+    "width": 10,
+    "height": 10,
+    "weightNet": 10,
+    "weightGross": 10,
+    "variations": [],
+    "variationGroupId": "",
+    "categoryIds": [],
+    "shippingClassificationId": "ship-1",
+    "productGroup": {
+    },
+    "crossSellingIds": null,
+    "ISBNs": [
+        "978-3-16-148410-0"
+    ],
+    "ASINs": [
+        "B017VXKVXE"
+    ],
+    "hazardCodes": [
+        "hazardCode-1"
+    ],
+    "TARICs": [
+        "taric-1",
+        "taric-2"
+    ],
+    "countryOfOrigin": "VNM",
+    "MSRP": {
+        "amountInFractionalUnit": 10,
+        "currency": "USD",
+        "divisor": 100
+    },
+    "unit": 1,
+    "container": "container-1",
+    "basePriceReferenceVolume": 10,
+    "basePriceReferenceUnit": 1,
+    "minimumPurchaseQuantity": 10,
+    "purchaseQuantity": 12,
+    "condition": 1,
+    "flexibleAttributes": null,
+    "productStatus": "open",
+    "updatedDateExternal": null
+}
+```
+</details>
+
+<details>
+  <summary>View Full DFT</summary>
+
+```JSON
+{
+    "message": null,
+    "resultTime": "2024-05-02T10:35:50.2001768Z",
+    "body": {
+        "transaction": {
+            "id": "01HWWDY6Q3B0X56RXC06X6RT36",
+            "subscriptionId": "bfc12c9e-821d-4351-93db-4092508f5a6e",
+            "createdAt": "2024-05-02T10:34:56.712+00:00",
+            "fields": {
+                "objectType": "Product",
+                "action": "create",
+                "internalId": "0ace4844-2e00-4831-8c25-877195e08852",
+                "externalId": "prod_demo0205_003",
+                "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+                "requestId": null,
+                "correlationId": null,
+                "targetIds": [
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                ]
+            },
+            "progress": {
+                "prePipelines": null,
+                "pipelines": {
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3": {
+                        "step": "OutputConnector",
+                        "status": "Passed"
+                    },
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2": {
+                        "step": "Filtering",
+                        "status": "Stopped"
+                    }
+                }
+            },
+            "status": "Passed",
+            "additionalInformation": {}
+        },
+        "blocks": [
+            {
+                "id": "01HWWDY6Q76R23KSACMA0B7K39",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": null,
+                "createdAt": "2024-05-02T10:34:57.133+00:00",
+                "step": "Ingression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZVGGAAZW029BZ2WVZ3",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY6Q76R23KSACMA0B7K39",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Routing",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZVFGD6X39PV553DPHX",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZVGGAAZW029BZ2WVZ3",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZVEC1EXMVCB8ATRMM4",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZVFGD6X39PV553DPHX",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Filtering",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "book",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZVFGK71J1MJ1DQ2GG4",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZVGGAAZW029BZ2WVZ3",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZV13CECR3XGX9K644H",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZVFGK71J1MJ1DQ2GG4",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Add Postfix base on ConditionName",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "AsNew",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                },
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "Demo",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": [
+                        {
+                            "Op": "replace",
+                            "Path": "$.title.en-GB",
+                            "Value": "Super product (As New)",
+                            "From": null
+                        }
+                    ]
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY7ZWDZTMXNZ7XFYZBHWV",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZV13CECR3XGX9K644H",
+                "createdAt": "2024-05-02T10:34:59.173+00:00",
+                "step": "Filtering",
+                "status": "Stopped",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "phone",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY9GGESVD0M7N7PN9DDVR",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY7ZVEC1EXMVCB8ATRMM4",
+                "createdAt": "2024-05-02T10:35:02.256+00:00",
+                "step": "Egression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWDY9GG9JB992NM5Y87X6CN",
+                "transactionId": "01HWWDY6Q3B0X56RXC06X6RT36",
+                "parentId": "01HWWDY9GGESVD0M7N7PN9DDVR",
+                "createdAt": "2024-05-02T10:35:02.256+00:00",
+                "step": "OutputConnector",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            }
+        ]
+    },
+    "pagination": null
+}
+```
+</details>
+
+### Create "phone" product with ConditionName "AsNew" with no German title
+Product is synced to Marketplace Y with:
+- English title has Postfix (As New)
+- German title translated from English
+
+![image.png](/.attachments/image-97abdec7-240d-4b82-88c7-4411d1627c98.png)
+
+<details>
+  <summary>View Full Product Payload</summary>
+
+```JSON
+{
+    "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+    "productId": "prod_demo0205_005",
+    "title": {
+        "en-GB": "Super phone",
+        "de-DE": ""
+    },
+    "brandId": "brand_hh_nike",
+    "description": {
+        "en-GB": "Product description"
+    },
+    "GTINs": [
+        "12341234"
+    ],
+    "SKUs": [
+        "sku_hh_{{$randomPassword}}"
+    ],
+    "MPNs": [
+        "mnp_1",
+        "mpn_2"
+    ],
+    "shortDescription": {
+        "en-GB": "this is short desc for product1"
+    },
+    "tags": ["phone"],
+    "deepLinks": [
+        "https://example.com/",
+        "https://example2.com/"
+    ],
+    "seoTitle": {
+        "en-GB": "this is seo title for product1"
+    },
+    "seoKeywords": {
+        "en-GB": [
+            "product1",
+            "seo-product1",
+            "ontop"
+        ]
+    },
+    "seoDescription": {
+        "en-GB": "this is seo desc for product1"
+    },
+    "length": 10,
+    "width": 10,
+    "height": 10,
+    "weightNet": 10,
+    "weightGross": 10,
+    "variations": [],
+    "variationGroupId": "",
+    "categoryIds": [],
+    "shippingClassificationId": "ship-1",
+    "productGroup": {
+    },
+    "crossSellingIds": null,
+    "ISBNs": [
+        "978-3-16-148410-0"
+    ],
+    "ASINs": [
+        "B017VXKVXE"
+    ],
+    "hazardCodes": [
+        "hazardCode-1"
+    ],
+    "TARICs": [
+        "taric-1",
+        "taric-2"
+    ],
+    "countryOfOrigin": "VNM",
+    "MSRP": {
+        "amountInFractionalUnit": 10,
+        "currency": "USD",
+        "divisor": 100
+    },
+    "unit": 1,
+    "container": "container-1",
+    "basePriceReferenceVolume": 10,
+    "basePriceReferenceUnit": 1,
+    "minimumPurchaseQuantity": 10,
+    "purchaseQuantity": 12,
+    "condition": "AsNew",
+    "flexibleAttributes": null,
+    "productStatus": "open",
+    "updatedDateExternal": null
+}
+```
+</details>
+
+<details>
+  <summary>View Full DFT</summary>
+
+```JSON
+{
+    "message": null,
+    "resultTime": "2024-05-02T10:56:02.893357Z",
+    "body": {
+        "transaction": {
+            "id": "01HWWF3GSCRK7X49XEMZVBAVM4",
+            "subscriptionId": "bfc12c9e-821d-4351-93db-4092508f5a6e",
+            "createdAt": "2024-05-02T10:55:19.361+00:00",
+            "fields": {
+                "objectType": "Product",
+                "action": "create",
+                "internalId": "945209b5-ef59-4642-8a42-84a5216d1dc9",
+                "externalId": "prod_demo0205_005",
+                "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+                "requestId": null,
+                "correlationId": null,
+                "targetIds": [
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                ]
+            },
+            "progress": {
+                "prePipelines": null,
+                "pipelines": {
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3": {
+                        "step": "Filtering",
+                        "status": "Stopped"
+                    },
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2": {
+                        "step": "OutputConnector",
+                        "status": "Passed"
+                    }
+                }
+            },
+            "status": "Passed",
+            "additionalInformation": {}
+        },
+        "blocks": [
+            {
+                "id": "01HWWF3GSC6P871V2XX5CND185",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": null,
+                "createdAt": "2024-05-02T10:55:23.297+00:00",
+                "step": "Ingression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0MJQXCV6YA3WY6MZ79",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3GSC6P871V2XX5CND185",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Routing",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0MYCZD0XAAC8S92YF6",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0MJQXCV6YA3WY6MZ79",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0NKRJPPJJPQMPPKBNM",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0MYCZD0XAAC8S92YF6",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Filtering",
+                "status": "Stopped",
+                "additionalInformation": {
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "book",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0NAH3E50AJDV0MTY8P",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0MJQXCV6YA3WY6MZ79",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0NVBWN0WNZHCBMF32F",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0NAH3E50AJDV0MTY8P",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Add Postfix base on ConditionName",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "AsNew",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                },
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "Demo",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": [
+                        {
+                            "Op": "replace",
+                            "Path": "$.title.en-GB",
+                            "Value": "Super phone (As New)",
+                            "From": null
+                        }
+                    ]
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3J0NFNCRWSTN7SNB4P3W",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0NVBWN0WNZHCBMF32F",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Filtering",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "phone",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3QKG3C29ZD3CY4TFD9FN",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3J0NFNCRWSTN7SNB4P3W",
+                "createdAt": "2024-05-02T10:55:26.39+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Translating to German by DeepL",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "empty",
+                                        "Path": "$.title.de-DE",
+                                        "Value": null,
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "deepLTranslate",
+                                            "Path": "$.title.de-DE",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": [
+                        {
+                            "Op": "replace",
+                            "Path": "$.title.de-DE",
+                            "Value": "Super Telefon (wie neu)",
+                            "From": null
+                        }
+                    ]
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3SB0VV9M0FP9X37JKJ24",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3QKG3C29ZD3CY4TFD9FN",
+                "createdAt": "2024-05-02T10:55:29.427+00:00",
+                "step": "Egression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWF3SB09WTRCNX6AD9W1FT6",
+                "transactionId": "01HWWF3GSCRK7X49XEMZVBAVM4",
+                "parentId": "01HWWF3SB0VV9M0FP9X37JKJ24",
+                "createdAt": "2024-05-02T10:55:29.427+00:00",
+                "step": "OutputConnector",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            }
+        ]
+    },
+    "pagination": null
+}
+```
+</details>
+
+### Create "phone" with ConditionName "Demo" product with defined German title
+Product is synced to Marketplace Y with:
+- English title has Postfix (Demo)
+- German title not translated from English, keep same as beginning when creating
+
+![image.png](/.attachments/image-0854a94c-f751-41e8-a73b-3181dc24d352.png)
+
+<details>
+  <summary>View Full Product Payload</summary>
+
+```JSON
+{
+    "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+    "productId": "prod_demo0205_006",
+    "title": {
+        "en-GB": "Super phone",
+        "de-DE": "German original title"
+    },
+    "brandId": "brand_hh_nike",
+    "description": {
+        "en-GB": "Product description"
+    },
+    "GTINs": [
+        "12341234"
+    ],
+    "SKUs": [
+        "sku_hh_{{$randomPassword}}"
+    ],
+    "MPNs": [
+        "mnp_1",
+        "mpn_2"
+    ],
+    "shortDescription": {
+        "en-GB": "this is short desc for product1"
+    },
+    "tags": ["phone"],
+    "deepLinks": [
+        "https://example.com/",
+        "https://example2.com/"
+    ],
+    "seoTitle": {
+        "en-GB": "this is seo title for product1"
+    },
+    "seoKeywords": {
+        "en-GB": [
+            "product1",
+            "seo-product1",
+            "ontop"
+        ]
+    },
+    "seoDescription": {
+        "en-GB": "this is seo desc for product1"
+    },
+    "length": 10,
+    "width": 10,
+    "height": 10,
+    "weightNet": 10,
+    "weightGross": 10,
+    "variations": [],
+    "variationGroupId": "",
+    "categoryIds": [],
+    "shippingClassificationId": "ship-1",
+    "productGroup": {
+    },
+    "crossSellingIds": null,
+    "ISBNs": [
+        "978-3-16-148410-0"
+    ],
+    "ASINs": [
+        "B017VXKVXE"
+    ],
+    "hazardCodes": [
+        "hazardCode-1"
+    ],
+    "TARICs": [
+        "taric-1",
+        "taric-2"
+    ],
+    "countryOfOrigin": "VNM",
+    "MSRP": {
+        "amountInFractionalUnit": 10,
+        "currency": "USD",
+        "divisor": 100
+    },
+    "unit": 1,
+    "container": "container-1",
+    "basePriceReferenceVolume": 10,
+    "basePriceReferenceUnit": 1,
+    "minimumPurchaseQuantity": 10,
+    "purchaseQuantity": 12,
+    "condition": "Demo",
+    "flexibleAttributes": null,
+    "productStatus": "open",
+    "updatedDateExternal": null
+}
+```
+</details>
+
+<details>
+  <summary>View Full DFT</summary>
+
+```JSON
+{
+    "message": null,
+    "resultTime": "2024-05-02T10:59:53.1292842Z",
+    "body": {
+        "transaction": {
+            "id": "01HWWFB5VB48J3GF4DCY856AG0",
+            "subscriptionId": "bfc12c9e-821d-4351-93db-4092508f5a6e",
+            "createdAt": "2024-05-02T10:59:30.405+00:00",
+            "fields": {
+                "objectType": "Product",
+                "action": "create",
+                "internalId": "0c7decc4-f14c-4523-aa97-b236ba675c9a",
+                "externalId": "prod_demo0205_006",
+                "sourceId": "e4afc249-90f9-4ea7-8829-fec8cc225c2c",
+                "requestId": null,
+                "correlationId": null,
+                "targetIds": [
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                ]
+            },
+            "progress": {
+                "prePipelines": null,
+                "pipelines": {
+                    "0f262e69-0aa5-4988-83cd-1a7b4e9444a3": {
+                        "step": "Filtering",
+                        "status": "Stopped"
+                    },
+                    "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2": {
+                        "step": "OutputConnector",
+                        "status": "Passed"
+                    }
+                }
+            },
+            "status": "Passed",
+            "additionalInformation": {}
+        },
+        "blocks": [
+            {
+                "id": "01HWWFB7079K93CSK90C83KA5G",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB5VFN2MHDXGZQ90EZK4H",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Routing",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB707128C4W4PAHRSDW47",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB7079K93CSK90C83KA5G",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB707SB39QGKKZ37JQRXX",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB707128C4W4PAHRSDW47",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Filtering",
+                "status": "Stopped",
+                "additionalInformation": {
+                    "TargetId": "0f262e69-0aa5-4988-83cd-1a7b4e9444a3",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "book",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB707BH3EHG517MBMG6B4",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB7079K93CSK90C83KA5G",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Pipeline",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetName": null,
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2"
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB70768AB84T4DKW8M49C",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB707BH3EHG517MBMG6B4",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Add Postfix base on ConditionName",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "AsNew",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                },
+                                {
+                                    "Predicate": {
+                                        "Operator": "eq",
+                                        "Path": "$.conditionName",
+                                        "Value": "Demo",
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "addPostfix",
+                                            "Path": "$.title.en-GB",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": [
+                        {
+                            "Op": "replace",
+                            "Path": "$.title.en-GB",
+                            "Value": "Super phone (Demo)",
+                            "From": null
+                        }
+                    ]
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB707A3QZ6JEKHH105AT7",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB70768AB84T4DKW8M49C",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Filtering",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "Policy": {
+                        "Operator": "arrayContains",
+                        "Path": "$.tags",
+                        "Value": "phone",
+                        "Conditions": null
+                    }
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB707NC5M87QJPTWC1AD3",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB707A3QZ6JEKHH105AT7",
+                "createdAt": "2024-05-02T10:59:32.476+00:00",
+                "step": "Enrichment",
+                "status": "Passed",
+                "additionalInformation": {
+                    "TargetId": "adaa84e1-75dc-48f8-9f8d-14da1f4ac6a2",
+                    "EnrichmentBlocks": [
+                        {
+                            "Name": "Translating to German by DeepL",
+                            "Description": null,
+                            "PredicateBranches": [
+                                {
+                                    "Predicate": {
+                                        "Operator": "empty",
+                                        "Path": "$.title.de-DE",
+                                        "Value": null,
+                                        "Conditions": null
+                                    },
+                                    "Actions": [
+                                        {
+                                            "Action": "deepLTranslate",
+                                            "Path": "$.title.de-DE",
+                                            "IsFailAccepted": false
+                                        }
+                                    ],
+                                    "IsCompleted": false
+                                }
+                            ],
+                            "DefaultBranch": {
+                                "Actions": [],
+                                "IsCompleted": false
+                            }
+                        }
+                    ],
+                    "Diff": []
+                },
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB5VFN2MHDXGZQ90EZK4H",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": null,
+                "createdAt": "2024-05-02T10:59:35.203+00:00",
+                "step": "Ingression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB8BTC9GCN0YGXSJJHB41",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB707NC5M87QJPTWC1AD3",
+                "createdAt": "2024-05-02T10:59:35.525+00:00",
+                "step": "Egression",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            },
+            {
+                "id": "01HWWFB8BTF4Q70W6PK8YB2FWY",
+                "transactionId": "01HWWFB5VB48J3GF4DCY856AG0",
+                "parentId": "01HWWFB8BTC9GCN0YGXSJJHB41",
+                "createdAt": "2024-05-02T10:59:35.525+00:00",
+                "step": "OutputConnector",
+                "status": "Passed",
+                "additionalInformation": {},
+                "exceptionMessage": null
+            }
+        ]
+    },
+    "pagination": null
+}
+```
+</details>
+
+<!-- Example & Setup Guideline END -->
+
+
+# Data models & API specification
+
+## FilterPredicate
+
+## EnrichmentBlock
+
+## EnrichmentAction
