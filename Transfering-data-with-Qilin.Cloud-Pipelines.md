@@ -24,12 +24,13 @@
 <!-- TOC end -->
 
 # Overview
-Qilin.Cloud is a composable cloud platform that supports the transfer of data from multiple sources to multiple targets. For example, it could transfer product information data from an ERP to Marketplaces and vice versa.
+Qilin.Cloud is a composable cloud platform designed to effortlessly move data between various sources and destinations. For instance, it facilitates the seamless transfer of product information from an ERP system to Marketplaces, and vice versa.
 
 # Qilin Pipelines
-Qilin pipeline is a set of processes designed to systematically move and transform data from one system to another. Typically, data is pushed in from various sources, which can include ERP, PIM, WMS... Once gathered, the data might be cleaned, aggregated, or enriched the data. The transformed data is then loaded into different destination systems such as a marketplace, storefront, or other sale channels for further selling. Data pipelines are crucial for automating the flow of data and are essential for data-driven decision-making processes in businesses.
 
-From a simple Qilin pipeline, we will have an overall diagram like this:
+The Qilin pipeline comprises a series of organized procedures aimed at efficiently transferring and modifying data from one system to another. Initially, data is collected from diverse sources like ERP, PIM, and WMS. Subsequently, this data undergoes processes like cleansing, aggregation, or enrichment. Once transformed, the data is directed to various destination systems such as marketplaces, storefronts, or other sales channels for further utilization. These data pipelines play a pivotal role in automating data flow and are integral for facilitating data-driven decision-making within businesses.
+
+A simplified representation of the Qilin pipeline is illustrated below:
 
 ![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/b152d4cc-3a3b-4b52-a9ba-aa4e758a9b2f)
 
@@ -37,45 +38,45 @@ From a simple Qilin pipeline, we will have an overall diagram like this:
 [https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector](https://github.com/QilinCloud/QilinCloud/wiki/Definitions-&-Terminology#connector)
 
 ## Ingression Module
-The ingression module is an important part of Qilin.Cloud, responsible for receiving and processing downstream data for Qilin. This module includes tasks such as: receiving data, comparing differences, processing, business validation, and storing data asynchronously into Qilin.Cloud
+The ingression module is an important part of Qilin.Cloud, playing a crucial role in handling downstream data for Qilin. This module encompasses essential tasks, including receiving incoming data, comparing variations, conducting processing, performing business validation, and asynchronously storing data into Qilin.Cloud.
 
 ## Egression Module
-The Egression module is a component of Qilin.Cloud plays the role of controlling upstream data for Qilin before data is sent out. This module includes tasks such as scheduling data transfering, validation, and storing the status of data after it is sent to the Connector.
+The Egression module, an integral component of Qilin.Cloud, assumes responsibility for overseeing upstream data for Qilin prior to its transmission. This module encompasses pivotal tasks, including scheduling data transfers, conducting validation, and maintaining the status of data subsequent to its dispatch to the Output Connector.
 
 ## Data Routing
-Data routing is a mechanism for knowing where data comes from into Qilin and then where it is transported by Qilin. After going through the Data Routing component, data will be duplicated and triggered in different pipelines parallel & independence. That means if data in one pipeline fails, it won't affect other pipelines.
+Data routing serves as a mechanism for tracking the origin and destination of data within Qilin. Upon traversing the Data Routing component, data is duplicated and concurrently triggered across multiple pipelines, operating in parallel and independently. This ensures that if a particular pipeline encounters a failure, it remains isolated, preserving the functionality and integrity of other pipelines.
 
 ## Data Filtering
-Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](https://github.com/QilinCloud/QilinCloud/wiki/Pipelines-Data-models-&-API-specification#filterpredicate).
+Data Filtering sift through and exclude unnecessary data before dispatching it to a target system. This functionality proves invaluable when dealing with voluminous data in the source system, allowing users to selectively push only data that satisfies specific criteria to the destination. It functions as an optional component, offering flexibility to apply filtering to individual object types such as Product, Order, or Offer, with distinct filter conditions defined by [FilterPredicate](https://github.com/QilinCloud/QilinCloud/wiki/Pipelines-Data-models-&-API-specification#filterpredicate).
 
 ## Data Enrichment
-- Data Enrichment is part of the Data Pipeline and could be located optionally before & after Data Filtering.
-- Data Enrichment allows for modification of data payload before sending it to a target system. This includes features like currency conversion, text translating, address validator, filtering out violating words, etc. This feature helps us flexibly customize and change data based on the business requirements of each specific target channel.
-- Data Enrichment is a list of Enrichment Blocks, data should be enriched by every single Enrichment Block sequentially, the output of the 1st Enrichment Block will be the input of the 2nd Enrichment Block, and so on. Enrichment flow also could be early completed in every single EnrichmentBlock by setting up a special flag call IsCompleted (It means, data is not needed to run all EnrichmentBlocks in the list)
-- The smallest operator of Data Enrichment called EnrichmentAction. An EnrichmentAction is able to modify data such as mathematical changes, cut of text, and so on. Data Enrichment is a plugin system, so the EnrichmentAction not only developed by Qilin, but also able made by external developers. For example, someone provided a plugins that receive current product information (title, description, ...) then send to a custom trained generative AI model to optimize these texts.
+- Data Enrichment is part of the Data Pipeline, offering optional placement both before and after Data Filtering.
+- It facilitates the modification of data payloads prior to their transmission to a target system, encompassing functionalities such as currency conversion, text translation, address validation, and filtering out prohibited words. This versatility enables us to tailor and adapt data according to the unique requirements of each target channel.
+- Data Enrichment comprises a series of EnrichmentBlocks, wherein data undergoes sequential enrichment by each block. The output of one block serves as the input for the subsequent block, ensuring a systematic flow. Additionally, enrichment flow can be prematurely terminated within any block by setting a special flag known as IsCompleted, indicating that further processing is unnecessary.
+- The core of Data Enrichment are EnrichmentActions, which represent the fundamental operators capable of modifying data through mathematical operations, text truncation, and more. This system operates as a plugin framework, allowing for the development of Enrichment Actions not only by Qilin but also by external developers. For example, someone provided a plugins that receive current product information (title, description, ...) then send to a custom trained generative AI model to optimize these texts.
 
 - Within a single EnrichmentBlock:
-    - It has a list of PredicateEnrichmentBranch & one default PredicateBranch.
-    - If PredicateEnrichmentBranches is not empty, we need to select the first branch that has Predicate True result to execute.
-    - If no PredicateBranch is executed, DefaultBranch will be executed.
-    - Each Branch has a flag called IsCompleted to early complete the list of EnrichmentBlock
-    - When executing an EnrichmentBranch, objects will be enriched step by step by EnrichmentActions.
+  - It contains a list of PredicateEnrichmentBranches along with a default PredicateBranch.
+  - When PredicateEnrichmentBranches is populated, the system prioritizes the first branch where the Predicate evaluation yields a True result for execution.
+  - In the absence of executed PredicateBranches, the DefaultBranch is triggered.
+  - Each Branch is equipped with a flag named IsCompleted, facilitating premature termination of the Enrichment process.
+  - During the execution of an EnrichmentBranch, objects undergo step-by-step enrichment by EnrichmentActions.
 
 Note: To learn more about EnrichmentBlock, EnrichmentAction please read in [Data models & API specification](https://github.com/QilinCloud/QilinCloud/wiki/Pipelines-Data-models-&-API-specification).
 
 <!-- Example & Setup Guideline START -->
 # Example & Setup Guideline
 ## Use case
-A customer wants to use Qilin Cloud to solve their problem, here are their requirements:
-- They already have one ERP to manage all product information and have 2 marketplaces (X & Y).
+A Qilin user, who is a business owner aiming to streamline their online e-commerce operations, here are their expectations:
+- They currently utilize an ERP system to centralize product information management and operate two distinct marketplaces, X and Y.
 - They need to sell only "book" products at Marketplace X, "phone" products at Marketplace Y.
-- When someone Create/Update products at ERP, product details will be synced directly to the correct Marketplace.
-- Before syncing data to Marketplace Y to sell "phone", they want to modify something based on some specific conditions:
-  - Add postfix to English product title:
-    - If ConditionName is AsNew => (As New)
-    - If ConditionName is Demo => (Demo)
-    - Otherwise do nothing
-  - Translate the title to German from English if German title is empty
+- Automated synchronization of product details from the ERP system to the respective Marketplaces whenever a product is created or updated.
+- Before initiating data synchronization to Marketplace Y for "phone" products, they seek specific modifications based on predefined conditions:
+  - Append a postfix to the English product title:
+    - If the condition is labeled as "AsNew", append "(As New)" to the title.
+    - If the condition is labeled as "Demo", append "(Demo)" to the title.
+    - Otherwise, no modification is required.
+  - Translate the product title from English to German if the German title field is empty.
 
 ## Config Instruction
 ### Create channels
