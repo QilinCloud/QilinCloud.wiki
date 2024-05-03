@@ -46,7 +46,7 @@ The Egression module is a component of Qilin.Cloud plays the role of controlling
 Data routing is a mechanism for knowing where data comes from into Qilin and then where it is transported by Qilin. After going through the Data Routing component, data will be duplicated and triggered in different pipelines parallel & independence. That means if data in one pipeline fails, it won't affect other pipelines.
 
 ## Data Filtering
-Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](#filterpredicate).
+Data Filtering provides the ability to filter out unnecessary data before sending it to a target system. This feature is very useful when you have a large amount of data in the source system but you only want to push only data that meets certain conditions to the destination. It's an optional component, we could apply it for each object type (Product, Order, Offer, …) with different filter conditions defined by [FilterPredicate](https://github.com/QilinCloud/QilinCloud/wiki/Pipelines-Data-models-&-API-specification#filterpredicate).
 
 ## Data Enrichment
 - Data Enrichment is part of the Data Pipeline and could be located optionally before & after Data Filtering.
