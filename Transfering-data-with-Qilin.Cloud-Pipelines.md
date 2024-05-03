@@ -1,3 +1,58 @@
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Overview](#overview)
+- [Qilin Pipelines](#qilin-pipelines)
+   * [From the above diagram, we have these important components:](#from-the-above-diagram-we-have-these-important-components)
+      + [Input/Output Connector](#inputoutput-connector)
+      + [Ingression Module](#ingression-module)
+      + [Egression Module](#egression-module)
+      + [Data Routing](#data-routing)
+      + [Data Filtering](#data-filtering)
+      + [Data Enrichment](#data-enrichment)
+- [Example & Setup Guideline](#example--setup-guideline)
+   * [Use case](#use-case)
+   * [Diagram](#diagram)
+   * [Config Instruction](#config-instruction)
+      + [Create channels](#create-channels)
+      + [Create two basic data pipelines](#create-two-basic-data-pipelines)
+      + [Config Data Filtering for each pipeline](#config-data-filtering-for-each-pipeline)
+      + [Config Data Enrichment for each pipeline](#config-data-enrichment-for-each-pipeline)
+   * [Testing Our Config](#testing-our-config)
+      + [Create Product with is not "book" or "phone"](#create-product-with-is-not-book-or-phone)
+      + [Create "book" Product](#create-book-product)
+      + [Create "phone" product with ConditionName "AsNew" with no German title](#create-phone-product-with-conditionname-asnew-with-no-german-title)
+      + [Create "phone" with ConditionName "Demo" product with defined German title](#create-phone-with-conditionname-demo-product-with-defined-german-title)
+- [Data models & API specification](#data-models--api-specification)
+   * [FilterPredicate](#filterpredicate)
+      + [Idea](#idea)
+      + [Allowed operators](#allowed-operators)
+      + [Model](#model)
+      + [Unsupported field for each Operator ](#unsupported-field-for-each-operator)
+   * [EnrichmentBlock](#enrichmentblock)
+      + [EnrichmentPredicateBranch](#enrichmentpredicatebranch)
+      + [EnrichmentBranch](#enrichmentbranch)
+   * [EnrichmentAction](#enrichmentaction)
+      + [Main Model](#main-model)
+      + [Numeric actions](#numeric-actions)
+         - [EnrichmentAddAction (Action == "add")](#enrichmentaddaction-action--add)
+         - [EnrichmentSubstractAction (Action == "substract")](#enrichmentsubstractaction-action--substract)
+         - [EnrichmentMultiplyAction (Action == "multiply")](#enrichmentmultiplyaction-action--multiply)
+         - [EnrichmentDivideAction (Action == "divide")](#enrichmentdivideaction-action--divide)
+         - [EnrichmentRoundUpAction (Action == "roundUp") & EnrichmentRoundDownAction (Action == "roundDown")](#enrichmentroundupaction-action--roundup--enrichmentrounddownaction-action--rounddown)
+      + [String actions](#string-actions)
+         - [EnrichmentAddPrefixAction (Action == "addPrefix")](#enrichmentaddprefixaction-action--addprefix)
+         - [EnrichmentAddPostfixAction (Action == "addPostfix")](#enrichmentaddpostfixaction-action--addpostfix)
+         - [EnrichmentReplaceAction (Action == "Replace")](#enrichmentreplaceaction-action--replace)
+         - [EnrichmentChangeCaseAction (Action == "changeCase")](#enrichmentchangecaseaction-action--changecase)
+      + [Array actions](#array-actions)
+         - [EnrichmentAddFirstAction (Action == "addFirst")](#enrichmentaddfirstaction-action--addfirst)
+         - [EnrichmentAddLastAction (Action == "addLast")](#enrichmentaddlastaction-action--addlast)
+         - [EnrichmentRemoveAtAction (Action == "removeAt")](#enrichmentremoveataction-action--removeat)
+      + [External action](#external-action)
+         - [EnrichmentDeepLTranslateAction (Action == "deepLTranslate")](#enrichmentdeepltranslateaction-action--deepltranslate)
+
+<!-- TOC end -->
+
 # Overview
 Qilin.Cloud is a composable cloud platform that supports the transfer of data from multiple sources to multiple targets. For example, it could transfer product information data from an ERP to Marketplaces and vice versa.
 
@@ -5,8 +60,7 @@ Qilin.Cloud is a composable cloud platform that supports the transfer of data fr
 Qilin pipeline is a set of processes designed to systematically move and transform data from one system to another. Typically, data is pushed in from various sources, which can include ERP, PIM, WMS... Once gathered, the data might be cleaned, aggregated, or enriched the data. The transformed data is then loaded into different destination systems such as a marketplace, storefront, or other sale channels for further selling. Data pipelines are crucial for automating the flow of data and are essential for data-driven decision-making processes in businesses.
 
 From a simple Qilin pipeline, we will have an overall diagram like this:
-
-![image.png](/.attachments/image-3707de28-a7e4-495c-82c6-5f72eca0e98c.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/c81750fe-1d7f-4067-92d2-e8aa9d9d47be)
 
 ## From the above diagram, we have these important components:
 
@@ -38,7 +92,7 @@ Data Filtering provides the ability to filter out unnecessary data before sendin
     - Each Branch has a flag called IsCompleted to early complete the list of EnrichmentBlock
     - When executing an EnrichmentBranch, objects will be enriched step by step by EnrichmentActions.
 
-Note: To learn more about [EnrichmentBlock](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/872/EnrichmentBlock), [EnrichmentBranch](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/872/EnrichmentBlock?anchor=enrichmentbranch), [EnrichmentAction](https://dev.azure.com/marcossoftware/Qilin/_wiki/wikis/Qilin.wiki/876/EnrichmentAction) please read in linked pages.
+Note: To learn more about EnrichmentBlock, EnrichmentAction please read in [Data models & API specification](#data-models--api-specification).
 
 <!-- Example & Setup Guideline START -->
 # Example & Setup Guideline
@@ -54,38 +108,38 @@ A customer wants to use Qilin Cloud to solve their problem, here are their requi
     - Otherwise do nothing
   - Translate the title to German from English if German title is empty
 
-## Diagram
-![image.png](/.attachments/image-9d0f6fe2-557b-4027-a9bd-902f4ae163ce.png)
-
 ## Config Instruction
 ### Create channels
 The first step is create our channels. After created successfully, we need to save 3 channel ids returned by Qilin for using later. 
 - The ERP where to manage products
-![image.png](/.attachments/image-18a9270f-01a9-4c63-8bf4-8c5a5ad5b8b7.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/280b21c4-2957-46f4-bfd2-7edcdb69814e)
+
 - Marketplace X
-![image.png](/.attachments/image-c474bc29-f55d-4587-a273-1cefa452e19a.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/bcb2de48-6735-4d15-8d1e-9b9ada048c8a)
+
 - Marketplace Y
-![image.png](/.attachments/image-08950bea-c135-4f36-8f47-62d7f122fc77.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/9551eec3-5c14-493b-9005-ce085fc081db)
+
 
 ### Create two basic data pipelines
 The next, we use channel ids from  previous step to create pipelines. Then save pipeline id returned by Qilin for using later. 
 - Pipeline From ERP to MP X
-![image.png](/.attachments/image-9f1b604c-0bf7-4f05-a1c1-fee5c45f901f.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/883a4334-a7c8-4572-aaa3-7c8169631fea)
 - Pipeline From ERP to MP Y
-![image.png](/.attachments/image-f958d3ba-28d7-4e67-9d99-145923668821.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/00d7e554-81db-4565-8a58-276bd9486539)
 
 ### Config Data Filtering for each pipeline
 - Marketplace X only sells "book" Products
-![image.png](/.attachments/image-caf93413-6868-4371-898a-293b4163ac6f.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/f3649e50-20e5-401a-b5ab-29b8dca9e0d4)
 - Marketplace Y only sells "phone" Products
-![image.png](/.attachments/image-2f97d70b-d869-476f-994a-aac65ce1751a.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/2e76c236-485f-4424-ac78-deb7625c37a6)
 
 ### Config Data Enrichment for each pipeline
 - Marketplace X: Not set up
 - Marketplace Y
   - Enrichment before Filtering: Update title postfix
   - Enrichment after Filtering: Using DeepL API to translate German title, we put after Filtering to reduce call to external API
-  ![image.png](/.attachments/image-7c28b026-157b-4323-b045-588b69d966b3.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/370cf816-b985-487f-ad3a-28c487f0130f)
 
 
 ## Testing Our Config
@@ -97,7 +151,8 @@ We should need to look details on "blocks" field return by DFT API, this is a li
 ### Create Product with is not "book" or "phone"
 Because the tags is empty => Product not sync to any MarketPlace
 We could see two Filtering blocks in DFT has status Stopped
-![image.png](/.attachments/image-b2aa06c0-a2e4-4dc4-9967-57521b6fd543.png)
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/f2579778-e72b-4f30-a9a1-403580a945f9)
 
 <details>
   <summary>View Full Product Payload</summary>
@@ -388,7 +443,8 @@ We could see two Filtering blocks in DFT has status Stopped
 
 ### Create "book" Product
 Product now sync to Marketplace X only. Marketplace Y filtered out.
-![image.png](/.attachments/image-02ad8fc4-2858-4329-8df4-1c52a67dda0c.png)
+
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/3e320e4e-3a11-4759-8537-d960638fdeec)
 
 <details>
   <summary>View Full Product Payload</summary>
@@ -700,7 +756,7 @@ Product is synced to Marketplace Y with:
 - English title has Postfix (As New)
 - German title translated from English
 
-![image.png](/.attachments/image-97abdec7-240d-4b82-88c7-4411d1627c98.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/43100bac-fb2b-471e-a687-e30b6c6b0b97)
 
 <details>
   <summary>View Full Product Payload</summary>
@@ -1061,7 +1117,7 @@ Product is synced to Marketplace Y with:
 - English title has Postfix (Demo)
 - German title not translated from English, keep same as beginning when creating
 
-![image.png](/.attachments/image-0854a94c-f751-41e8-a73b-3181dc24d352.png)
+![image](https://github.com/QilinCloud/QilinCloud/assets/47022612/dff9154d-cce0-48b0-b91f-3d652d9534f5)
 
 <details>
   <summary>View Full Product Payload</summary>
