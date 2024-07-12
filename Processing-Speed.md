@@ -50,8 +50,10 @@ If a collection of 500 bulk requests where each containing 1000 entities is sent
 Before you can work with different processing speeds, you have to enable the speed-level.
 This must be done by the Qilin-Cloud [Platform-API](https://github.com/QilinCloud/API-Platform) at the [processing speed](https://documentation.api.qilin.cloud/openapi/platform/tag/Processing-Speed/) endpoint.
 
-You also have to choose a budget for each speed-level, which is on a monthly base.
-We recommend to choose a small budget for the first tests and after you have successfully tested each of your business scenarios, we recommend that you update the budget to a value that is sufficiently high but does not represent an unnecessarily high cost risk.
+You also have to choose a maximum amount of parallel workers for each speed-level. This helps you on cost controll.
+We recommend to choose a small budget (by the amount of parallel workers) for the first tests and after you have successfully tested each of your business scenarios, we recommend that you update the budget to a value that is sufficiently high enough for your business needs but does not represent an unnecessarily high cost risk.
+
+💡  _The different subscription plans allow a different maximum number of workers per speed-level. Please speak to your Qilin.Cloud Success Manager for the optimum number and the appropriate subscription plan. They will advise you and, if necessary, arrange a change to the appropriate plan._
 
 
 # Choose processing speed
@@ -67,5 +69,3 @@ If you do not send an `x-processing-speed`, Qilin.Cloud will process the request
 # Error handling
 
 If you have specified the processing speed _fast_ or _hyper_ as header in a request before these speeds have been allowed by the [Platform-API](https://github.com/QilinCloud/API-Platform), you will receive an HTTP status code `405 - Method Not Allowed` and the request will not be processed.
-
-If you have already reached the budget for the processing speed level _fast_ or _hyper_, you will receive the HTTP status code `403 - Forbidden` and the request will not be processed.
